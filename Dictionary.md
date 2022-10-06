@@ -36,16 +36,16 @@ GetValueOfKey block is a multi dimensional block which can be used to do many op
 
 It can be used to get value of a key from an existing dictionary or a [Variable](https://github.com/google/blockly/wiki/Variables) which has been set as dictionary. Following block gets the value of the given key from EmployeeData dictionary. This value than can be used as input to any required block for consumption.
 
-<img width="394" alt="image" src="https://user-images.githubusercontent.com/42730609/194403819-ae2d7139-549f-4e7d-9f17-0b2c082c0d8d.png">
+<img width="386" alt="image" src="https://user-images.githubusercontent.com/42730609/194413265-d25d9e61-6810-426f-84fa-25bae4d5e3f0.png">
 
 GetValueOfKey block first dropdown shows all the existing dictionaries defined in that workspace. It also list all the [Variables](https://github.com/google/blockly/wiki/Variables) which has been set as dictionary. User can select any dictionary to get/set/delete from first dropdown.
 
 <img width="387" alt="image" src="https://user-images.githubusercontent.com/42730609/194408164-f2279bc9-d2bf-41b0-9578-6950cdd5b385.png">
 
 User can select different operations by clicking on second dropdown:
-1. Get : Get the value of provided key from the selected dropdown
-2. Set : Set the value of provided key in the selected dropdown
-3. Delete : Delete the item (key and value pair) with provided key from the selected dropdown
+1. **Get** : Get the value of provided key from the selected dropdown
+2. **Set** : Set the value of provided key in the selected dropdown
+3. **Delete** : Delete the item (key and value pair) with provided key from the selected dropdown
 
 <img width="388" alt="image" src="https://user-images.githubusercontent.com/42730609/194408250-c59b6f4a-8155-4004-9ef0-476b86fff530.png">
 
@@ -63,15 +63,47 @@ User can select Delete operation from second dropdown and delete the item from t
 
 
 ## DictionaryToJSONBlock
-Returns dictionary converted to selected option
+DictionaryToJSONBlock block enables user to generate JSON string from the dictionary selected from first dropdown. This JSON string can then be used in other blocks for consumption. 
 
-<img width="220" alt="image" src="https://user-images.githubusercontent.com/42730609/194403893-633e9ce7-e6b1-4f97-8090-843351ccd0c5.png">
+
+
+
+ 
+<img width="252" alt="image" src="https://user-images.githubusercontent.com/42730609/194413566-f8e05250-ba2d-4b0b-9f32-221b831510e5.png">
+
+
+
+
+
+ 
+
+<img width="254" alt="image" src="https://user-images.githubusercontent.com/42730609/194413871-2d5b56de-4759-4902-af4c-75f441ffddd1.png">
+
+
+
+
+
 
 
 ## GetAllKeysOrValues
-Returns a list of keys/values of selected dictionary
+GetAllKeysOrValues block provides options to either: 
+1. Get all the values of selected dictionary (from second dropdown)
+2. Get all the keys of selected dictionary (from second dropdown)
+The output of this block becomes a list of keys/values (depending on option selected). The list items are all texts/strings.
+
 
 <img width="269" alt="image" src="https://user-images.githubusercontent.com/42730609/194403926-0364646b-20e8-4e2b-9a41-60eb1cf86434.png">
+
+
+
+
+<img width="290" alt="image" src="https://user-images.githubusercontent.com/42730609/194412289-6c6c9b25-c925-4678-9730-12205aa018fc.png">
+
+
+
+
+<img width="321" alt="image" src="https://user-images.githubusercontent.com/42730609/194412372-f69d7ce0-e203-4132-96f6-f610b9d5a500.png">
+
 
 
 ## SizeOfDictionary
