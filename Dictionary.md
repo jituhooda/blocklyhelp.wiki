@@ -12,11 +12,9 @@ Dictionary can also be useful in API execution blocks. It can be used to form He
 ## KeyValuePair
 KeyValuePair block enables users to create an item which then can be used to create a Dictionary block. Both Key and Value are of type Text. Both Key and Value can also be formed with [Variables](https://github.com/google/blockly/wiki/Variables) or GetProperty blocks.
 
-<img width="359" alt="image" src="https://user-images.githubusercontent.com/42730609/194403607-fa347ca3-3a21-41cb-bebe-45631db559f1.png">
-<video width="320" height="240" controls>
-  <source src="https://www.dropbox.com/s/wnkn2abkdqnnuqo/MeghaLaxHouse.m4v?dl=0" type="video/mp4">
-Your browser does not support the video tag.
-</video>
+<img width="359" alt="image" src="https://user-images.githubusercontent.com/42730609/194403607-fa347ca3-3a21-41cb-bebe-45631db559f1.png"><br>
+[![IMAGE ALT TEXT](https://www.youtube.com/watch?v=Nn4UP0fa4jQ/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE "Sample Video")
+
 
 ## Dictionary
 This Dictionary block helps in creating a dictionary. This dictionary can then be used to add as input to any required block. 
