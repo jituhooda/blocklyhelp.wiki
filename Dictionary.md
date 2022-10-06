@@ -63,26 +63,10 @@ User can select Delete operation from second dropdown and delete the item from t
 
 
 ## DictionaryToJSONBlock
-DictionaryToJSONBlock block enables user to generate JSON string from the dictionary selected from first dropdown. This JSON string can then be used in other blocks for consumption. 
+DictionaryToJSONBlock block enables user to generate JSON string from the dictionary selected from first dropdown. This JSON string can then be used in other blocks for consumption.  
 
-
-
-
- 
-<img width="252" alt="image" src="https://user-images.githubusercontent.com/42730609/194413566-f8e05250-ba2d-4b0b-9f32-221b831510e5.png">
-
-
-
-
-
- 
-
-<img width="254" alt="image" src="https://user-images.githubusercontent.com/42730609/194413871-2d5b56de-4759-4902-af4c-75f441ffddd1.png">
-
-
-
-
-
+<img width="354" alt="image" src="https://user-images.githubusercontent.com/42730609/194416715-dc180ecb-e9a7-4cd5-bc4e-1230a6afb6e1.png"><br>
+<img width="357" alt="image" src="https://user-images.githubusercontent.com/42730609/194416639-b3de744f-ef0c-4b81-8a37-3a93fe692350.png"><br>
 
 
 ## GetAllKeysOrValues
@@ -91,28 +75,17 @@ GetAllKeysOrValues block provides options to either:
 2. Get all the keys of selected dictionary (from second dropdown)
 The output of this block becomes a list of keys/values (depending on option selected). The list items are all texts/strings.
 
-
-<img width="269" alt="image" src="https://user-images.githubusercontent.com/42730609/194403926-0364646b-20e8-4e2b-9a41-60eb1cf86434.png">
-
-
-
-
-<img width="290" alt="image" src="https://user-images.githubusercontent.com/42730609/194412289-6c6c9b25-c925-4678-9730-12205aa018fc.png">
-
-
-
-
-<img width="321" alt="image" src="https://user-images.githubusercontent.com/42730609/194412372-f69d7ce0-e203-4132-96f6-f610b9d5a500.png">
-
+<img width="415" alt="image" src="https://user-images.githubusercontent.com/42730609/194416395-5f211610-01b4-4491-bb1f-2c1085be8a0c.png"><br>
+<img width="426" alt="image" src="https://user-images.githubusercontent.com/42730609/194416449-d94feec5-cba3-4dc8-aaeb-beea2d5b3a3a.png"><br>
 
 
 ## SizeOfDictionary
-Returns the count of all key-vaue pairs in selected dictionary
+SizeOfDictionary returns the size of dictionary (count of all items) selected from drondown. It returns an integer number which is exactly how many items selected dictionary has.
 
-<img width="183" alt="image" src="https://user-images.githubusercontent.com/42730609/194404020-eb13fa3d-e99a-465f-a199-ecc3c76bf8a5.png">
+<img width="282" alt="image" src="https://user-images.githubusercontent.com/42730609/194415372-5522d895-25ac-43ef-a06b-7f5083e695b3.png"><br>
 
 
 ## IsKeyPresentInDictionary
-Returns true/false based on dictionry having the given (input) key
+IsKeyPresentInDictionary block checks the availability of an item with the specified key in the dictionary selected in dropdown. It returns a boolean value which will be either True (if item is present with given key) or False (if there is no item with given key).
 
-<img width="290" alt="image" src="https://user-images.githubusercontent.com/42730609/194403974-435b85b3-b699-43c1-9c12-222157aac303.png">
+<img width="370" alt="image" src="https://user-images.githubusercontent.com/42730609/194415929-e20b46c0-6581-4176-934b-123622926620.png"><br>
