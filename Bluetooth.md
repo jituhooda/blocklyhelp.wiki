@@ -5,6 +5,8 @@
 
 ## BluetoothEventBlock
 
+
+
 BluetoothEventBlock and all blocks within it are called when the currently connected bluetooth device has a property that's updated. Currently, there is no way to retrieve the value and property that was just updated.
 
 ## BluetoothConnectEventBlock
@@ -44,7 +46,7 @@ This block retrieves the last updated value for the target characteristic.
 
 **Name** is the name of the target characteristic. **Name** can be either the characteristic UUID or a common name. Not all characteristics have a UUID.
 
-Supported names can be found here. [https://btprodspecificationrefs.blob.core.windows.net/assigned-values/16-bit%20UUID%20Numbers%20Document.pdf](https://btprodspecificationrefs.blob.core.windows.net/assigned-values/16-bit%20UUID%20Numbers%20Document.pdf)
+[Supported names can be found at this page.](https://btprodspecificationrefs.blob.core.windows.net/assigned-values/16-bit%20UUID%20Numbers%20Document.pdf)
 
 Where the UUID is under the column _Allocated UUID_ and the associated name is under the column _Allocated for_.
 
