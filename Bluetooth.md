@@ -1,5 +1,17 @@
 # Bluetooth
 
+InstantAR can communicate with bluetooth devices. InstantAR can send and receive text from a bluetooth device's characteristics.
+
+To use, first connect to a target bluetooth device using the ConnectToDeviceBlock. 
+
+The BluetoothConnectEventBlock can be used to confirm that the device was connected and do any other initializations.
+
+InstantAR can send data to the device through the SendDataBlock. InstantAR can also read characteristics using the ReadCharacteristicByNameBlock and the ReadCharacteristicByUUIDBlock. 
+
+If a characteristic is updated, the device sends an event to InstantAR that can then be acted on inside the BluetoothEventBlock. 
+
+When no longer required to communicate with the bluetooth device, it's recommended to disconnect from the device using the BluetoothConnectEventBlock.
+
 
 # Blocks
 
