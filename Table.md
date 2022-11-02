@@ -4,3 +4,28 @@ InstantAR provides features that allow users to edit and display data in differe
 
 # Blocks
 
+## UpdateTablePropertyBlock
+## GetTableBlock
+## ShowTableBlock
+## GetTableColumnsBlock
+## GetRefreshTableBlock
+## UpdateTableFromSearchBlock
+## UpdateTableContentBlock
+## FilterTableBlock
+## TableBlock
+## GetClickedRowBlock
+## TableGetDeleteBlock
+## TableGetRowWhereBlock
+## TableGetColumnFromRowBlock
+## TableGetColumnValuesBlock
+## GenericTableGetColumnValuesBlock
+## From Table Get Values of Column Where 
+## ColumnNameBlock
+## CellClickedColumn
+## CellClickedValue
+## TableSetInsertBlock
+## TableGetDeleteCellBlock
+## TableSetInsertCellBlock
+## TableForEachIteratorBlock
+## TableRowCount
+## SearchBlock
