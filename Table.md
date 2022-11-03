@@ -130,132 +130,216 @@ Returns a list of of dictionaries, where each each element is a row, and each di
 
 ## TableGetColumnFromRowBlock
 
-![TableGetColumnFromRowBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetColumnFromRowBlock-First.png?raw=true)
+Returns the value of the cell in the specified **Column Name** of the selected **Row**.
+
+![TableGetColumnFromRowBlock Row # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetColumnFromRowBlock-Num.png?raw=true)
+
+Selects the row by its index from the start, where the table is 0-indexed and the end is (number of rows - 1).
 
 ![TableGetColumnFromRowBlock Row # From End Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetColumnFromRowBlock-FromEnd.png?raw=true)
 
+Selects the row by its index from the end, where the table is 0-indexed and the end is (number of rows - 1).
+
+![TableGetColumnFromRowBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetColumnFromRowBlock-First.png?raw=true)
+
+Selects the first row. Equivalent to row #0 from the start.
+
 ![TableGetColumnFromRowBlock Last Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetColumnFromRowBlock-Last.png?raw=true)
 
-![TableGetColumnFromRowBlock Row # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetColumnFromRowBlock-Num.png?raw=true)
+Selects the last row. Equivalent to row #0 from the end.
 
 ## TableGetColumnValuesBlock
 
 ![TableGetColumnValuesBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetColumnValuesBlock.png?raw=true)
 
+Returns a list of strings that contains all values of the selected column from the selected table.
+
 ## GenericTableGetColumnValuesBlock
 
 ![GenericTableGetColumnValuesBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GenericTableGetColumnValuesBlock.png?raw=true)
 
-## From Table Get Values of Column Where 
+Returns a list of strings that contains all values of the selected column from the selected table.
+
+## TableGetColumnValuesWhereBlock
 
 ![From Table Get Values of Column Where](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetValuesOfColumnWhere.png?raw=true)
+
+Returns a list of strings that contains all values of the selected column from the selected table that satisfy the given condition.
 
 ## ColumnNameBlock
 
 ![ColumnNameBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/ColumnNameBlock.png?raw=true)
 
+Returns the value of the selected column from the last selected row.
+
 ## CellClickedColumn
 
 ![CellClickedColumn](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/CellClickedColumn.png?raw=true)
+
+Returns the column name of the last selected cell.
 
 ## CellClickedValue
 
 ![CellClickedValue](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/CellClickedValue.png?raw=true)
 
+Returns the value of the last selected cell.
+
 ## TableSetInsertBlock
-
-![TableSetInsertBlock Insert Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertBlock-Insert.png?raw=true)
-
-![TableSetInsertBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertBlock-Row-First.png?raw=true)
-
-![TableSetInsertBlock Row # From End Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertBlock-Row-FromEnd.png?raw=true)
-
-![TableSetInsertBlock Last Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertBlock-Row-Last.png?raw=true)
-
-![TableSetInsertBlock Row # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertBlock-Row-Num.png?raw=true)
 
 ![TableSetInsertBlock Set Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertBlock-Set.png?raw=true)
 
-![TableSetInsertBlock First Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-First.png?raw=true)
+Replaces the selected row with the given input row.
 
-![TableSetInsertBlock Column # From End Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-FromEnd.png?raw=true)
+![TableSetInsertBlock Insert Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertBlock-Insert.png?raw=true)
 
-![TableSetInsertBlock Last Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-Last.png?raw=true)
+Inserts the given input row into the table at the selected row index.
+
+![TableSetInsertBlock Row # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertBlock-Row-Num.png?raw=true)
+
+Selects the row by its index from the start, where the table is 0-indexed and the end is (number of rows - 1).
+
+![TableSetInsertBlock Row # From End Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertBlock-Row-FromEnd.png?raw=true)
+
+Selects the row by its index from the end, where the table is 0-indexed and the end is (number of rows - 1).
+
+![TableSetInsertBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertBlock-Row-First.png?raw=true)
+
+Selects the first row. Equivalent to row #0 from the start.
+
+![TableSetInsertBlock Last Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertBlock-Row-Last.png?raw=true)
+
+Selects the last row. Equivalent to row #0 from the end.
 
 ![TableSetInsertBlock Column Name Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-Name.png?raw=true)
 
+Selects the column by the given name.
+
+![TableSetInsertBlock First Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-First.png?raw=true)
+
+Selects the leftmost column.
+
 ![TableSetInsertBlock Column # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-No.png?raw=true)
 
-![TableSetInsertBlock Insert Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Insert.png?raw=true)
+Selects the column by its index from the left, where the columns are 0-indexed and the end is (number of columns - 1).
 
-![TableSetInsertBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Row-First.png?raw=true)
+![TableSetInsertBlock Column # From End Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-FromEnd.png?raw=true)
 
-![TableSetInsertBlock Row # From End Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Row-FromEnd.png?raw=true)
+Selects the column by its index from the right, where the columns are 0-indexed and the right is (number of columns - 1).
 
-![TableSetInsertBlock Last Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Row-Last.png?raw=true)
+![TableSetInsertBlock Last Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-Last.png?raw=true)
 
-![TableSetInsertBlock Row # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Row-No.png?raw=true)
-
-![TableSetInsertBlock Set Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Set.png?raw=true)
+Selects the column by rightmost column.
 
 ## TableGetDeleteCellBlock
 
-![TableGetDeleteCellBlock First Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Column-First.png?raw=true)
-
-![TableGetDeleteCellBlock Column # From End](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Column-FromEnd.png?raw=true)
-
-![TableGetDeleteCellBlock Last Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Column-Last.png?raw=true)
-
-![TableGetDeleteCellBlock Column Name Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Column-Name.png?raw=true)
-
-![TableGetDeleteCellBlock Column # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Column-No.png?raw=true)
-
-![TableGetDeleteCellBlock Delete Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Delete.png?raw=true)
-
 ![TableGetDeleteCellBlock Get Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Get.png?raw=true)
+
+Gets the value located in the cell at the selected row and selected column.
 
 ![TableGetDeleteCellBlock Get And Delete Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-GetAndDelete.png?raw=true)
 
-![TableGetDeleteCellBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Row-First.png?raw=true)
+Gets the value located in the cell at the selected row and selected column and sets the cell to blank.
 
-![TableGetDeleteCellBlock Row # From End](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Row-FromEnd.png?raw=true)
+![TableGetDeleteCellBlock Delete Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Delete.png?raw=true)
 
-![TableGetDeleteCellBlock Last Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Row-Last.png?raw=true)
+Sets the the cell at the selected row and selected column to blank.
 
 ![TableGetDeleteCellBlock Row # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Row-Num.png?raw=true)
 
+Selects the row by its index from the start, where the table is 0-indexed and the end is (number of rows - 1).
+
+![TableGetDeleteCellBlock Row # From End](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Row-FromEnd.png?raw=true)
+
+Selects the row by its index from the end, where the table is 0-indexed and the end is (number of rows - 1).
+
+![TableGetDeleteCellBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Row-First.png?raw=true)
+
+Selects the first row. Equivalent to row #0 from the start.
+
+![TableGetDeleteCellBlock Last Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Row-Last.png?raw=true)
+
+Selects the last row. Equivalent to row #0 from the end.
+
+![TableGetDeleteCellBlock Column Name Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Column-Name.png?raw=true)
+
+Selects the column by the given name.
+
+![TableGetDeleteCellBlock First Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Column-First.png?raw=true)
+
+Selects the leftmost column.
+
+![TableGetDeleteCellBlock Column # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Column-No.png?raw=true)
+
+Selects the column by its index from the left, where the columns are 0-indexed and the end is (number of columns - 1).
+
+![TableGetDeleteCellBlock Column # From End](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Column-FromEnd.png?raw=true)
+
+Selects the column by its index from the right, where the columns are 0-indexed and the right is (number of columns - 1).
+
+![TableGetDeleteCellBlock Last Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Column-Last.png?raw=true)
+
+Selects the column by rightmost column.
+
 ## TableSetInsertCellBlock
 
-![TableSetInsertCellBlock First Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-First.png?raw=true)
+![TableSetInsertCellBlock Set Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Set.png)
 
-![TableSetInsertCellBlock Column # From End](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-FromEnd.png?raw=true)
-
-![TableSetInsertCellBlock Last Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-Last.png?raw=true)
-
-![TableSetInsertCellBlock Column Name Variation](TableSetInsertCellBlock)
-
-![TableSetInsertCellBlock Column # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-No.png?raw=true)
+Replaces the value in the cell at the selected row and selected column with the given input.
 
 ![TableSetInsertCellBlock Insert Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Insert.png?raw=true)
 
-![TableSetInsertCellBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Row-First.png?raw=true)
-
-![TableSetInsertCellBlock Row # From End Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Row-FromEnd.png?raw=true)
-
-![TableSetInsertCellBlock Last Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Row-Last.png?raw=true)
+Replaces the value in the cell at the selected row and selected column with the given input.
 
 ![TableSetInsertCellBlock Row # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Row-No.png?raw=true)
 
-![TableSetInsertCellBlock Set Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Set.png)
+Selects the row by its index from the start, where the table is 0-indexed and the end is (number of rows - 1).
+
+![TableSetInsertCellBlock Row # From End Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Row-FromEnd.png?raw=true)
+
+Selects the row by its index from the end, where the table is 0-indexed and the end is (number of rows - 1).
+
+![TableSetInsertCellBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Row-First.png?raw=true)
+
+Selects the first row. Equivalent to row #0 from the start.
+
+![TableSetInsertCellBlock Last Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Row-Last.png?raw=true)
+
+Selects the last row. Equivalent to row #0 from the end.
+
+![TableSetInsertCellBlock Column Name Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-Name.png?raw=true)
+
+Selects the column by the given name.
+
+![TableSetInsertCellBlock First Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-First.png?raw=true)
+
+Selects the leftmost column.
+
+![TableSetInsertCellBlock Column # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-No.png?raw=true)
+
+Selects the column by its index from the left, where the columns are 0-indexed and the end is (number of columns - 1).
+
+![TableSetInsertCellBlock Column # From End](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-FromEnd.png?raw=true)
+
+Selects the column by its index from the right, where the columns are 0-indexed and the right is (number of columns - 1).
+
+![TableSetInsertCellBlock Last Column Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-Last.png?raw=true)
+
+Selects the column by rightmost column.
 
 ## TableForEachIteratorBlock
 
 ![TableForEachIteratorBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableForEachIteratorBlock.png?raw=true)
 
+Loops through each row in the table, setting the given variable to the current row being iterated.
+
 ## TableRowCount
 
 ![TableRowCount](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableRowCount.png?raw=true)
 
+Returns how many rows are in the table.
+
 ## SearchBlock
 
 ![SearchBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SearchBlock.png?raw=true)
+
+# TODO
