@@ -8,71 +8,125 @@ InstantAR provides features that allow users to edit and display data in differe
 
 ![UpdateTablePropertyBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/UpdateTablePropertyBlock.png?raw=true)
 
+Update the target table's selected property to the value given.
+
 ## GetTableBlock
 
 ![GetTableBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetTableBlock.png?raw=true)
+
+Returns the selected table. The table can come from either My Assets or a variable if the variable was assigned to a table previously like in the below picture.
+
+![Table Variable](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/Table-Variable.png?raw=true)
+
+Table variables can be used in place of tables from My Assets.
+
+![Table variable Example](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/Table-Variable-Usage-Example.png?raw=true)
 
 ## ShowTableBlock
 
 ![ShowTableBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/ShowTableBlock.png?raw=true)
 
+Show the selected table as a child that takes up the entire width and height of the parent container. If the parent container is set to Popup, it displays a popup table instead.
+
 ## GetTableColumnsBlock
 
 ![GetTableColumnsBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetTableColumnsBlock.png?raw=true)
+
+Returns a Dictionary where every column name in the table is a key, and each value is a list of strings of each value of each row of that column.
 
 ## GetRefreshTableBlock
 
 ![GetRefreshTableBlock Get Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-Get.png?raw=true)
 
+The **Get** variation returns a list of of dictionaries, where each each element is a row, and each dictionary is that row's columns and values, where each key is a column name. This list can be assigned to a table using the **JSON** variation of **TableBlock**.
+
 ![GetRefreshTableBlock Refresh Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-Refresh.png?raw=true)
 
+The **Refresh** variation also returns a list of of dictionaries, where each each element is a row, and each dictionary is that row's columns and values, where each key is a column name. This list can be assigned to a table using the **JSON** variation of **TableBlock**.
+
+This block will force a refresh of the table to ensure that the latest values are pulled for the table.
+
 ![GetRefreshTableBlock Delete All Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-DeleteAll.png?raw=true)
+
+The **Delete** variation sets the contents of the selected table to empty.
 
 ## UpdateTableFromSearchBlock
 
 ![UpdateTableFromSearchBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/UpdateTableFromSearchBlock.png?raw=true)
 
+_TODO_
+
 ## UpdateTableContentBlock
 
 ![UpdateTableContentBlock Replace Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/UpdateTableContentBlock-Replace.png?raw=true)
 
+The **Replace** variation replaces the contents of the selected table with the provided value. The value should be another table that matches the columns in the form of a dictionary of lists, where each key is a column name or a list of dictionaries, where each dictionary contains the values of each row for each column key.
+
 ![UpdateTableContentBlock Append Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/UpdateTableContentBlock-Append.png?raw=true)
+
+The **Append** variation appends the provided value to the selected table. The value should be another table that matches the columns in the form of a dictionary of lists, where each key is a column name or a list of dictionaries, where each dictionary contains the values of each row for each column key.
 
 ## FilterTableBlock
 
 ![FilterTableBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/FilterTableBlock.png?raw=true)
 
+Searches through the table to find any cell that contains the given input and returns a table of each row that contains the given input.
+
 ## TableBlock
 
 ![TableBlock CSV Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableBlock-CSV.png?raw=true)
 
+Creates and returns a new table from the given CSV text.
+
 ![TableBlock Columns Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableBlock-Columns.png?raw=true)
 
+Creates and returns a new empty table with the given columns as input. _TODO: What form should it be?_
+
 ![TableBlock JSON Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableBlock-JSON.png?raw=true)
+
+Creates and returns a new table from the given JSON text.
 
 ## GetClickedRowBlock
 
 ![GetClickedRowBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetClickedRowBlock.png?raw=true)
 
+Returns the last clicked row in the form of a dictionary, where each key is a column name and each value is the cell of that row's column.
+
 ## TableGetDeleteBlock
-
-![TableGetDeleteBlock Delete Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-Delete.png?raw=true)
-
-![TableGetDeleteBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-First.png?raw=true)
-
-![TableGetDeleteBlock Row # From End Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-FromEnd.png?raw=true)
 
 ![TableGetDeleteBlock Get Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-Get.png?raw=true)
 
+Returns the last clicked row in the form of a dictionary, where each key is a column name and each value is the cell of that row's column.
+
 ![TableGetDeleteBlock Get and Delete Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-GetAndDelete.png?raw=true)
+
+Returns the last clicked row in the form of a dictionary, where each key is a column name and each value is the cell of that row's column. Additionally, delete the row from the table itself.
+
+![TableGetDeleteBlock Delete Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-Delete.png?raw=true)
+
+Deletes the selected row from the table.
+
+![TableGetDeleteBlock Row # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-Num.png?raw=true)
+
+Selects the row by its index from the start, where the table is 0-indexed and the end is (number of rows - 1).
+
+![TableGetDeleteBlock Row # From End Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-FromEnd.png?raw=true)
+
+Selects the row by its index from the end, where the table is 0-indexed and the end is (number of rows - 1).
+
+![TableGetDeleteBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-First.png?raw=true)
+
+Selects the first row. Equivalent to row #0 from the start.
 
 ![TableGetDeleteBlock Last Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-Last.png?raw=true)
 
-![TableGetDeleteBlock Row # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-Num.png?raw=true)
+Selects the last row. Equivalent to row #0 from the end.
 
 ## TableGetRowWhereBlock
 
 ![TableGetRowWhereBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetRowWhereBlock.png?raw=true)
+
+Returns a list of of dictionaries, where each each element is a row, and each dictionary is that row's columns and values, where each key is a column name. This list can be assigned to a table using the **JSON** variation of **TableBlock**.
 
 ## TableGetColumnFromRowBlock
 
