@@ -1,4 +1,35 @@
 # API Blocks
 
+API blocks interface with third party APIs.
 
 # Blocks
+
+## BuildAndExecuteURLQuery
+
+![BuildAndExecuteURLQuery](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteURLQuery.png?raw=true)
+
+Build and execute URL query is the main block to access other APIs. There are five HTTP request types: Get, Post, Put, Patch, and Delete.
+
+![Parameters](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteURLQuery-Parameters.png?raw=true)
+
+Requests can be sent with different parameters required for certain HTTP requests: Body, Parameter, Service Suffix, Headers, Filter at Node, and Time to Live. Body, Parameter, and Headers use dictionaries as arguments.
+
+# Specific APIs
+
+## Zebra Printers - SendFileToPrinter
+
+![Zebra Printer API](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/ZebraAPIExample.png?raw=true)
+
+This explains how to use the SendFileToPrinter API from Zebra: https://developer.zebra.com/apis/sendfiletoprinter-model
+
+Create two dictionaries: one for the body and one for the header.
+
+The body contains two parameters:
+* sn: The serial number of the target printer. The printer should be connected to the internet.
+* zpl_file: This can contain either a string of ZPL Code, or the actual name of a panel that contains the design and information of the label.
+
+The header contains two parameters:
+* tenant: The tenant key of the user
+* apikey: The API key of the SendFileToPrinter request
+
+The URL is: https://api.zebra.com/v2/devices/printers/send
