@@ -92,3 +92,8 @@ Returns a vector with x, y, and z coordinates.
 ![ReplicationBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/ReplicationBlock.png?raw=true)
 
 Replicates the given game object.
+
+# UI Element Properties
+## Image
+* Barcode: the image will change its picture to a Code 128 barcode if you assign a value to it.
+* QR code: the image will change its picture to a QR code if you assign a value to it.
