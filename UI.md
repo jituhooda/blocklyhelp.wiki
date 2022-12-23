@@ -6,17 +6,27 @@
 ## updateProperty
 ![updateProperty](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/updateProperty.png?raw=true)
 
+Sets the selected value of the selected UI element to the given input.
+
 ## MovePosition
 ![MovePosition](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/MovePosition.png?raw=true)
+
+Moves the given UI element by the given vector.
 
 ## newUpdateProperty
 ![newUpdateProperty](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/newUpdateProperty.png?raw=true)
 
+Returns the selected property of the UI element.
+
 ## Date
 ![Date](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/Date.png?raw=true)
 
+Returns the selected date.
+
 ## DateEvalBlock
 ![DateEvalBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DateEvalBlock.png?raw=true)
+
+Returns a modified date.
 
 ## GetCloudLinkBlock
 ![GetCloudLinkBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/GetCloudLinkBlock.png?raw=true)
@@ -26,6 +36,8 @@
 
 ## DateInputBlock
 ![DateInputBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DateInputBlock.png?raw=true)
+
+Returns the selected date.
 
 ## EncodeDecodeBlock
 ![EncodeDecodeBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/EncodeDecodeBlock.png?raw=true)
@@ -39,26 +51,44 @@
 ## MapFeatureAdditonBlock
 ![MapFeatureAdditionBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/MapFeatureAdditionBlock.png?raw=true)
 
+Adds the location feature to the selected map.
+
 ## MapLocationAddBlock
 ![MapLocationAddBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/MapLocationAddBlock.png?raw=true)
+
+Adds the address to the map.
 
 ## CallElement
 ![CallElement](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/CallElement.png?raw=true)
 
+Calls the Show/Destroy/Close action on PopUpText/PopUpYesNo/PopUpVideo/PopUpTable/PopUpGauge/LocationMap
+
 ## SendElement
 ![SendElement](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/SendElement.png?raw=true)
+
+Sends an email to the recipient.
 
 ## SendEmailBlock
 ![SendEmailBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/SendEmailBlock.png?raw=true)
 
+Sends an email to the recipient.
+
 ## Elements
 ![Elements](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/Elements.png?raw=true)
+
+Returns the technical name of the given element.
 
 ## XYVECTOR
 ![XYVector](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/XYVECTOR.png?raw=true)
 
+Returns a Vector with x and y coordinates.
+
 ## XYZVECTOR
 ![XYZVECTOR](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/XYZVECTOR.png?raw=true)
 
+Returns a vector with x, y, and z coordinates.
+
 ## ReplicationBlock
 ![ReplicationBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/ReplicationBlock.png?raw=true)
+
+Replicates the given game object.
