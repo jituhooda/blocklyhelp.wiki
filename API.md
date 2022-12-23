@@ -27,7 +27,7 @@ Create two dictionaries: one for the body and one for the header.
 The body contains two parameters:
 * sn: The serial number of the target printer. The printer should be connected to the internet.
     * Default value: XXRAN222202382
-* zpl_file: This can contain either a string of ZPL Code, or the actual name of a panel that contains the design and information of the label.
+* zpl_file: This can contain either a string of ZPL Code, or the actual name of a panel that contains the design and information of the label. ![](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/ZebraAPIPanelNameExample.png?raw=true)
 
 The header contains two parameters:
 * tenant: The tenant key of the user
