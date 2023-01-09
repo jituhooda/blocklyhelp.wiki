@@ -37,3 +37,11 @@ The header contains two parameters:
     * Default value: lPmiGtG0NNexpecjZgO7tpWJF9ywHDko
 
 The URL is: https://api.zebra.com/v2/devices/printers/send
+
+### Setup
+
+Make an account with Zebra and follow their instructions to get your SendFileToPrinter API key and tenant key.
+
+Add your printer to your account to make sure that it's linked to your API key and tenant.
+
+In the Zebra Printer Setup Utilities, make sure that the printer's language is set to accept 'ZPL.' On the Android app (Printer Setup Utilities), you can do this by connecting to the printer, then going to Device Language>Current Device Language>Set Device Language>Command Language>XML and ZPL (or Zebra Programming Language)
