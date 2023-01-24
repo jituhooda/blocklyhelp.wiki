@@ -42,8 +42,14 @@ Returns the selected date.
 ## EncodeDecodeBlock
 ![EncodeDecodeBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/EncodeDecodeBlock.png?raw=true)
 
+* Encodes the input text to an encoded UTF-8 string
+* Decodes the encoded UTF-8 string 
+
 ## EncodeDecodeListBlock
 ![EncodeDecodeListBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/EncodeDecodeListBlock.png?raw=true)
+
+* Encodes the input text to an encoded UTF-8/ASCII/HEX string
+* Decodes the encoded UTF-8/ASCII/HEX/Byte string 
 
 ## ShowContentWithFileBlock
 ![ShowContentWithFileBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/ShowContentWithFileBlock.png?raw=true)
