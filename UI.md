@@ -100,6 +100,21 @@ Returns a vector with x, y, and z coordinates.
 Replicates the given game object.
 
 # UI Element Properties
+
+## Common Properties
+
+* AlignParentSize
+* Color
+* DestroySiblings - Set to true to destroy siblings
+* DestroySelf - Set to true to destroy self
+* DestroyParent - Set to true to destroy parent
+* DestroyChildren - Set to true to destroy children
+* ParentContainer - Sets the parent of this UI element
+* isActive - Set to false to hide, set to true to show. If UI element is a canvas, switch to that canvas
+* isBorder - Set to true to display a border around this UI element
+* isDraggable - Set to true to allow the element to be dragged on the screen by holding down on it with a finger
+* isVisible - Set to false to hide, set to true to show
+
 ## Image
 * Barcode: the image will change its picture to a Code 128 barcode if you assign a value to it.
 * QR code: the image will change its picture to a QR code if you assign a value to it.
