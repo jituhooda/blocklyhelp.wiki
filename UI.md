@@ -114,7 +114,27 @@ Replicates the given game object.
 * isBorder - Set to true to display a border around this UI element
 * isDraggable - Set to true to allow the element to be dragged on the screen by holding down on it with a finger
 * isVisible - Set to false to hide, set to true to show
+* TouchSensitive - **NOTE: Currently does nothing**
+* ImageSource - URL of an image that will be displayed as the button
+* SourceAsset - Sets the button as the selected asset
+* ShowCard - Create a popup card of this UI element
 
 ## Image
 * Barcode: the image will change its picture to a Code 128 barcode if you assign a value to it.
 * QR code: the image will change its picture to a QR code if you assign a value to it.
+
+## Button
+* InfoValue - **NOTE: Currently does nothing**
+* IsCameraAction - If set to true, opens the camera on button click
+* MediaType
+* MediaContent
+* MediaName
+
+## Date Input Field
+* Day - Numeric day of the current month
+* Date - A text representation of the date
+* DateFormat - Sets the date format that will be returned for the Date property
+* Month - Can be set as either a number between 1-12 or the name of a month
+* Year - Sets the year
+* WeekStartDate - **NOTE: Currently does nothing**
+* WeekEndDate - **NOTE: Currently does nothing**
