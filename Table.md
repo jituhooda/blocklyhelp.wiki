@@ -2,6 +2,54 @@
 
 InstantAR provides features that allow users to edit and display data in different ways using tables. Most table blocks require users to create tables under the "My Assets" menu on the side of the development website. Table assets can then be accessed through blockly.
 
+# Properties
+* TitleBackgroundColor
+* TitleFont
+* TitleFontStyle
+* TitleFontSize
+* TitleTextColor
+* TitleTextAlignment
+* TitleTextHorizontalOverflow
+** Wrap - Text that goes out of bounds will be go on the next line
+** Overflow - Text that goes out of bounds will continue going out of bounds until a newline on the text
+* TitleTextVerticalOverflow
+** Truncate - Extra lines will be cut off
+** Overflow - Extra lines will continue going out of bounds
+* TitleTextBestFit - If the text is too big to fit inside the bounds, shrink the font size until the entire text can fit
+* TitleHeight
+* TitleName
+* HeaderBackgroundColor
+* HeaderMinHeight
+* HeaderFont
+* HeaderFontStyle
+* HeaderFontSize
+* HeaderTextColor
+* HeaderTextAlignment
+* HeaderTextHorizontalOverflow
+** Wrap - Text that goes out of bounds will be go on the next line
+** Overflow - Text that goes out of bounds will continue going out of bounds until a newline on the text
+* HeaderTextVerticalOverflow
+** Truncate - Extra lines will be cut off
+** Overflow - Extra lines will continue going out of bounds
+* RowEvenColor - Note: The first row has an index of 0, so the first row is an even row
+* RowOddColor - Note: The first row has an index of 0, so the first row is an even row
+* RowMinHeight
+* RowFont
+* RowFontStyle
+* RowFontSize
+* RowTextColor
+* RowTextAlignment
+* RowTextHorizontalOverflow
+** Wrap - Text that goes out of bounds will be go on the next line
+** Overflow - Text that goes out of bounds will continue going out of bounds until a newline on the text
+* RowTextVerticalOverflow
+** Truncate - Extra lines will be cut off
+** Overflow - Extra lines will continue going out of bounds
+* BorderColor
+* ColumnLineWidth
+* RowLineWidth
+* UseLocalContent - If set to true, use the data directly set in the table from 'My Assets'
+
 # Blocks
 
 ## UpdateTablePropertyBlock
