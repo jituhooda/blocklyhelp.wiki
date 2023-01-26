@@ -138,3 +138,10 @@ Replicates the given game object.
 * Year - Sets the year
 * WeekStartDate - **NOTE: Currently does nothing**
 * WeekEndDate - **NOTE: Currently does nothing**
+
+## Input Field
+* TextColor - Color of text
+* Color - Background color
+* ReadOnly - Set to true to be read only, set to false to be interactable
+* FontSize
+* Label - Set the current input field text to the given input
