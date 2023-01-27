@@ -117,7 +117,14 @@ Replicates the given game object.
 * TouchSensitive - **NOTE: Currently does nothing**
 * ImageSource - URL of an image that will be displayed as the button
 * SourceAsset - Sets the button as the selected asset
-* ShowCard - Create a popup card of this UI element
+* ShowCard - Create a popup card of this UI element'
+* Font
+* FontSize
+* FontStyle
+
+## Popups
+* PopupResponse
+* PopupMessage - The message displayed on the popup element
 
 ## Image
 * Barcode: the image will change its picture to a Code 128 barcode if you assign a value to it.
@@ -145,3 +152,33 @@ Replicates the given game object.
 * ReadOnly - Set to true to be read only, set to false to be interactable
 * FontSize
 * Label - Set the current input field text to the given input
+
+## Search Input Field
+* ResultList - A list of every option that can be searched through
+
+## Dropdown
+* OptionList - The list of options that the user sees and can select from
+* LinkedList - Linked values that correspond to each item and can be access with the 'LinkedAtIndex' property
+* LinkedLists - A dictionary of all linked lists. An individual linked list can be accessed with the assigned key.
+* SelectedItem - The currently selected option
+* LinkedItem - Returns the linked item from the linked list with the 'listKey' key. This item corresponds with the currently selected option.
+* SelectedItemAt - The index of the currently selected item
+
+## Text
+* Label - The displayed text
+* HyperLink - The link this text takes the user if pressed
+
+## Slider
+* HandleColor - The color of the circular handle
+* FilledColor - The color of the area that the current value goes up to
+* Background Color - The color of the area that the current value does not go up to
+* CurrentValue - The current value of the slider
+* MaxValue - The maximum value of the slider
+* MinValue - The minimum value of the slider
+
+## Toggle
+* IsOn - The current state of the toggle
+
+## Map
+* isVisible - Set to true to make a new popup map, set to false to close the map
+* MapRefresh - Set to true to refresh the map (Note: Will also refresh if set to false)
