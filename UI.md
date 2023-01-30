@@ -103,8 +103,8 @@ Replicates the given game object.
 
 ## Common Properties
 
-* AlignParentSize
-* Color
+* AlignParentSize - **TODO**
+* Color - Text color
 * DestroySiblings - Set to true to destroy siblings
 * DestroySelf - Set to true to destroy self
 * DestroyParent - Set to true to destroy parent
@@ -118,12 +118,12 @@ Replicates the given game object.
 * ImageSource - URL of an image that will be displayed as the button
 * SourceAsset - Sets the button as the selected asset
 * ShowCard - Create a popup card of this UI element'
-* Font
-* FontSize
-* FontStyle
+* Font - Font of text inside the element
+* FontSize - Size of text inside the element
+* FontStyle - Style (normal, bold, italic) of text inside the element
 
 ## Popups
-* PopupResponse
+* PopupResponse - **TODO**
 * PopupMessage - The message displayed on the popup element
 
 ## Image
@@ -133,9 +133,9 @@ Replicates the given game object.
 ## Button
 * InfoValue - **NOTE: Currently does nothing**
 * IsCameraAction - If set to true, opens the camera on button click
-* MediaType
-* MediaContent
-* MediaName
+* MediaType - **TODO**
+* MediaContent - **TODO**
+* MediaName - **TODO**
 
 ## Date Input Field
 * Day - Numeric day of the current month
@@ -150,7 +150,6 @@ Replicates the given game object.
 * TextColor - Color of text
 * Color - Background color
 * ReadOnly - Set to true to be read only, set to false to be interactable
-* FontSize
 * Label - Set the current input field text to the given input
 
 ## Search Input Field
