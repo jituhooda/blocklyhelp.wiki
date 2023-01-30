@@ -4,6 +4,13 @@ API blocks interface with third party APIs.
 
 # Blocks
 
+## QueryAndOr
+Returns true/false for the given conditions in two input fields, generally used in API queries.
+
+## NodeValue
+
+* Returns the **keys/value** of the elements based on conditions that relate to the input node (a.k.a level)
+
 ## BuildAndExecuteURLQuery
 
 ![BuildAndExecuteURLQuery](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteURLQuery.png?raw=true)
