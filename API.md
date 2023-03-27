@@ -25,7 +25,7 @@ Requests can be sent with different parameters required for certain HTTP request
 * Service Suffix
 * Headers - The headers of the HTTP request. The value should be a dictionary.
 * Filter at Node - Filters out nodes that don't match the input.
-* Time to Live - If set, how long in seconds the request should wait for a response before force continuing.
+* Time to Live - If set, how long the request should wait for a response before force continuing.
 * Returns - If set, returns the keys/values of the input node, where node is the key of the response json
 * Call Type - Determines if this API request is synchronous or asynchronous. I.e. if the execution of the blocks after this call should wait until the API gets a response.
 ** NOTE: If asynchronous, note that currently GET requests won't return a value.
