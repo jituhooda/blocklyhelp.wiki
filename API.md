@@ -19,10 +19,16 @@ Build and execute URL query is the main block to access other APIs. There are fi
 
 ![Parameters](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteURLQuery-Parameters.png?raw=true)
 
-Requests can be sent with different parameters required for certain HTTP requests: Body, Parameter, Service Suffix, Headers, Filter at Node, and Time to Live. Body, Parameter, and Headers use dictionaries as arguments.
-
-* Asynchronous operations
-  * Asynchronous web requests are supported, but it does not return a value back to Blockly. This will keep executing blocks below the request while it runs in the background. In order to use this feature, add Headers to the request, then add a key-value pair with the keys of: "async"/"Async"/"ASYNC" and the value of a boolean set to true
+Requests can be sent with different parameters required for certain HTTP requests
+* Body - The body of the HTTP request. The value should be a dictionary.
+* Parameter - The parameters of the HTTP request. The value should be a dictionary.
+* Service Suffix
+* Headers - The headers of the HTTP request. The value should be a dictionary.
+* Filter at Node - Filters out nodes that don't match the input.
+* Time to Live - If set, how long in seconds the request should wait for a response before force continuing.
+* Returns - If set, returns the keys/values of the input node, where node is the key of the response json
+* Call Type - Determines if this API request is synchronous or asynchronous. I.e. if the execution of the blocks after this call should wait until the API gets a response.
+** NOTE: If asynchronous, note that currently GET requests won't return a value.
 
 # Specific APIs
 
