@@ -17,7 +17,7 @@ Returns true/false for the given conditions in two input fields, generally used 
 
 Build and execute URL query is the main block to access other APIs. There are five HTTP request types: Get, Post, Put, Patch, and Delete.
 
-![Parameters](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteURLQuery-Parameters.png?raw=true)
+![Parameters](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteURLQuery-Parameters-v2.png?raw=true)
 
 Requests can be sent with different parameters required for certain HTTP requests
 * Body - The body of the HTTP request. The value should be a dictionary.
