@@ -121,6 +121,9 @@ Replicates the given game object.
 * Font - Font of text inside the element
 * FontSize - Size of text inside the element
 * FontStyle - Style (normal, bold, italic) of text inside the element
+* RoundCorner - A value from [0, 10], where 0 is a sharp corner and 10 will result in the smallest dimension resembling a circle. Supported UI elements are: Images, Buttons, Dropdowns, Input Fields
+* BorderWidth - The width of the border in pixels.
+* BorderColor - The color of the border.
 
 ## Popups
 * PopupResponse - **TODO**
@@ -162,6 +165,9 @@ Replicates the given game object.
 * SelectedItem - The currently selected option
 * LinkedItem - Returns the linked item from the linked list with the 'listKey' key. This item corresponds with the currently selected option.
 * SelectedItemAt - The index of the currently selected item
+* ItemBorderColor - The color of the separator between the dropdown and the list, and the options in the list
+* ItemBorderWidth - The width of the item separators
+* ItemSeparation - The space in between the dropdown options
 
 ## Text
 * Label - The displayed text
