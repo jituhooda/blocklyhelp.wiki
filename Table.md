@@ -176,6 +176,10 @@ Selects the last row. Equivalent to row #1 from the end.
 
 Returns a list of of dictionaries, where each each element is a row, and each dictionary is that row's columns and values, where each key is a column name. This list can be assigned to a table using the **JSON** variation of **TableBlock**.
 
+## TableGetRowsWithSearchTextBlock
+
+Returns a new table with the rows and values set by searching the input table for rows with the given keywords.
+
 ## TableGetColumnFromRowBlock
 
 Returns the value of the cell in the specified **Column Name** of the selected **Row**.
@@ -391,3 +395,17 @@ Returns how many rows are in the table.
 ![SearchBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SearchBlock.png?raw=true)
 
 # TODO
+
+## GenericWhereOperator
+
+A utility block that selects rows where the value at the column specified by the left input matches the input on the right.
+
+## GenericWhereAndOr
+
+A utility block that selects rows from the results given by GenericWhereOperator blocks.
+
+## TableSetDeleteConditionalBlock
+
+A block that uses GenericWhereOperator and GenericWhereAndOr blocks to perform operations on multiple rows at the same time.
+
+## GetAssetTablesBlock
