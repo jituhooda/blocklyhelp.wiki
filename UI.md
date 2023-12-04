@@ -168,6 +168,9 @@ Replicates the given game object.
 * ItemBorderColor - The color of the separator between the dropdown and the list, and the options in the list
 * ItemBorderWidth - The width of the item separators
 * ItemSeparation - The space in between the dropdown options
+* IconList - **List only** - A list of image URLs that are displayed to the left of the text of the option if icons are enabled. The icons map 1-to-1 to options by index.
+# isIcon - **List only, to be implemented** - If set to true, show icons to the left of the option. Otherwise, hide icons.
+# DefaultIcon - **List only, to be implemented** - The image URL of default icons for options. If the option doesn't have an icon or the image URL could not be downloaded, use this URL as the icon instead.
 
 ## Text
 * Label - The displayed text
