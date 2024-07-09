@@ -104,6 +104,11 @@ Replicates the given game object.
 
 Updates the selected property (in the example, the property is Attributes), for all replicated objects that were made from the original selected object.
 
+## IterateReplicationBlock
+![IterateReplicationBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/ForEachReplicated.png?raw=true)
+
+Loops through each replicated object that was created from the selected object. While inside this loop, all references to the selected object and its children will select the current replicated object.
+
 # UI Element Properties
 
 ## Common Properties
