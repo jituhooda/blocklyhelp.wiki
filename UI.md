@@ -99,6 +99,11 @@ Returns a vector with x, y, and z coordinates.
 
 Replicates the given game object.
 
+## updateReplicateProperty
+![updateReplicateProperty](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/SetAllReplicatedBlock.png?raw=true)
+
+Updates the selected property (in the example, the property is Attributes), for all replicated objects that were made from the original selected object.
+
 # UI Element Properties
 
 ## Common Properties
