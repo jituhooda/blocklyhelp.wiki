@@ -70,6 +70,10 @@ Table variables can be used in place of tables from My Assets.
 
 ![Table variable Example](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/Table-Variable-Usage-Example.png?raw=true)
 
+## ShowTableWithCardBlock
+
+Create cards under the selected parent container using the data from each row of a table. If the card has a child that matches the name of a column in the table, the card will attempt to match the cell data from that row and column.
+
 ## ShowTableBlock
 
 ![ShowTableBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/ShowTableBlock.png?raw=true)
