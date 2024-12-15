@@ -3,6 +3,9 @@
 [Platform Overview](https://github.com/jituhooda/blocklyhelp/wiki/Platform-Overview)
 
 [Getting Started](https://github.com/jituhooda/blocklyhelp/wiki/Getting-Started)
+- [Registration and Account Setup](https://github.com/jituhooda/blocklyhelp/wiki/Registration-and-Account-Setup)
+- [First Project](https://github.com/jituhooda/blocklyhelp/wiki/First-Project)
+- [Onboarding Tutorials](https://github.com/jituhooda/blocklyhelp/wiki/Onboarding-Tutorials)
 
 [Core Functionalities](https://github.com/jituhooda/blocklyhelp/wiki/Core-Functionalities)
 
