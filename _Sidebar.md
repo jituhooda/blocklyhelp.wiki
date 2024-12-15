@@ -1,7 +1,11 @@
-[Home](https://github.com/jituhooda/blocklyhelp/wiki) 
-[Platform Overview](https://github.com/jituhooda/blocklyhelp/wiki/Platform-Overview) 
-[Getting Started](https://github.com/jituhooda/blocklyhelp/wiki/Getting-Started) 
-[Core Functionalities](https://github.com/jituhooda/blocklyhelp/wiki/Core-Functionalities) 
+[Home](https://github.com/jituhooda/blocklyhelp/wiki)
+
+[Platform Overview](https://github.com/jituhooda/blocklyhelp/wiki/Platform-Overview)
+
+[Getting Started](https://github.com/jituhooda/blocklyhelp/wiki/Getting-Started)
+
+[Core Functionalities](https://github.com/jituhooda/blocklyhelp/wiki/Core-Functionalities)
+
 - [My Projects](https://github.com/jituhooda/blocklyhelp/wiki/My-Projects)
 - [UIElements](https://github.com/jituhooda/blocklyhelp/wiki/UIElements)
 - [Logic](https://github.com/jituhooda/blocklyhelp/wiki/Logic)
