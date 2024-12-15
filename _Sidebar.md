@@ -11,7 +11,16 @@
 - [UIElements](https://github.com/jituhooda/blocklyhelp/wiki/UIElements)
 
 - [Logic](https://github.com/jituhooda/blocklyhelp/wiki/Logic)
-  - [Categories](https://github.com/jituhooda/blocklyhelp/wiki/Logic)
+  - [Logic Categories](https://github.com/jituhooda/blocklyhelp/wiki/Logic-Categories)
+    - [API](https://github.com/jituhooda/blocklyhelp/wiki/API)
+    - [Bluetooth](https://github.com/jituhooda/blocklyhelp/wiki/Bluetooth)
+    - [Camera Events](https://github.com/jituhooda/blocklyhelp/wiki/Camera-Events)
+    - [Dictionary](https://github.com/jituhooda/blocklyhelp/wiki/Dictionary)
+    - [Events](https://github.com/jituhooda/blocklyhelp/wiki/Events)
+    - [Lists](https://github.com/jituhooda/blocklyhelp/wiki/Lists)
+    - [Table](https://github.com/jituhooda/blocklyhelp/wiki/Table)
+    - [Text](https://github.com/jituhooda/blocklyhelp/wiki/Text)
+    - [UIElements](https://github.com/jituhooda/blocklyhelp/wiki/UI)
 
 - [My Assets](https://github.com/jituhooda/blocklyhelp/wiki/My-Assets)
 
