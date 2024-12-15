@@ -2,25 +2,25 @@
 
 [Platform Overview](https://github.com/jituhooda/blocklyhelp/wiki/Platform-Overview)
 
-[Getting Started](https://github.com/jituhooda/blocklyhelp/wiki/Database#:~:text=Events-,Getting%20Started,-Lists)
+[Getting Started](https://github.com/jituhooda/blocklyhelp/wiki/Getting-Started)
 
-[Core Functionalities](https://github.com/jituhooda/blocklyhelp/wiki/Database#:~:text=Core%20Functionalities)
+[Core Functionalities](https://github.com/jituhooda/blocklyhelp/wiki/Core-Functionalities)
 
-- [My Projects](https://github.com/jituhooda/blocklyhelp/wiki/Database#:~:text=My%20Assets-,My%20Projects,-Platform%20Overview)
+- [My Projects](https://github.com/jituhooda/blocklyhelp/wiki/My-Projects)
 
-- [UIElements](https://github.com/jituhooda/blocklyhelp/wiki#:~:text=UI-,UIElements,-User%20Guides)
+- [UIElements](https://github.com/jituhooda/blocklyhelp/wiki/UIElements)
 
-- [Logic](https://github.com/jituhooda/blocklyhelp/wiki#:~:text=Lists-,Logic,-My%20Assets)
+- [Logic](https://github.com/jituhooda/blocklyhelp/wiki/Logic)
 
-- [My Assets](https://github.com/jituhooda/blocklyhelp/wiki#:~:text=Logic-,My%20Assets,-My%20Projects)
+- [My Assets](https://github.com/jituhooda/blocklyhelp/wiki/My-Assets)
 
-- [REST API](https://github.com/jituhooda/blocklyhelp/wiki#:~:text=Reference%20Materials-,REST%20API,-System%20Variables)
+- [REST API](https://github.com/jituhooda/blocklyhelp/wiki/REST-API)
 
-- [Workflow](https://github.com/jituhooda/blocklyhelp/wiki#:~:text=User%20Guides-,Workflow,-Home)
+- [Workflow](https://github.com/jituhooda/blocklyhelp/wiki/Workflow)
 
-- [Database](https://github.com/jituhooda/blocklyhelp/wiki#:~:text=Core%20Functionalities-,Database,-Dictionary)
+- [Database](https://github.com/jituhooda/blocklyhelp/wiki/Database)
 
-[User Guides](https://github.com/jituhooda/blocklyhelp/wiki#:~:text=UIElements-,User%20Guides,-Workflow)
+[User Guides](https://github.com/jituhooda/blocklyhelp/wiki/User-Guides)
 
 - [Common Workflows & Use Cases](https://github.com/jituhooda/blocklyhelp/wiki/Common-Workflows-&-Use-Cases)
 
