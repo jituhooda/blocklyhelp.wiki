@@ -1,11 +1,11 @@
-# Installation & Setup:
-* Installing prerequisites
-* Cloning & configuring repositories
-* Initializing the platform on your local machine or server
+# Registration and Account Setup
+* Registration prerequisites
+* Setting up account and user id
+* Accessing the platform
 # First Project:
-* Creating your first application or module
+* Creating your first application
 * Running the basic example
-* Understanding the project directory structure
+* Understanding the project structure
 # Onboarding Tutorials:
 * Step-by-step guided tutorials for beginners
 * Introduction to the user interface and navigation
