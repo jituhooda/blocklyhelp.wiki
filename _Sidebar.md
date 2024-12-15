@@ -1,6 +1,6 @@
-[Home](https://github.com/jituhooda/blocklyhelp/wiki#:~:text=Find%20a%20page%E2%80%A6-,Home,-API)
+[Home](https://github.com/jituhooda/blocklyhelp/wiki)
 
-[Platform Overview](https://github.com/jituhooda/blocklyhelp/wiki/Database#:~:text=My%20Projects-,Platform%20Overview,-Architecture%20%26%20Core%20Concepts)
+[Platform Overview](https://github.com/jituhooda/blocklyhelp/wiki/Platform-Overview)
 
 [Getting Started](https://github.com/jituhooda/blocklyhelp/wiki/Database#:~:text=Events-,Getting%20Started,-Lists)
 
