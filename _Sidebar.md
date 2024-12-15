@@ -11,7 +11,7 @@
 - [UIElements](https://github.com/jituhooda/blocklyhelp/wiki/UIElements)
 
 - [Logic](https://github.com/jituhooda/blocklyhelp/wiki/Logic)
--- [Categories](https://github.com/jituhooda/blocklyhelp/wiki/Logic)
+  - [Categories](https://github.com/jituhooda/blocklyhelp/wiki/Logic)
 
 - [My Assets](https://github.com/jituhooda/blocklyhelp/wiki/My-Assets)
 
