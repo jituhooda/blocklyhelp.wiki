@@ -65,5 +65,6 @@ eMachine Labs is a **low-code/no-code platform** designed to help anyone create 
 ## Ready to Build?
 Unlock your creativity without worrying about complex coding. **eMachine Labs** empowers you to bring your ideas to life—faster, smarter, and without the learning curve of traditional programming.
 
-[**Get Started Now**](https://www.emachinelabs.com)  
+[**Getting Started Now**](https://github.com/jituhooda/blocklyhelp/wiki/Getting-Started)
+
 *Experience the simplicity and power of visual application development.*
