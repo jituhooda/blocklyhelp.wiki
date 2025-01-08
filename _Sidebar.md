@@ -34,3 +34,4 @@
 - [Performance Optimization](https://github.com/jituhooda/blocklyhelp/wiki/Performance-Optimization)
 
 [Troubleshooting & FAQ](https://github.com/jituhooda/blocklyhelp/wiki/Troubleshooting-&-FAQ)
+[Release Notes](https://github.com/jituhooda/blocklyhelp/wiki/Release-Notes)
