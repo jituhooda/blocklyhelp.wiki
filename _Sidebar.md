@@ -9,6 +9,7 @@
 - [My Projects](https://github.com/jituhooda/blocklyhelp/wiki/My-Projects)
   - [Application Configuration](https://github.com/jituhooda/blocklyhelp/wiki/Application-Configuration)
 - [UIElements](https://github.com/jituhooda/blocklyhelp/wiki/UIElements)
+  - [Common UI Element Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties)
   - [Canvas](https://github.com/jituhooda/blocklyhelp/wiki/Canvas)
   - [Panel](https://github.com/jituhooda/blocklyhelp/wiki/Panel)
   - [Button](https://github.com/jituhooda/blocklyhelp/wiki/Button)
