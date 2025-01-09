@@ -23,6 +23,7 @@ Most UI elements in eMachine Labs share a set of common properties that control 
 ### Transform (Scale & Rotation)
 - **Description**: Additional transform controls, such as scale (e.g., **100** = 100% size) and rotation (in degrees).
 - **Usage**: Slight rotations for design aesthetics or scaled-up elements for emphasis.
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/92e04d05-57c1-4dea-96cc-3c545d9a893d" />
 
 ---
 
@@ -39,6 +40,7 @@ Most UI elements in eMachine Labs share a set of common properties that control 
 ### Logic Name
 - **Description**: An optional, more human-readable label for use in logic or scripting.
 - **Usage**: Makes it easier for you (and your team) to remember what each element is supposed to do when working in the visual logic editor.
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/4132a2c5-b59b-42bc-88df-f7e4043def98" />
 
 ---
 
@@ -73,6 +75,7 @@ Certain elements, such as **Buttons**, **Text**, or **Labels**, include text-spe
 7. **Best Fit**  
    - **Description**: Automatically adjusts the text size to fit within the element’s width and height.  
    - **Usage**: Ideal for responsive layouts or dynamic content to avoid clipping.
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/ee6d82f4-68ca-426d-b6eb-6b884f383abb" />
 
 ---
 
@@ -87,6 +90,7 @@ Attributes provide a way to attach additional data to UI elements, beyond the ba
 - **ImageAttribute**: References image files, can be selected from existing images or icons from popup which comes after clicking value input (e.g., `plus.png`).  
 - **ColorAttribute**: Stores color values (e.g., a red dot shown in the screenshot).  
 - **Access**: May indicate user roles or permissions (e.g., “Allowed” or “Not Allowed”).
+<img width="410" alt="image" src="https://github.com/user-attachments/assets/56363ecc-ab05-4b61-8f6c-a64b85278f34" />
 
 ### Usage
 1. **Add/Edit Attributes**  
@@ -136,6 +140,7 @@ When a UI element (such as a **Panel**) can contain other elements, you’ll fin
 - **Spacing**  
   - **Description**: Controls the gap between child elements themselves (e.g., margin between items in a row).  
   - **Usage**: Useful for neatly separating items in a list or evenly spacing buttons.
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/84bb2b2f-6b69-42f8-b67e-939ac54c5e05" />
 
 ---
 
@@ -176,6 +181,7 @@ When a UI element (such as a **Panel**) can contain other elements, you’ll fin
   - **Property Name**: `isActive`  
   - **Property Value**: `true`  
   - **Meaning**: Enables or activates the `Calendar-0` element, making it interactive.
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/78cdebf7-a3cc-4821-b152-b27593171f8f" />
 
 ---
 
