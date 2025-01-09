@@ -10,12 +10,12 @@ A **Toggle** is an interactive switch-like control that represents an **on/off**
    - A Toggle is typically used wherever you need a binary choice (e.g., enabling/disabling a feature, turning something on/off).
 
 2. **Common Properties**
-   - **Transform**: Adjust position and size (in pixels or percentages).  
-   - **Properties**: Control visibility, IDs, and logic naming.  
-   - **Attributes**: Attach metadata or custom data points for advanced logic.  
-   - **Event Actions**: Define behaviors for state changes (e.g., toggling triggers a workflow or updates other UI elements).  
-   - **Text (For Text-Based Elements)**: If you use text labels on the toggle, you can customize fonts, colors, alignment, etc.  
-   - See our [Common Properties](#) guide for further details.
+   - **Transform**: Adjust position and size (in pixels or percentages). See [1. Transform](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#1-transform)
+   - **Properties**: Control visibility, IDs, and logic naming. See [2. Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#2-properties)
+   - **Attributes**: Attach metadata or custom data points for advanced logic. See [4. Attributes](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#4-attributes)
+   - **Event Actions**: Define behaviors for state changes (e.g., toggling triggers a workflow or updates other UI elements). See [2. Event Actions](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#2-event-actions)
+   - **Text (For Text-Based Elements)**: If you use text labels on the toggle, you can customize fonts, colors, alignment, etc. See [3. Text (For Text-Based Elements)](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#3-text-for-text-based-elements)
+   - See our [Common UI Element Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties) guide for further details.
 
 ---
 
