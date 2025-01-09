@@ -31,7 +31,8 @@ You can build your first app in two ways: **start from scratch** or **import exi
 ## 1. New Application Creation
 
 1. **First Project Creation**  
-   - Click on **Create New Project**. A pop-up window will appear to walk you through the setup.
+   - Click on **Click here to create new project** in the center of the screen. A pop-up window will appear to walk you through the setup.
+<img width="1745" alt="image" src="https://github.com/user-attachments/assets/230f13d2-a17f-49c9-97ea-ffc8e31971c4" />
 
 2. **If You Already Have Projects**  
    - Click on the **project icon** (or **project name**) in the top-left corner.  
