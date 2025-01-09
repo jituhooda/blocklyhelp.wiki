@@ -68,6 +68,21 @@ In eMachine Labs, **UI Elements** are the building blocks of your application’
 
 ---
 
+## Adding Elements With Shortcuts
+
+1. **Convenient Options to Place Elements on Panel**  
+   - Apart from dragging and dropping an element on a panel, you can do a right mouse click and add elements from context menu.  
+   - If you notice, it also provides options to use short cuts as well to place elements. Simply select the Panel/Canvas in Hierarchy view and use shortcuts to place elements
+   - Alternatively user either can type in bottom navigation (Terminal) like **Create a large red button** or simply speak while clicking microphone icon in top right corner menu.
+<img width="496" alt="image" src="https://github.com/user-attachments/assets/8166abee-8fec-4a62-872b-7de1fbd23fd7" />
+
+2. **Basic Operations (Cut/Copy/Paste)**
+   - You can use the keyboard short cuts for basic operations like cut, copy, paste and delete
+   - Additionally you can use either the icons in top bar in central screen for these operations or use right mouse button click context menu
+   - In order to paste an element, simply copy the element which needs to be repeated, select panel where you want to copy and use any of the above ways to paste.
+
+---
+
 ## Best Practices
 
 - **Keep It Minimal**: Start with core elements and only add what’s necessary for your app’s function. Overcrowding your UI can lead to a confusing user experience.  
