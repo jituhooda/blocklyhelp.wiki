@@ -37,7 +37,7 @@ In addition to the above, Buttons feature specialized style controls (shown in t
   1. **Highlighted**  
   2. **Pressed**  
   3. **Selected**  
-- **Usage**: Each state can have its own text (e.g., “Hover Me,” “Pressed,” “Selected”). These are configured just like any [Text-Based Element](#) property (font size, color, alignment, etc.).  
+- **Usage**: Each state can have its own text (e.g., “Hover Me,” “Pressed,” “Selected”). These are configured just like any [3. Text (For Text-Based Elements)](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#3-text-for-text-based-elements) property (font size, color, alignment, etc.).  
 - **Purpose**: Provide contextual or visual feedback to users as they hover, press, or select the button.
 
 ### 4. Transition Color
