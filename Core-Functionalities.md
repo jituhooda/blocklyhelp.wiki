@@ -15,16 +15,17 @@ The **My Projects** section is your starting point for creating, organizing, and
 
 ### Menus & Options
 - **New Project Button**: Opens a pop-up to choose your project creation method (From Scratch, From Existing App, AR, or Import).  
-- **UI element configurations**: Manage version control, environment settings, or user permissions.  
-- **Project Search & Filters**: Quickly find apps using search terms or category filters.
+- **UI element configurations**: Add, Edit or update UI elements.  
+- **AI assisted editing**: Use your voice or AI assistant to add, edit or update project configurations.
+- **Project Search & Filters**: Quickly find apps, UI elements in Hierarch.
 
 ---
 
 ## 2. UIElements
-In the **UIElements** section, you’ll design and manage the visual components of your application.
+In the **UIElements** section, you’ll find the list of all available UI elements for the visual components of your application.
 
 ### Key Features
-- **Drag-and-Drop Interface**: A library of pre-built components (buttons, text fields, images, etc.) that you can place on your app’s screen.  
+- **Drag-and-Drop Interface**: A library of pre-built components (Button, Map, Calendar, Sliders, text fields, images, etc.) that you can place on your app’s screen.  
 - **Customizable Elements**: Adjust properties like color, size, and style directly from the UI.  
 - **Responsive Layouts**: Ensure your design looks great across web, iOS, and Android devices.
 
@@ -40,9 +41,9 @@ In the **UIElements** section, you’ll design and manage the visual components 
 The **Logic** section is where you define your app’s behavior without writing a single line of code.
 
 ### Key Features
-- **Blockly-Based Editor**: A visual, block-based interface that helps you create event-driven actions, conditions, and function calls.  
+- **Blockly-Based Editor**: A visual, block-based interface that helps you create event-driven actions, conditions, function calls to start with.  
 - **AI Suggestions**: Auto-complete blocks or discover relevant logic flows guided by AI.  
-- **Debugging & Testing**: Simulate and verify your logic immediately within the platform.
+- **Enterprise Blocks**: Explore and use enterprise ready blocks like Stripe, Salesforce etc.
 
 ### Menus & Options
 - **Logic Blocks Library**: Access common programming constructs like loops, conditionals, function calls, and more.  
@@ -52,12 +53,12 @@ The **Logic** section is where you define your app’s behavior without writing 
 ---
 
 ## 4. My Assets
-The **My Assets** section allows you to store and manage files, images, and other resources used throughout your applications.
+The **My Assets** section allows you to store and manage icons, images, videos, documents and other resources used throughout your applications.
 
 ### Key Features
 - **Asset Management**: Upload images, videos, audio files, or documents that can be reused across different projects.  
 - **Folder Organization**: Keep your assets structured with folders and descriptive naming.  
-- **Version Control**: Update existing assets, maintain different versions, and revert to previous files if needed.
+- **Edit or update**: Update existing assets, maintain different folders, and change as needed.
 
 ### Menus & Options
 - **Upload/Import Assets**: Bring in new assets or batch-upload multiple files at once.  
@@ -67,10 +68,11 @@ The **My Assets** section allows you to store and manage files, images, and othe
 ---
 
 ## 5. API
-In the **API** section, you can create, integrate, and manage the REST endpoints that power your app’s data and external services.
+In the **API** section, you can import, create, integrate, and manage the REST endpoints that power your app’s data and external services.
 
 ### Key Features
-- **API Creation Wizard**: Automatically generate API endpoints or configure custom endpoints with fine-grained controls.  
+- **API Import, Add or update Wizard**: Upload Postman, Swagger collections, add manually and update APIs and related configuration.  
+- **API Creation Wizard**: Automatically generate API endpoints or configure custom endpoints with fine-grained controls for Databases.  
 - **Data Mapping**: Define input parameters, request/response structures, and error handling.  
 - **Third-Party Integration**: Connect to external services such as payment gateways, social media platforms, or CRM tools.
 
@@ -85,13 +87,13 @@ In the **API** section, you can create, integrate, and manage the REST endpoints
 In the **Workflow** section, you can automate complex processes, orchestrating multiple tasks without writing code.
 
 ### Key Features
+- **AI driven Workflow Creation**: Use AI to create workflow for you. Simply say or type your requirement like 'Create loan application workflow' or 'design server deprecation process' and let AI take care of creation.  
 - **Visual Workflow Builder**: Drag and drop steps in a sequence to define your process logic.  
 - **Multi-Step Actions**: Trigger emails, database updates, or API calls based on the outcome of previous steps.  
 - **Condition-Based Flows**: Insert conditional branches to handle different scenarios (e.g., approval vs. rejection).
 
 ### Menus & Options
 - **Workflow Templates**: Start with ready-made workflows for common app functionalities (e.g., user onboarding, notifications).  
-- **Real-Time Monitoring**: Track the status of active workflows, identify bottlenecks, and get error alerts.  
 - **Integration Points**: Link workflows to APIs, databases, and UI elements, ensuring a cohesive experience.
 
 ---
@@ -101,7 +103,7 @@ The **Database** section is where you create and manage your application’s dat
 
 ### Key Features
 - **Schema Designer**: Add tables, define fields, and configure data types using a visual interface.  
-- **AI-Assisted Modeling**: Get recommendations for optimal table relationships and indices.  
+- **AI-Assisted Modeling**: Get recommendations for creating full blown schemas to table creations and configuring relationships and indices.  
 - **Data Explorer**: View, edit, and search through live data records directly from the platform.
 
 ### Menus & Options
