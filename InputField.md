@@ -10,11 +10,11 @@ An **InputField** allows users to enter text or numeric data, making it essentia
    - Users type in free-form text, numbers, passwords, and more, depending on the configured **Content Type**.
 
 2. **Common Properties**
-   - **Transform**: Position and size the InputField (pixels or percentages).  
-   - **Properties**: Control visibility, element ID, logic name, etc.  
-   - **Attributes**: Attach custom data or flags for advanced logic.  
-   - **Event Actions**: Define what should happen when the user modifies or submits the field (e.g., call an API, navigate, validate entry).  
-   - (See the [Common Properties](#) guide for more information.)
+   - **Transform**: Position and size the InputField (pixels or percentages). See [Transform](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#1-transform)
+   - **Properties**: Control visibility, element ID, logic name, etc. See [Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#2-properties)
+   - **Attributes**: Attach custom data or flags for advanced logic. See [Attributes](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#4-attributes)
+   - **Event Actions**: Define what should happen when the user modifies or submits the field (e.g., call an API, navigate, validate entry). See [Event Actions](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#2-event-actions) 
+   - (See the [Common UI Element Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties) guide for more information.)
 
 ---
 
