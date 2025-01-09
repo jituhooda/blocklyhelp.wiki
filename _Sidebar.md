@@ -7,6 +7,7 @@
 [Core Functionalities](https://github.com/jituhooda/blocklyhelp/wiki/Core-Functionalities)
 
 - [My Projects](https://github.com/jituhooda/blocklyhelp/wiki/My-Projects)
+  - [Application Configuration](https://github.com/jituhooda/blocklyhelp/wiki/Application-Configuration)
 - [UIElements](https://github.com/jituhooda/blocklyhelp/wiki/UIElements)
 - [Logic](https://github.com/jituhooda/blocklyhelp/wiki/Logic)
   - [Logic Categories](https://github.com/jituhooda/blocklyhelp/wiki/Logic-Categories)
