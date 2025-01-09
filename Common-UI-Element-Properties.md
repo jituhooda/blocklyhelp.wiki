@@ -104,6 +104,111 @@ Attributes provide a way to attach additional data to UI elements, beyond the ba
 
 ---
 
+# Additional Layout & Event Features
+
+Beyond the common properties that all UI elements share, eMachine Labs provides more advanced configuration panels for managing **children layout** (how nested elements are arranged) and **event actions** (dynamic behaviors triggered by user interactions or system events). The following sections introduce these features and outline how to use them effectively.
+
+---
+
+## 1. Children Layout
+
+When a UI element (such as a **Panel**) can contain other elements, you’ll find the **Children Layout** section. This panel defines how child elements are positioned and spaced within their parent container.
+
+### 1.1 Panel Layout Controls
+
+- **Panel Mode**  
+  - Located at the top of the layout panel, this area may show icons for different panel/flow modes:  
+    - **Horizontal Flow**: Children align horizontally.  
+    - **Vertical Flow**: Children align vertically.  
+    - **Overlapping (Absolute Positioning)**: Children can be placed at specific coordinates.  
+  - **Usage**: Choose the mode that best fits your design—horizontal or vertical for lists, or absolute positioning for free-form layouts.
+
+- **Child Alignment**  
+  - Visual grid showing where children are aligned within the parent (e.g., center, top-left, bottom-right).  
+  - **Usage**: Select a dot in the alignment grid to automatically position child elements to that spot.
+
+### 1.2 Padding & Spacing
+
+- **Padding (Left, Right, Top, Bottom)**  
+  - **Description**: Creates internal space between the parent container’s edge and its child elements.  
+  - **Usage**: You can enter values in **Pixel** or **Percent**. Pixel is for fixed spacing, while percent is relative to the container’s size.
+
+- **Spacing**  
+  - **Description**: Controls the gap between child elements themselves (e.g., margin between items in a row).  
+  - **Usage**: Useful for neatly separating items in a list or evenly spacing buttons.
+
+---
+
+## 2. Event Actions
+
+**Event Actions** let you dynamically update properties or trigger behaviors in response to user interactions (e.g., button clicks) or application events (e.g., page load, data refresh). This powerful feature allows you to build interactive experiences without writing raw code.
+
+### 2.1 How It Works
+
+1. **Add an Action**  
+   - Click the **+** icon to create a new action.  
+   - Choose which element you want to affect (the **Set** dropdown) and which property to change (the **Property Name** dropdown).
+
+2. **Property Name & Value**  
+   - **Property Name**: The specific attribute of the target element you wish to update (e.g., **Color**, **ShowCard**, **isActive**).  
+   - **Property Value**: The new value to assign (e.g., a **Panel** ID for ShowCard, a **Color** hex code, or a Boolean `true/false`).
+
+3. **Reorder or Remove Actions**  
+   - Use the **up/down arrows** to prioritize or rearrange the order in which actions execute.  
+   - Click the **trash can** icon (🗑) to remove an action you no longer need.
+
+### 2.2 Examples
+
+- **ShowCard**  
+  - **Set**: `Panel-7`  
+  - **Property Name**: `ShowCard`  
+  - **Property Value**: `Panel-2`  
+  - **Meaning**: Tells `Panel-7` to display (or transition to) `Panel-2` as its current “card.”
+
+- **Change Color**  
+  - **Set**: `MapCanvas (Canvas-1)`  
+  - **Property Name**: `Color`  
+  - **Property Value**: (A color swatch, e.g., red)  
+  - **Meaning**: Updates the background or main color of `MapCanvas` to red.
+
+- **Activate/Deactivate Element**  
+  - **Set**: `Calendar-0`  
+  - **Property Name**: `isActive`  
+  - **Property Value**: `true`  
+  - **Meaning**: Enables or activates the `Calendar-0` element, making it interactive.
+
+---
+
+## Best Practices
+
+1. **Choose the Right Layout**  
+   - For lists of items, use horizontal or vertical flow.  
+   - For a free-form design, consider absolute positioning so you can place child elements precisely.
+
+2. **Plan Your Padding & Spacing**  
+   - Consistent spacing enhances readability and visual appeal.  
+   - Use **Percent** for more adaptive designs that respond well to different screen sizes.
+
+3. **Combine Event Actions with Logic**  
+   - While Event Actions can directly change properties, you can also integrate them with **Logic** for more complex workflows or condition checks.
+
+4. **Avoid Overloading a Single Event**  
+   - If an event triggers too many actions, it can become difficult to debug.  
+   - Consider grouping related updates or using separate events for unrelated changes.
+
+5. **Keep Naming Consistent**  
+   - Use clear **Element IDs** and **Property Names** so you can quickly identify what each action does when revisiting your project later.
+
+---
+
+## Summary
+
+- **Children Layout**: Manage how child elements are arranged within parent containers, using alignment, padding, and spacing.  
+- **Event Actions**: Dynamically update properties or trigger behaviors in response to user or system events, enabling interactive and responsive applications.
+
+By mastering these features, you’ll create organized, professional interfaces and deliver engaging user experiences—all without writing a line of code!
+
+---
 ## Putting It All Together
 
 By understanding and utilizing these **common properties**, you can finely tune each UI element’s appearance and behavior. Whether adjusting positions with **Transform**, styling text, or adding custom **Attributes**, these tools give you the flexibility to create professional, user-friendly interfaces—no coding required.
