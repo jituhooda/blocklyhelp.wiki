@@ -25,7 +25,7 @@ A **Canvas** represents a distinct screen in your eMachine Labs application. It 
      - **Children Layout**  
      - **Style Selection**  
      - **Attributes**  
-   - **Transform**, **Properties**, **Children Layout**, and **Attributes** behave similarly to other UI elements (see [Common Properties](#) for more information).
+   - **Transform**, **Properties**, **Children Layout**, and **Attributes** behave similarly to other UI elements (see [Common UI Element Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties) for more information).
 
 ---
 
