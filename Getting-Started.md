@@ -32,16 +32,18 @@ You can build your first app in two ways: **start from scratch** or **import exi
 
 1. **First Project Creation**  
    - Click on **Click here to create new project** in the center of the screen. A pop-up window will appear to walk you through the setup.
-<img width="1745" alt="image" src="https://github.com/user-attachments/assets/230f13d2-a17f-49c9-97ea-ffc8e31971c4" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/bf4701ff-a3ce-49d9-b64d-f39da34718ae" />
 
 2. **If You Already Have Projects**  
    - Click on the **project icon** (or **project name**) in the top-left corner.  
    - Select **Create New Project** from the top-right corner of the pop-up.
+![image](https://github.com/user-attachments/assets/b69d0b63-49f2-4f92-8ed4-71d881dd9cae)
+<img width="661" alt="image" src="https://github.com/user-attachments/assets/029b214f-6dfa-438f-accb-e44ef03a7bac" />
 
 ## 2. Project Creation Options
 
 When creating a project, you’ll be prompted to choose from four methods:
-
+<img width="1405" alt="image" src="https://github.com/user-attachments/assets/9369a1e2-19a4-4d9b-93a5-1a07d23ffc68" />
 1. **From Scratch**  
    - Create a brand-new, empty project with no pre-added UI elements, logic blocks, APIs, or workflows.
 2. **From an Existing App**  
