@@ -16,7 +16,7 @@ A **Button** is a fundamental interactive element in eMachine Labs. While it sha
    - **Attributes**: Attach custom data for advanced logic or metadata storage.  
    - **Event Actions**: Define what happens on clicks, presses, or other triggers.  
    - **Text (For Text-Based Elements)**: Configure label, font styles, alignment, and more.  
-   - Review our [Common Properties](#) guide for detailed explanations.
+   - Review our [Common UI Element Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties) guide for detailed explanations.
 
 ---
 
