@@ -5,11 +5,12 @@ eMachine Labs is designed to streamline every step of app creation—from projec
 ---
 
 ## Basic UI Setup
-Application platform is made up of 4 core segments:
+Application platform is made up of 5 core segments:
 1. **Left Nav**: Left navigation consists of main menu of core capabilities consisting of My Projects, UI Elements, Logic, My Assets, API, Workflow and Database. Overview of these sections are in below section with more details are present in their respective pages.
 2. **Top Nav**: Top navigation provides options core to respective Left Nav menu. For example, for My Projects, it provides options to search and open any project, change the device type for actual view, be able to save the application changes and then be able to launch the application in Webviewer. Similarly, options change slightly based on left nav menu items. 
 3. **Central Screen**: Central screen is where the main application (or assets, Logic, API, Database or Workflow) shows up with options. The information in central screen corresponds to main menu selected on left nav.
 4. **Right Nav**: This section is also specific to main menu selected on Left nav but also changes based on sub menu as well. It also provide quick access to capabilities like API execution and variables etc.
+5. **Bottom Nav**: This section is also specific to main menu selected on Left nav. It specifically provides access to AI assistant as well among other options like Action Links etc.
 
 
 ---
