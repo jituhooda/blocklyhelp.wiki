@@ -11,7 +11,7 @@ A **Panel** is one of the most versatile containers in eMachine Labs. Similar to
    - It serves as a logical grouping mechanism, keeping related UI elements together.
 
 2. **Common Properties**  
-   - Like other UI components, Panels feature [1. Transform](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#1-transform), [2. Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#2-properties), [1. Children Layout](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#1-children-layout), and [4. Attributes](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#4-attributes).  
+   - Like other UI components, Panels feature [Transform](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#1-transform), [Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#2-properties), [Children Layout](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#1-children-layout), and [Attributes](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#4-attributes).  
    - Refer to our [Common UI Element Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties) guide for more details on these shared configurations.
 
 3. **Flexible Placement**  
