@@ -25,7 +25,7 @@
   - [Calendar](https://github.com/jituhooda/blocklyhelp/wiki/Calendar)
   - [UITable](https://github.com/jituhooda/blocklyhelp/wiki/UITable)
 - [Logic](https://github.com/jituhooda/blocklyhelp/wiki/Logic)
-  - [Logic Categories](https://github.com/jituhooda/blocklyhelp/wiki/Logic-Categories)
+  - [Logic Categories & Usage](https://github.com/jituhooda/blocklyhelp/wiki/Logic-Categories-&-Usage)
     - [API](https://github.com/jituhooda/blocklyhelp/wiki/API)
     - [Bluetooth](https://github.com/jituhooda/blocklyhelp/wiki/Bluetooth)
     - [Camera Events](https://github.com/jituhooda/blocklyhelp/wiki/Camera-Events)
