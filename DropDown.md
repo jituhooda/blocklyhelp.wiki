@@ -14,7 +14,7 @@ A **Dropdown** element presents a list of selectable options in a collapsible me
    - **Attributes**: Attach custom data or metadata. See [Attributes](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#4-attributes)
    - **Event Actions**: Define what happens when the Dropdown is opened, closed, or an option is selected. See [Event Actions](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#2-event-actions)
    - **Text (For Text-Based Elements)**: Configure label styles, alignment, font, and more. See [Text (For Text-Based Elements)](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#3-text-for-text-based-elements)
-   - See our [Common Properties](#) guide for further details.
+   - See our [Common UI Element Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties) guide for further details.
 3. **Multiple Options**  
    - The user can choose a single item from a list of predefined options (or programmatically added entries).
 
