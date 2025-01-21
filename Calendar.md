@@ -142,3 +142,111 @@ Beyond visual customization, the **Calendar** element supports:
 ---
 
 By configuring **Default View**, customizing the **Headers**, **Week**, and **Day** sections, and utilizing advanced scheduling features, you can deliver a robust Calendar experience that handles everything from basic date displays to sophisticated availability and booking scenarios. Whether for internal staff scheduling or public-facing reservations, the Calendar UI element provides a versatile and visually appealing solution.
+
+---
+
+## Blocks
+
+### Get Clicked Event:
+
+[TODO] Add Image
+
+Returns the event of the calendar which is clicked (Will only work with Calendar Event Click Callback)
+
+### Set Calendar Event Property
+
+It will set the selected property to the value you set here. The properties that can be changed are the following:
+
+[TODO Add Image]
+
+Note: It will not save the event in database after updating it, just updates the cache in app.
+
+### Update Calendar Event
+
+[TODO Add Image]
+
+It will update the calendar with provided data in database and refresh the calendar. There are 2 options for using this block.
+Without id (Above picture): 
+1. It will update the event with id provided in the data
+2. With id (Picture below): It will take the data from provided field and update that data into the event id provided separately.
+
+[TODO Add Image]
+
+### Quick Duration/TimeAdjustment
+
+[TODO Add Image]
+
+This block allows you to make quick changes to the event time duration or quickly adjust start time. There are 4 modes for this block:
+1. Move Down: Move the start time of the event forward by a specific duration. (The duration of event itself remains same)
+2. Move Up: Move the start time of the event backward by a specific duration. (The duration of event itself remains same)
+3. Stretch: Increase the duration of event by provided value.
+4. Squeeze: Decrease the duration of event by provided value.
+
+1. [TODO Add Image]
+
+The duration for increase/decrease has 3 modes as well:
+1. Minutes: Use the given number as minutes
+2. Hours: Use the given number as hours
+3. Days: Use the given number as days
+
+[TODO Add Image]
+
+### Delete Calendar Event by ID
+
+[TODO Add Image]
+
+This block will delete the event associated with provided id (if present) from the database and refresh the calendar.
+
+
+### Create Calendar Event with Data
+
+[TODO Add Image]
+
+This block will create a new event from the provided data. The data should be in a dictionary form with at least the following values in them:
+
+1. Title
+2. Start Time
+3. End Time/Duration
+
+The user calling this block will be marked as the owner of the created event.
+
+
+### Open Event Details Page
+
+[TODO Add Image]
+
+This block will open the event details page for the provided event id (if present in database). 
+
+### Open Event Booking Page
+
+[TODO Add Image]
+
+This block will open the event booking page by using the provided arguments: 
+1. Event Owner: With whom you are trying to an event (User Email)
+2. Event Name: Which event you are looking to book (Owner provided name. Should have been created by the owner in their calendar manager)
+
+The booking page will open from this only if all the conditions mentioned are met:
+1. Owner email exists.
+2. Owner has created an event in their calendar manager using the event name.
+3. Owner has allowed bookings for the said event name.
+4. Owner has created availabilities for the said event name.
+5. Owner has free slots available for the said event name.
+
+An error message with relevant error will be displayed if any of the said conditions are not met.
+
+### Set Calendar Popups Theme
+
+[TODO Add Image]
+
+This block allows you to set popup style of the following pages:
+1. Participants: Event Booking Page
+2. Calendar Admin: Calendar Manager Page
+
+[TODO Add Image]
+
+You can set the theme of these pages from the popup style modal. You will have these 3 options for themes:
+1. Light
+2. Dark
+3. Custom
+a. Participants
+b. Calendar Admin
