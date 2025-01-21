@@ -147,34 +147,38 @@ By configuring **Default View**, customizing the **Headers**, **Week**, and **Da
 
 ## Blocks
 
-### Get Clicked Event:
+### Get Clicked Event
 
-[TODO] Add Image
+![Image of the GetClickedEvent block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/GetClickedEvent.png?raw=true)
 
 Returns the event of the calendar which is clicked (Will only work with Calendar Event Click Callback)
 
+![Image of the GetClickedEvent callback](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/GetClickedEventCallback.png?raw=true)
+
 ### Set Calendar Event Property
+
+![Image of the SetCalendarEventProperty block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/SetCalendarEventProperty.png?raw=true)
 
 It will set the selected property to the value you set here. The properties that can be changed are the following:
 
-[TODO Add Image]
+![Image of the SetCalendarEventProperty properties](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/SetCalendarEventProperty2.png?raw=true)
 
 Note: It will not save the event in database after updating it, just updates the cache in app.
 
 ### Update Calendar Event
 
-[TODO Add Image]
+![Image of the UpdateCalendarEvent block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/UpdateCalendarEvent.png?raw=true)
 
 It will update the calendar with provided data in database and refresh the calendar. There are 2 options for using this block.
 Without id (Above picture): 
 1. It will update the event with id provided in the data
 2. With id (Picture below): It will take the data from provided field and update that data into the event id provided separately.
 
-[TODO Add Image]
+![Image of the UpdateCalendarEvent block with the optional ID field](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/UpdateCalendarEventWithId.png?raw=true)
 
 ### Quick Duration/TimeAdjustment
 
-[TODO Add Image]
+![Image of the QuickDuration/TimeAdjustment block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/QuickDurationTimeAdjustment.png?raw=true)
 
 This block allows you to make quick changes to the event time duration or quickly adjust start time. There are 4 modes for this block:
 1. Move Down: Move the start time of the event forward by a specific duration. (The duration of event itself remains same)
@@ -182,25 +186,24 @@ This block allows you to make quick changes to the event time duration or quickl
 3. Stretch: Increase the duration of event by provided value.
 4. Squeeze: Decrease the duration of event by provided value.
 
-1. [TODO Add Image]
+![Image of the QuickDuration/TimeAdjustment move/adjust options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/QuickDurationTimeAdjustmentOptions.png?raw=true)
 
 The duration for increase/decrease has 3 modes as well:
 1. Minutes: Use the given number as minutes
 2. Hours: Use the given number as hours
 3. Days: Use the given number as days
 
-[TODO Add Image]
+![Image of the QuickDuration/TimeAdjustment time options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/QuickDurationTimeModes.png?raw=true)
 
 ### Delete Calendar Event by ID
 
-[TODO Add Image]
+![Image of the Calendar Event block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/DeleteCanderEventById.png?raw=true)
 
 This block will delete the event associated with provided id (if present) from the database and refresh the calendar.
 
-
 ### Create Calendar Event with Data
 
-[TODO Add Image]
+![Image of the Create Calendar Event block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/CreateCalendarEventWithData.png?raw=true)
 
 This block will create a new event from the provided data. The data should be in a dictionary form with at least the following values in them:
 
@@ -213,13 +216,13 @@ The user calling this block will be marked as the owner of the created event.
 
 ### Open Event Details Page
 
-[TODO Add Image]
+![Image of the Create Calendar Event block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/OpenEventDetailsPage.png?raw=true)
 
 This block will open the event details page for the provided event id (if present in database). 
 
 ### Open Event Booking Page
 
-[TODO Add Image]
+![Image of the Create Calendar Event block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/OpenEventBookingPage.png?raw=true)
 
 This block will open the event booking page by using the provided arguments: 
 1. Event Owner: With whom you are trying to an event (User Email)
@@ -236,17 +239,20 @@ An error message with relevant error will be displayed if any of the said condit
 
 ### Set Calendar Popups Theme
 
-[TODO Add Image]
+![Image of the Set Calendar Popups Theme block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/SetCalendarPopupsTheme.png?raw=true)
 
 This block allows you to set popup style of the following pages:
 1. Participants: Event Booking Page
 2. Calendar Admin: Calendar Manager Page
 
-[TODO Add Image]
+![Image of the Set Calendar Popups Theme block options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/SetCalendarPopupsThemePage.png?raw=true)
 
 You can set the theme of these pages from the popup style modal. You will have these 3 options for themes:
 1. Light
 2. Dark
 3. Custom
 a. Participants
+![Image of the Set Calendar Popups Theme dark theme with custom options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/SetCalendarPopupsDark.png?raw=true)
 b. Calendar Admin
+![Image of the Set Calendar Popups Theme light theme with custom options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/SetCalendarPopupsLight.png?raw=true)
+
