@@ -45,6 +45,7 @@
 - [Common Workflows & Use Cases](https://github.com/jituhooda/blocklyhelp/wiki/Common-Workflows-&-Use-Cases)
 - [UI UX Interactions](https://github.com/jituhooda/blocklyhelp/wiki/UI-UX-Interactions)
 - [Performance Optimization](https://github.com/jituhooda/blocklyhelp/wiki/Performance-Optimization)
+- [Public Templates](https://github.com/jituhooda/blocklyhelp/wiki/Public-Templates)
 
 [Troubleshooting & FAQ](https://github.com/jituhooda/blocklyhelp/wiki/Troubleshooting-&-FAQ)
 
