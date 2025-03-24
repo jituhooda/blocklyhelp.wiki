@@ -75,7 +75,9 @@ Once made public, anyone can copy this template into their own project, includin
    - Choose **“Copy Public Template”** from the context menu.
 
 2. **Browse Available Templates**  
-   - A **Public Template UI** dialog appears, listing **names** and **descriptions** of available public templates. Public Templates will also be associated with its relevant images to better reflect its usage.
+   - A **Public Template UI** dialog appears, listing **names** and **descriptions** of available public templates. 
+   - Public Templates will also be associated with its relevant images to better reflect its usage.
+   - The description will also include when it was published and updated.
 
 3. **Select & Confirm**  
    - Pick the template you want.  
