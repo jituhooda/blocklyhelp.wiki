@@ -84,6 +84,7 @@ Once made public, anyone can copy this template into their own project, includin
 
 4. **Result**  
    - The template’s UI elements appear in your project, and the relevant **logic workspace** is imported and saved automatically.
+   - Please note that element ids used in this template will automatically be updated in logic workspace.
 
 ---
 
