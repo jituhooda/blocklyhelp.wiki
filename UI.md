@@ -109,6 +109,12 @@ Updates the selected property (in the example, the property is Attributes), for 
 
 Loops through each replicated object that was created from the selected object. While inside this loop, all references to the selected object and its children will select the current replicated object.
 
+# Animation
+
+UI Elements have an animation property that will animate the selected property over the given period of time.
+
+
+
 # UI Element Properties
 
 ## Common Properties
