@@ -17,7 +17,7 @@
   - [DropDown](https://github.com/jituhooda/blocklyhelp/wiki/DropDown)
   - [Slider](https://github.com/jituhooda/blocklyhelp/wiki/Slider)
   - [InputField](https://github.com/jituhooda/blocklyhelp/wiki/InputField)
-  - [Text](https://github.com/jituhooda/blocklyhelp/wiki/Text)
+  - [Text](https://github.com/jituhooda/blocklyhelp/wiki/UIText)
   - [Image](https://github.com/jituhooda/blocklyhelp/wiki/Image)
   - [DateInput](https://github.com/jituhooda/blocklyhelp/wiki/DateInput)
   - [TimeInput](https://github.com/jituhooda/blocklyhelp/wiki/TimeInput)
