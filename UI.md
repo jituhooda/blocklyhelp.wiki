@@ -111,9 +111,38 @@ Loops through each replicated object that was created from the selected object. 
 
 # Animation
 
-UI Elements have an animation property that will animate the selected property over the given period of time.
+UI Elements have an animation property that will animate the selected property with the given speed
+![AnimationBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/AnimationBlock.png?raw=true)
 
+## Animation Speed
 
+How fast it takes for an animation to finish or complete 1 iteration if it loops.
+
+## Animation Effects
+* Color - Type: Color
+* Fade - Type: Number between 0.0 and 1.0. 0 is transparent. 1 is opaque.
+* Jump - Type: Vector2
+* Local Jump - Type: Vector2
+* Local Move - Type: Vector2
+* Local Move X - Type: Number
+* Local Move Y - Type: Number
+* Move - Type: Vector2
+* Move X - Type: Number
+* Move Y - Type: Number
+* Punch Position - Type: Vector2
+* Punch Rotation - Type: Number
+* Punch Scale - Type: Vector2
+* Rotate - Loops. Type: Number (angle in degrees)
+* Scale - Type: Vector2
+* Scale X - Type: Number
+* Scale Y - Type: Number
+* Shake Position - Loops. Type: Vector2
+* Shake Rotation - Loops. Type: Number
+* Shake Scale - Loops. Type: Vector2
+* Shrink Expand - Loops. Type: Vector2
+* Shrink Expand X - Loops. Type: Number
+* Shrink Expand Y - Loops. Type: Number
+* Text - Type: String
 
 # UI Element Properties
 
