@@ -15,6 +15,7 @@ A **Text** is a fundamental visual element in eMachine Labs. It shares many prop
 
 2. **Clickthrough**
    - When a text is set to clickthrough, the text will not block clicks and allow clicks to pass through to objects underneath it, such as buttons.
+   - If a text is on top of a panel and it's not click through, the text can be used to drag a draggable panel underneath it.
 
 ---
 
