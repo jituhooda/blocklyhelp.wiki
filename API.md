@@ -30,6 +30,29 @@ Requests can be sent with different parameters required for certain HTTP request
 * Call Type - Determines if this API request is synchronous or asynchronous. I.e. if the execution of the blocks after this call should wait until the API gets a response.
 ** NOTE: If asynchronous, note that currently GET requests won't return a value.
 
+## AgenticAISessionBlock
+
+![AgenticAISessionBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/AgenticAISessionBlock.png?raw=true)
+![AgenticAISessionBlock with optional parameters](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/AgenticAISessionBlock-Parameters.png?raw=true)
+
+Creates a new session ID for the given Agentic AI model.
+
+**NOTE: Does not work as of April 18, 2025**
+
+## AgenticAIResponseBlock
+
+![AgenticAIResponseBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/AgenticAIResponseBlock.png?raw=true)
+![AgenticAIResponseBlock with optional parameters](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/AgenticAIResponseBlock-Parameters.png?raw=true)
+
+Queries the Agentic AI model and returns the AI response.
+
+### Parameters
+
+* Session ID -  REQUIRED. Takes a session ID as input. The AgenticAISessionBlock can generate a new ID for that model.
+* Prompt - **Temporary.** Takes a variable as input. Additional information from the response is stored in this variable.
+* Auto Scroll - When set for streaming and given a scroll panel, this scroll panel will automatically scroll to the end as streaming results come in.
+* Stream to - When given a text element as input, the API will switch to streaming the results to the text object instead of waiting for the entire AI response to be sent over.
+
 # Specific APIs
 
 ## Zebra Printers - SendFileToPrinter
