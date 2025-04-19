@@ -109,7 +109,7 @@ Updates the selected property (in the example, the property is Attributes), for 
 
 Loops through each replicated object that was created from the selected object. While inside this loop, all references to the selected object and its children will select the current replicated object.
 
-# Animation
+# AnimationBlock
 
 UI Elements have an animation property that will animate the selected property with the given speed
 ![AnimationBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/AnimationBlock.png?raw=true)
