@@ -16,6 +16,16 @@ An **InputField** allows users to enter text or numeric data, making it essentia
    - **Event Actions**: Define what should happen when the user modifies or submits the field (e.g., call an API, navigate, validate entry). See [Event Actions](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#2-event-actions) 
    - (See the [Common UI Element Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties) guide for more information.)
 
+3. **Expand width/height**
+  - If expand width is set to true, this object will expand horizontally to fit its current text and shrink if it gets smaller.
+    - Minimum width is the original size of the text element if expand width is set to false.
+  - If expand height is set to true, this object will expand vertically to fit its current text and shrink if it gets smaller.
+    - Minimum height is the original size of the text element if expand height is set to false.
+  - If both expand width and expand height are set to true, this text will attempt to expand horizontally before expanding vertically.
+  - The text and all of its parents that are also set to expand width/height will expand until it hits the edges of a parent that is not set to expand horizontally/vertically.
+    - If expand width is set to true and one of the parents is a horizontal scroll panel, the text will expand horizontally infinitely.
+    - If expand height is set to true and one of the parents is a vertical scroll panel, the text will expand vertically infinitely.
+
 ---
 
 ## Additional InputField Properties
