@@ -239,6 +239,8 @@ An error message with relevant error will be displayed if any of the said condit
 
 ### Set Calendar Popups Theme
 
+Block name: setPopupStyleBlock
+
 ![Image of the Set Calendar Popups Theme block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/SetCalendarPopupsTheme.png?raw=true)
 
 This block allows you to set popup style of the following pages:
@@ -256,3 +258,38 @@ a. Participants
 b. Calendar Admin
 ![Image of the Set Calendar Popups Theme light theme with custom options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/SetCalendarPopupsLight.png?raw=true)
 
+
+
+
+## setCalendarProperty
+
+## getCalendarProperty
+
+## GetCalendarRecordsBlock
+
+## DeleteSCalendarBlock
+
+
+## getCalendarEventBlock
+
+## CalendarWhereOperator
+
+## CalendarWhereAndOr
+
+## GetAvailableScheduleBlock
+
+## forDurationsBlock
+
+## CalendarEventDropdownBlock
+
+## DateEvalBlock
+
+## DateInputBlock
+
+## TimeInputBlock
+
+## FieldDateTimeBlock
+
+## FieldTimeBlock
+
+## FieldDateBlock
