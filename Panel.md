@@ -48,6 +48,15 @@ In addition to the **common properties**, Panels have a set of specialized optio
 - **Description**: Marks the Panel as a reusable template. Any new Panel created from this template inherits the same properties and children elements.  
 - **Usage**: Perfect for repeating UI patterns (e.g., a card layout) or ensuring consistent design across multiple Panels.
 
+### 7. Expand width/height
+    - If expand width is set to true, this object will expand horizontally to fit its children and shrink if it gets smaller.
+      - Minimum width is the original size of the panel if expand width is set to false.
+    - If expand height is set to true, this object will expand vertically to fit its children and shrink if it gets smaller.
+      - Minimum height is the original size of the panel if expand height is set to false.
+    - All of its parents that are also set to expand width/height will expand until it hits the edges of a parent that is not set to expand horizontally/vertically.
+      - If expand width is set to true and one of the parents is a horizontal scroll panel, the text will expand horizontally infinitely.
+      - If expand height is set to true and one of the parents is a vertical scroll panel, the text will expand vertically infinitely.
+
 ---
 
 ## Panel Use Cases
