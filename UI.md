@@ -372,25 +372,55 @@ Determines how fast the animation gets to its endpoint.
 
 ## Popups
 * PopupResponse - **TODO**
-* PopupMessage - The message displayed on the popup element
+* CallingObject
+  * Type: Element
+  * The game object that created this popup
+* PopupMessage
+  * Type: Text
+  * The message displayed on the popup element
 
 ## Image
-* Barcode: the image will change its picture to a Code 128 barcode if you assign a value to it.
-* QR code: the image will change its picture to a QR code if you assign a value to it.
+* Barcode
+  * Type: Text
+  * The image will change its picture to a Code 128 barcode if you assign a value to it.
+* QR code
+  * Type: Text
+  * The image will change its picture to a QR code if you assign a value to it.
 
 ## Button
 * InfoValue - **NOTE: Currently does nothing**
-* IsCameraAction - If set to true, opens the camera on button click
-* MediaType - **TODO**
-* MediaContent - **TODO**
-* MediaName - **TODO**
+* Clicked
+  * Type: Boolean
+  * Set to true to select the button and have its "Clicked" event fire
+* IsCameraAction
+  * Type: Boolean
+  * If set to true, opens the camera on button click
+* MediaType
+  * Type: Text
+  * The type of the asset assigned to this button
+* MediaContent
+  * Type: Text
+  * The content of the asset assigned to this button
+* MediaName
+  * Type: Text
+  * The name of the asset assigned to this button
 
 ## Date Input Field
-* Day - Numeric day of the current month
-* Date - A text representation of the date
-* DateFormat - Sets the date format that will be returned for the Date property
-* Month - Can be set as either a number between 1-12 or the name of a month
-* Year - Sets the year
+* Day
+  * Type: Integer
+  * Numeric day of the current month
+* Date
+  * Type: Text
+  * A text representation of the date
+* DateFormat
+  * Type: Text
+  * The date format that will be returned for the Date property
+  * [This link contains information on supported date formats](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings)
+* Month
+  * Type: Integer/Text
+  * Can be set as either a number between 1-12 or the name of a month
+* Year
+  * Type: Integer
 * WeekStartDate - **NOTE: Currently does nothing**
 * WeekEndDate - **NOTE: Currently does nothing**
 
