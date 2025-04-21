@@ -127,8 +127,8 @@ Determines how fast the animation gets to its endpoint.
 
 ## Animation Effects
 * Color
-** Type: Color
-** Tweens the color property of the object to the input color
+* * Type: Color
+* * Tweens the color property of the object to the input color
 * Fade - Type: Number between 0.0 and 1.0. 0 is transparent. 1 is opaque.
 * Jump - Type: Vector2
 * Local Jump - Type: Vector2
