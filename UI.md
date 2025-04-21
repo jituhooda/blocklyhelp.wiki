@@ -129,9 +129,30 @@ Determines how fast the animation gets to its endpoint.
 * Color
   * Type: Color
   * Tweens the color property of the object to the input color
-* Fade - Type: Number between 0.0 and 1.0. 0 is transparent. 1 is opaque.
-* Jump - Type: Vector2
-* Local Jump - Type: Vector2
+* Fade
+  * Type: Number between 0.0 and 1.0
+    * 0 is transparent. 1 is opaque.
+  * Tweens the transparency of the color
+* Jump
+  * Type: Vector2
+  * Additional Properties
+    * Num of Jumps
+      * Type: Integer
+      * How many times the element should jump before reaching its endpoint
+    * Jump Power
+      * Type: Number
+      * How high the element should go per jump
+  * Changes the absolute position to the endpoint by "jumping" to it
+* Local Jump
+  * Type: Vector2
+  * Additional Properties
+    * Num of Jumps
+      * Type: Integer
+      * How many times the element should jump before reaching its endpoint
+    * Jump Power
+      * Type: Number
+      * How high the element should go per jump
+  * Changes the local position to the endpoint by "jumping" to it
 * Local Move - Type: Vector2
 * Local Move X - Type: Number
 * Local Move Y - Type: Number
