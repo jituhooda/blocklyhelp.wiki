@@ -111,7 +111,7 @@ Loops through each replicated object that was created from the selected object. 
 
 # AnimationBlock
 
-The AnimationBlock can be used to change the selected property to an end value over a period of time.
+The AnimationBlock can be used to change the selected property to an end value over a period of time. The property will change/loop until the execution of the blocks it contains is completed, then it will reset the property to its original value.
 
 ![AnimationBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/AnimationBlock.png?raw=true)
 
@@ -153,26 +153,94 @@ Determines how fast the animation gets to its endpoint.
       * Type: Number
       * How high the element should go per jump
   * Changes the local position to the endpoint by "jumping" to it
-* Local Move - Type: Vector2
-* Local Move X - Type: Number
-* Local Move Y - Type: Number
-* Move - Type: Vector2
-* Move X - Type: Number
-* Move Y - Type: Number
-* Punch Position - Type: Vector2
-* Punch Rotation - Type: Number
-* Punch Scale - Type: Vector2
-* Rotate - Loops. Type: Number (angle in degrees)
-* Scale - Type: Vector2
-* Scale X - Type: Number
-* Scale Y - Type: Number
-* Shake Position - Loops. Type: Vector2
-* Shake Rotation - Loops. Type: Number
-* Shake Scale - Loops. Type: Vector2
-* Shrink Expand - Loops. Type: Vector2
-* Shrink Expand X - Loops. Type: Number
-* Shrink Expand Y - Loops. Type: Number
-* Text - Type: String
+* Local Move
+  * Type: Vector2
+  * Changes the local position to the endpoint
+* Local Move X
+  * Type: Number
+  * Changes the local X position to the end value
+* Local Move Y
+  * Type: Number
+  * Changes the local Y position to the end value
+* Move
+  * Type: Vector2
+  * Changes the absolute position to the endpoint
+* Move X
+  * Type: Number
+  * Changes the absolute X position to the end value
+* Move Y
+  * Type: Number
+  * Changes the absolute Y position to the end value
+* Punch Position
+  * Type: Vector2
+  * Moves the absolute position to the end value before bouncing back to its original position
+* Punch Rotation
+  * Type: Number
+  * Moves the angle to the end value before quickly bouncing back to its original rotation
+* Punch Scale
+  * Type: Vector2
+  * Changes the scale to the end value before quickly bouncing back to its original scale
+* Rotate
+  * Type: Number (angle in degrees)
+  * Loops until inner blocks are complete
+  * Changes the angle of the element
+* Scale
+  * Type: Vector2
+  * Changes the scale of the element
+* Scale X
+  * Type: Number
+  * Changes the horizontal scale of the element
+* Scale Y
+  * Type: Number
+  * Changes the vertical scale of the element
+* Shake Position
+  * Type: Number
+  * Loops until inner blocks are complete
+  * Additional properties
+    * Vibrato
+      * Type: Number
+      * How quickly the element shakes
+    * Fade out
+      * Type: Boolean
+      * If set to true, the shake intensity will get weaker towards the end of the duration
+  * Shakes the element's position around the original position with the given intensity for the duration of the animation
+* Shake Rotation
+  * Type: Number
+  * Loops until inner blocks are complete
+  * Additional properties
+    * Vibrato
+      * Type: Number
+      * How quickly the element shakes
+    * Fade out
+      * Type: Boolean
+      * If set to true, the shake intensity will get weaker towards the end of the duration
+  * Shakes the element's rotation around the original position with the given intensity for the duration of the animation
+* Shake Scale
+  * Type: Number
+  * Loops until inner blocks are complete
+  * Additional properties
+    * Vibrato
+      * Type: Number
+      * How quickly the element shakes
+    * Fade out
+      * Type: Boolean
+      * If set to true, the shake intensity will get weaker towards the end of the duration
+  * Shakes the element's scale around the original position with the given intensity for the duration of the animation
+* Shrink Expand  
+  * Type: Vector2
+  * Loops until inner blocks are complete
+  * Changes the scale to the end value and back to its original value until execution of the inner blocks are complete
+* Shrink Expand X
+  * Type: Number
+  * Loops until inner blocks are complete
+  * Changes the scale to the end value and back to its original value until execution of the inner blocks are complete
+* Shrink Expand Y
+  * Type: Number
+  * Loops until inner blocks are complete
+  * Changes the scale to the end value and back to its original value until execution of the inner blocks are complete
+* Text
+  * Type: String
+  * Changes the text of the game object to the end value
 
 # UI Element Properties
 
