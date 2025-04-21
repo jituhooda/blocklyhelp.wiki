@@ -109,6 +109,16 @@ Updates the selected property (in the example, the property is Attributes), for 
 
 Loops through each replicated object that was created from the selected object. While inside this loop, all references to the selected object and its children will select the current replicated object.
 
+## CreatePDFFromTemplateBlock
+![CreatePDFFromTemplateBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/CreatePDFFromTemplateBlock.png?raw=true)
+
+Create a PDF from the given template.
+
+Properties
+* From template - The content of another PDF. The style of this PDF will be used for the new PDF.
+* Read only - If set to true, the result PDF will be read only. 
+* with values - The given keys will attempt to update input fields within the PDF with the corresponding values.
+
 # AnimationBlock
 
 The AnimationBlock can be used to change the selected property to an end value over a period of time. The property will change/loop until the execution of the blocks it contains is completed, then it will reset the property to its original value.
