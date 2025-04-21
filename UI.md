@@ -257,26 +257,118 @@ Determines how fast the animation gets to its endpoint.
 ## Common Properties
 
 * AlignParentSize - **TODO**
-* Color - Text color
-* DestroySiblings - Set to true to destroy siblings
-* DestroySelf - Set to true to destroy self
-* DestroyParent - Set to true to destroy parent
-* DestroyChildren - Set to true to destroy children
-* ParentContainer - Sets the parent of this UI element
-* isActive - Set to false to hide, set to true to show. If UI element is a canvas, switch to that canvas
-* isBorder - Set to true to display a border around this UI element
-* isDraggable - Set to true to allow the element to be dragged on the screen by holding down on it with a finger
-* isVisible - Set to false to hide, set to true to show
+* Attributes
+  * Type: Any
+  * Set an individual attribute for the element
+* Attributes-All
+  * Type: Dictionary
+  * Sets attribute values for each key, if the key matches an attribute name
+* Border
+  * BorderWidth
+    * Type: Number
+    * The width of the border in pixels.
+  * BorderColor
+    * Type: Color/Text (that can be parsed to a color)
+    * The color of the border.
+* Color
+  * Type: Color/Text (that can be parsed to a color)
+  * Text color
+* CopyFormat
+  * Type: Elements block (UI Element) of the same type as the current element
+  * When called, the input UI element will set its visual elements to match the properties of the current element. (This does not include text value)
+* DestroySiblings
+  * Type: Boolean
+  * Set to true to destroy siblings
+* DestroySelf
+  * Type: Boolean
+  * Set to true to destroy self
+* DestroyParent
+  * Type: Boolean
+  * Set to true to destroy parent
+* DestroyChildren
+  * Type: Boolean
+  * Set to true to destroy children
+* Name
+  * Type: Text
+  * The internal name of the UI element used for code. This value can't be updated from Blockly.
+* LogicName
+  * Type: Text
+  * The "human-readable" name of the UI element. This value can be updated from Blockly, and it won't affect most core functionality.
+* Position
+  * Type: Vector2
+  * The local position of the element within its parent container
+    * Left edge: X position of -0.5
+    * Right edge: X position of 0.5
+    * Bottom edge: Y position of -0.5
+    * Top edge: Y position of 0.5
+* Position X
+  * Type: Number
+  * The local X position of the element within its parent container
+    * Left edge: X position of -0.5
+    * Right edge: X position of 0.5
+* Position Y
+  * Type: Number
+  * The local Y position of the element within its parent container
+    * Bottom edge: Y position of -0.5
+    * Top edge: Y position of 0.5
+* Absolute Position
+  * Type: Vector2
+  * The screen position of the element
+    * Left edge: X position of -0.5
+    * Right edge: X position of 0.5
+    * Bottom edge: Y position of -0.5
+    * Top edge: Y position of 0.5
+* Absolute Position X
+  * Type: Number
+  * The screen X position of the element
+    * Left edge: X position of -0.5
+    * Right edge: X position of 0.5
+* Absolute Position Y
+  * Type: Number
+  * The screen Y position of the element
+    * Bottom edge: Y position of -0.5
+    * Top edge: Y position of 0.5
+* ParentContainer
+  * Type: Elements block (UI Element)
+  * Sets the parent of this UI element
+* isBorder
+  * **NOT AVAILABLE (as of April 21, 2025)**
+  * Type: Boolean  
+  * Set to true to display a border around this UI element
+* ImageSource
+  * Type: Text
+  * Downloads an image from the URL and sets the image component of the element to the result
+* SourceAsset
+  * Type: Text
+  * Downloads an image from the URL and sets the image component of the element to the result
+* ShowCard
+  * Type: Boolean
+  * Create a popup card of this UI element
+* Font
+  * **NOT CURRENTLY AVAILABLE (as of April 21, 2025)**
+  * Type: Font
+  * Font of text inside the element
+* FontSize
+  * Type: Number
+  * Size of text inside the element
+* FontStyle
+  * **NOT CURRENTLY AVAILABLE (as of April 21, 2025)**
+  * Type: Font Style
+  * Style (normal, bold, italic) of text inside the element
+* RoundCorner
+  * Type: Number (from dropdown)
+  * A value from [0, 10], where 0 is a sharp corner and 10 will result in the smallest dimension resembling a circle. Supported UI elements are: Images, Buttons, Dropdowns, Input Fields
 * TouchSensitive - **NOTE: Currently does nothing**
-* ImageSource - URL of an image that will be displayed as the button
-* SourceAsset - Sets the button as the selected asset
-* ShowCard - Create a popup card of this UI element'
-* Font - Font of text inside the element
-* FontSize - Size of text inside the element
-* FontStyle - Style (normal, bold, italic) of text inside the element
-* RoundCorner - A value from [0, 10], where 0 is a sharp corner and 10 will result in the smallest dimension resembling a circle. Supported UI elements are: Images, Buttons, Dropdowns, Input Fields
-* BorderWidth - The width of the border in pixels.
-* BorderColor - The color of the border.
+* isDraggable
+  * Type: Boolean
+  * Set to true to allow the element to be dragged on the screen by holding down on it with a finger
+* isVisible
+  * Type: Boolean
+  * Set to false to hide, set to true to show
+    * Internally, this sets the scale of the UI element to 0
+* isActive
+  * Type: Boolean
+  * Set to false to hide, set to true to show. If UI element is a canvas, switch to that canvas
 
 ## Popups
 * PopupResponse - **TODO**
