@@ -450,33 +450,80 @@ Determines how fast the animation gets to its endpoint.
 * OptionList
   * Type: List of Text
   * Options that the user sees and can select from
-* LinkedList - Linked values that correspond to each item and can be access with the 'LinkedAtIndex' property
-* LinkedLists - A dictionary of all linked lists. An individual linked list can be accessed with the assigned key.
-* SelectedItem - The currently selected option
-* LinkedItem - Returns the linked item from the linked list with the 'listKey' key. This item corresponds with the currently selected option.
-* SelectedItemAt - The index of the currently selected item
-* ItemBorderColor - The color of the separator between the dropdown and the list, and the options in the list
-* ItemBorderWidth - The width of the item separators
-* ItemSeparation - The space in between the dropdown options
-* IconList - **List only** - A list of image URLs that are displayed to the left of the text of the option if icons are enabled. The icons map 1-to-1 to options by index.
-# isIcon - **List only, to be implemented** - If set to true, show icons to the left of the option. Otherwise, hide icons.
-# DefaultIcon - **List only, to be implemented** - The image URL of default icons for options. If the option doesn't have an icon or the image URL could not be downloaded, use this URL as the icon instead.
+* LinkedList
+  * Type: List of Text
+  * Linked values that correspond to each item and can be access with the 'LinkedAtIndex' property
+* LinkedLists
+  * Type: Dictionary of LinkedList
+  * A dictionary of all linked lists. An individual linked list can be accessed with the assigned key.
+* SelectedItem
+  * Type: Text
+  * The currently selected option
+  * You can set this item, if the given input matches an option in the option list, the dropdown will select that item, otherwise it will leave the item alone.
+* LinkedItem
+  * Type: Text
+  * Returns the linked item from the linked list with the 'listKey' key. This item corresponds with the currently selected option.
+* SelectedItemAt
+  * Type: Integer
+  * The index of the currently selected item
+* ItemBorderColor
+  * Type: Color
+  * The color of the separator between the dropdown and the list, and the options in the list
+* ItemBorderWidth
+  * Type: Number
+  * The width of the item separators
+* ItemSeparation
+  * Type: Number
+  * The space in between the dropdown options
+* IconList
+  * Type: List of Text
+  * A list of image URLs that are displayed to the left of the text of the option if icons are enabled. The icons map 1-to-1 to options by index.
+* isIcon - **List only, to be implemented** - If set to true, show icons to the left of the option. Otherwise, hide icons.
+* DefaultIcon - **List only, to be implemented** - The image URL of default icons for options. If the option doesn't have an icon or the image URL could not be downloaded, use this URL as the icon instead.
 
 ## Text
-* Label - The displayed text
-* HyperLink - The link this text takes the user if pressed
+* Label
+  * Type: Text
+  * The displayed text
+* HyperLink
+  * Type: Text
+  * The link this text takes the user if pressed
 
 ## Slider
-* HandleColor - The color of the circular handle
-* FilledColor - The color of the area that the current value goes up to
-* Background Color - The color of the area that the current value does not go up to
-* CurrentValue - The current value of the slider
-* MaxValue - The maximum value of the slider
-* MinValue - The minimum value of the slider
+* HandleColor
+  * Type: Color
+  * The color of the circular handle
+* FilledColor
+  * Type: Color
+  * The color of the area that the current value goes up to
+* Background Color
+  * Type: Color
+  * The color of the area that the current value does not go up to
+* CurrentValue
+  * Type: Number
+  * The current value of the slider
+* MaxValue
+  * Type: Number
+  * The maximum value of the slider
+* MinValue
+  * Type: Number
+  * The minimum value of the slider
+* ReadOnly
+  * Type: Boolean
+  * If set to true, the slider can't be interacted with
 
 ## Toggle
-* IsOn - The current state of the toggle
+* IsOn
+  * Type: Boolean
+  * The current value of the toggle
+* ReadOnly
+  * Type: Boolean
+  * If set to true, the slider can't be interacted with
 
 ## Map
-* isVisible - Set to true to make a new popup map, set to false to close the map
-* MapRefresh - Set to true to refresh the map (Note: Will also refresh if set to false)
+* isVisible
+  * Type: Boolean
+  * Set to true to make a new popup map, set to false to close the map
+* MapRefresh
+  * Type: Boolean
+  * Set to true to refresh the map (Note: Will also refresh if set to false)
