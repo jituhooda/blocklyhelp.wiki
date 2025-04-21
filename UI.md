@@ -111,15 +111,24 @@ Loops through each replicated object that was created from the selected object. 
 
 # AnimationBlock
 
-UI Elements have an animation property that will animate the selected property with the given speed
+The AnimationBlock can be used to change the selected property to an end value over a period of time.
+
 ![AnimationBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/AnimationBlock.png?raw=true)
 
 ## Animation Speed
 
-How fast it takes for an animation to finish or complete 1 iteration if it loops.
+Determines how fast the animation gets to its endpoint.
+
+* Very Slow - 2 seconds
+* Slow - 1 second
+* Medium - 0.5 seconds
+* Fast - 0.3 seconds
+* Very Fast - 0.1 seconds
 
 ## Animation Effects
-* Color - Type: Color
+* Color
+** Type: Color
+** Tweens the color property of the object to the input color
 * Fade - Type: Number between 0.0 and 1.0. 0 is transparent. 1 is opaque.
 * Jump - Type: Vector2
 * Local Jump - Type: Vector2
