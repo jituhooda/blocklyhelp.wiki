@@ -18,14 +18,14 @@ A **Text** is a fundamental visual element in eMachine Labs. It shares many prop
    - If a text is on top of a panel and it's not click through, the text can be used to drag a draggable panel underneath it.
 
 3. **Expand width/height**
-  - If expand width is set to true, this object will expand horizontally to fit its current text and shrink if it gets smaller.
-    - Minimum width is the original size of the text element if expand width is set to false.
-  - If expand height is set to true, this object will expand vertically to fit its current text and shrink if it gets smaller.
-    - Minimum height is the original size of the text element if expand height is set to false.
-  - If both expand width and expand height are set to true, this text will attempt to expand horizontally before expanding vertically.
-  - The text and all of its parents that are also set to expand width/height will expand until it hits the edges of a parent that is not set to expand horizontally/vertically.
-    - If expand width is set to true and one of the parents is a horizontal scroll panel, the text will expand horizontally infinitely.
-    - If expand height is set to true and one of the parents is a vertical scroll panel, the text will expand vertically infinitely.
+    - If expand width is set to true, this object will expand horizontally to fit its current text and shrink if it gets smaller.
+      - Minimum width is the original size of the text element if expand width is set to false.
+    - If expand height is set to true, this object will expand vertically to fit its current text and shrink if it gets smaller.
+      - Minimum height is the original size of the text element if expand height is set to false.
+    - If both expand width and expand height are set to true, this text will attempt to expand horizontally before expanding vertically.
+    - The text and all of its parents that are also set to expand width/height will expand until it hits the edges of a parent that is not set to expand horizontally/vertically.
+      - If expand width is set to true and one of the parents is a horizontal scroll panel, the text will expand horizontally infinitely.
+      - If expand height is set to true and one of the parents is a vertical scroll panel, the text will expand vertically infinitely.
 
 ---
 
