@@ -425,16 +425,31 @@ Determines how fast the animation gets to its endpoint.
 * WeekEndDate - **NOTE: Currently does nothing**
 
 ## Input Field
-* TextColor - Color of text
-* Color - Background color
-* ReadOnly - Set to true to be read only, set to false to be interactable
-* Label - Set the current input field text to the given input
+* Label
+  * Type: Text
+  * The actual (non-placeholder) text of the input field. This is what the device's keyboard edits.
+* TextColor
+  * Type: Color/Text (that can be parsed as a color)
+  * Color of text
+* Color
+  * Type: Color/Text (that can be parsed as a color)
+  * Color of background
+* ReadOnly
+  * Type: Boolean
+  * Set to true to be read only, set to false to be interactable
+* SetFocus
+  * Type: Boolean
+  * When set to true, immediately selects this input field
 
 ## Search Input Field
-* ResultList - A list of every option that can be searched through
+* ResultList
+  * Type: List of Text
+  * A list of every option that can be searched through
 
 ## Dropdown
-* OptionList - The list of options that the user sees and can select from
+* OptionList
+  * Type: List of Text
+  * Options that the user sees and can select from
 * LinkedList - Linked values that correspond to each item and can be access with the 'LinkedAtIndex' property
 * LinkedLists - A dictionary of all linked lists. An individual linked list can be accessed with the assigned key.
 * SelectedItem - The currently selected option
