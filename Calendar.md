@@ -147,19 +147,26 @@ By configuring **Default View**, customizing the **Headers**, **Week**, and **Da
 
 ## Blocks
 
+### FieldDateBlock
+![Image of the FieldDateBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/FieldDateBlock.png?raw=true)
+
 ### FieldDateTimeBlock
+![Image of the FieldDateTimeBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/FieldDateTimeBlock.png?raw=true)
 
 ### FieldTimeBlock
-
-### FieldDateBlock
+![Image of the FieldTimeBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/FieldTimeBlock.png?raw=true)
 
 ### DateInputBlock
+![Image of the DateInputBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/DateInputBlock.png?raw=true)
 
 ### TimeInputBlock
+![Image of the TimeInputBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/TimeInputBlock.png?raw=true)
 
 ### DateTimeInputBlock - **NOT IMPLEMENTED**
+![Image of the DateTimeInputBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/DateTimeInputBlock.png?raw=true)
 
 ### DateEvalBlock
+![Image of the DateEvalBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/DateEvalBlock.png?raw=true)
 
 ### setCalendarProperty
 
@@ -172,10 +179,13 @@ It will set the selected property to the value you set here. The properties that
 Note: It will not save the event in database after updating it, just updates the cache in app.
 
 ### getCalendarProperty
+![Image of the getCalendarProperty block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/getCalendarProperty.png?raw=true)
 
 ### setCalendarEventBlock
+![Image of the setCalendarEventBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/setCalendarEventBlock.png?raw=true)
 
 ### getCalendarEventBlock
+![Image of the getCalendarEventBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/getCalendarEventBlock.png?raw=true)
 
 ### DeleteCalendarEvent
 
@@ -184,6 +194,7 @@ Note: It will not save the event in database after updating it, just updates the
 This block will delete the event associated with provided id (if present) from the database and refresh the calendar.
 
 ### GetCalendarRecordsBlock
+![Image of the GetCalendarRecordsBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/GetCalendarRecordsBlock.png?raw=true)
 
 ### CreateCalendarEventBlock
 
@@ -236,8 +247,10 @@ Returns the event of the calendar which is clicked (Will only work with Calendar
 ![Image of the GetClickedEvent callback](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/GetClickedEventCallback.png?raw=true)
 
 ### CalendarWhereAndOr
+![Image of the CalendarWhereAndOr block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/CalendarWhereAndOr.png?raw=true)
 
 ### CalendarWhereOperator
+![Image of the CalendarWhereOperator block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/CalendarWhereOperator.png?raw=true)
 
 ### OpenEventWithId
 
@@ -246,6 +259,7 @@ Returns the event of the calendar which is clicked (Will only work with Calendar
 This block will open the event details page for the provided event id (if present in database).
 
 ### GetAvailableScheduleBlock
+![Image of the GetAvailableScheduleBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/GetAvailableScheduleBlock.png?raw=true)
 
 ### GetAvailableEventsByUserBlock
 
