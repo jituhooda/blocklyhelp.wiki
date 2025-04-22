@@ -326,19 +326,7 @@ Returns a **List of dictionaries**, where each dictionary represents an event wi
   * Type: Boolean
 * participants
   * Type: List of Participants
-    * Participant Details
-      * Id
-        * Type: Text
-      * Email
-        * Type: Text
-      * Organizer
-        * Type: Boolean
-      * CanModify
-        * Type: Boolean
-      * canInviteOthers
-        * Type: Boolean
-      * canSeeGuestList
-        * Type: Boolean
+    
 * notifications
   * Type: List of Notifications
     * Notification Details
@@ -469,18 +457,46 @@ b. Calendar Admin
 Calendar events in Blockly have their own set of properties.
 
 * Id
+  * Type: Text
 * Title
+  * Type: Text
 * Participants
+  * Type: Dictionary with the following keys
+    * Id
+      * Type: Text
+    * Email
+      * Type: Text
+    * Organizer
+      * Type: Boolean
+    * CanModify
+      * Type: Boolean
+    * canInviteOthers
+      * Type: Boolean
+    * canSeeGuestList
+      * Type: Boolean
 * Color Code
+  * Type: Color
 * Start Time
+  * Type: DateTime
 * End Time
+  * Type: DateTime
 * TimeZone
+  * Type: Text
 * Notes
+  * Type: Text
 * Duration
+  * Type: Number (in minutes)
 * Organizer
+  * Type: Text
 * RepeatMode
+  * Type: Text, possible values: None, Daily, Weekly, Monthly, Annually, Weekday
 * isFullDay
+  * Type: Boolean
 * isGroup
+  * Type: Boolean
 * inLibrary
+  * Type: Boolean
 * Location
+  * Type: Text
 * GroupId
+  * Type: Text
