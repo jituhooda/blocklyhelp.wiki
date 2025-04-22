@@ -256,11 +256,6 @@ a. Participants
 b. Calendar Admin
 ![Image of the Set Calendar Popups Theme light theme with custom options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/SetCalendarPopupsLight.png?raw=true)
 
-
-
-
-## setCalendarProperty
-
 ## getCalendarProperty
 
 ## GetCalendarRecordsBlock
