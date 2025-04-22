@@ -241,6 +241,26 @@ Note: It will not save the event in database after updating it, just updates the
 ### getCalendarProperty
 ![Image of the getCalendarProperty block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/getCalendarProperty.png?raw=true)
 
+Returns the selected property or sub-property, if applicable of the selected calendar.
+
+* Properties
+  * CurrentEvent
+  * Event
+  * Location
+  * Participants
+  * Attributes
+    * [See common UI element properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/UI#common-properties)
+  * Attributes-All
+    * [See common UI element properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/UI#common-properties)
+  * ParentContainer
+    * [See common UI element properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/UI#common-properties)
+  * isActive
+    * [See common UI element properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/UI#common-properties)
+  * isVisible
+    * [See common UI element properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/UI#common-properties)
+  * LogicName
+    * [See common UI element properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/UI#common-properties)
+
 ### setCalendarEventBlock
 ![Image of the setCalendarEventBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/setCalendarEventBlock.png?raw=true)
 
@@ -356,3 +376,24 @@ a. Participants
 ![Image of the Set Calendar Popups Theme dark theme with custom options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/SetCalendarPopupsDark.png?raw=true)
 b. Calendar Admin
 ![Image of the Set Calendar Popups Theme light theme with custom options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/SetCalendarPopupsLight.png?raw=true)
+
+## Event Properties
+
+Calendar events in Blockly have their own set of properties.
+
+* Id
+* Title
+* Participants
+* Color Code
+* Start Time
+* End Time
+* TimeZone
+* Notes
+* Duration
+* Organizer
+* RepeatMode
+* isFullDay
+* isGroup
+* inLibrary
+* Location
+* GroupId
