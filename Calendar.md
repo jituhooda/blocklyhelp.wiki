@@ -192,7 +192,8 @@ There is a time option that allows the user to select the type of time.
 
 [See the .NET documentation for more information on date/time format strings.](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings)
 
-### DateTimeInputBlock - **NOT IMPLEMENTED**
+### DateTimeInputBlock
+**NOT IMPLEMENTED**
 ![Image of the DateTimeInputBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/DateTimeInputBlock.png?raw=true)
 
 Returns a **date-time** in the specified **format**
