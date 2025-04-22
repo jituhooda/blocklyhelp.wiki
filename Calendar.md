@@ -150,23 +150,83 @@ By configuring **Default View**, customizing the **Headers**, **Week**, and **Da
 ### FieldDateBlock
 ![Image of the FieldDateBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/FieldDateBlock.png?raw=true)
 
+Returns the selected date.
+
+This block can be clicked on to show a date picker.
+
 ### FieldDateTimeBlock
 ![Image of the FieldDateTimeBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/FieldDateTimeBlock.png?raw=true)
+
+Returns the selected date and time.
+
+This block can be clicked on to show a date and time picker.
 
 ### FieldTimeBlock
 ![Image of the FieldTimeBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/FieldTimeBlock.png?raw=true)
 
+Returns the selected time.
+
+This block can be clicked on to show a time picker.
+
 ### DateInputBlock
 ![Image of the DateInputBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/DateInputBlock.png?raw=true)
+
+Returns a **date** in the specified **format**
+
+There is a date dropdown that allows the user to select a type of date.
+* Calendar - Allows the user to select a preset date from a date picker
+* Today
+* Tomorrow
+* Yesterday
+
+[See the .NET documentation for more information on date/time format strings.](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings)
 
 ### TimeInputBlock
 ![Image of the TimeInputBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/TimeInputBlock.png?raw=true)
 
+Returns a **time** in the specified **format**.
+
+There is a time option that allows the user to select the type of time.
+* NOW
+* Time - Allows the user to select a preset time from a time picker
+
+[See the .NET documentation for more information on date/time format strings.](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings)
+
 ### DateTimeInputBlock - **NOT IMPLEMENTED**
 ![Image of the DateTimeInputBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/DateTimeInputBlock.png?raw=true)
 
+Returns a **date-time** in the specified **format**
+
+There is a date-time dropdown that allows the user to select a type of date-time.
+* CalendarTime - Allows the user to select a preset date and time from a date picker and time picker
+* Now
+* Today - The date is set to the current date at run time, but the time is set from Blockly
+* Tomorrow - The date is set to the date after the current date at run time, but the time is set from Blockly
+* Yesterday - The date is set to the date before the current date at run time, but the time is set from Blockly
+
+[See the .NET documentation for more information on date/time format strings.](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings)
+
 ### DateEvalBlock
 ![Image of the DateEvalBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/DateEvalBlock.png?raw=true)
+
+Returns a **date** after performing a math operation on it.
+
+**Input**
+
+Left-hand side: A **date** or **date-time** block
+Operator: **+** or **-**.
+  * +: shifts a date towards the future
+  * -: shifts a date towards the past
+Right-hand side: A **number** to change date by the selected time option.
+
+Time options
+* Day
+* Week
+* Month
+* Year
+* Hour
+* Minute
+* Second
 
 ### setCalendarProperty
 
