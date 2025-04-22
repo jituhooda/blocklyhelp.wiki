@@ -254,6 +254,7 @@ Returns the selected property or sub-property, if applicable of the selected cal
       * OptionList
       * LinkedLists
   * Participants
+    * [See event property details for more information.](https://github.com/jituhooda/blocklyhelp/wiki/Calendar#event-properties)
   * Attributes
     * [See common UI element properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/UI#common-properties)
   * Attributes-All
@@ -326,7 +327,7 @@ Returns a **List of dictionaries**, where each dictionary represents an event wi
   * Type: Boolean
 * participants
   * Type: List of Participants
-    
+    * [See event property details for more information.](https://github.com/jituhooda/blocklyhelp/wiki/Calendar#event-properties)
 * notifications
   * Type: List of Notifications
     * Notification Details
