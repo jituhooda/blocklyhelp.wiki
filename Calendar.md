@@ -270,8 +270,16 @@ Returns the selected property or sub-property, if applicable of the selected cal
 ### setCalendarEventBlock
 ![Image of the setCalendarEventBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/setCalendarEventBlock.png?raw=true)
 
+Sets the value of an event property to the given input.
+
+[See event properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/Calendar#event-properties)
+
 ### getCalendarEventBlock
 ![Image of the getCalendarEventBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/getCalendarEventBlock.png?raw=true)
+
+Gets the value of an event property.
+
+[See event properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/Calendar#event-properties)
 
 ### DeleteCalendarEvent
 
@@ -281,6 +289,69 @@ This block will delete the event associated with provided id (if present) from t
 
 ### GetCalendarRecordsBlock
 ![Image of the GetCalendarRecordsBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/GetCalendarRecordsBlock.png?raw=true)
+
+Returns a **List of dictionaries**, where each dictionary represents an event with the following key-value pairs:
+
+* id
+  * Type: Text
+* ownerEmail
+  * Type: Text
+* title
+  * Type: Text
+* color
+  * Type: Color string
+* startDateTime
+  * Type: Text with the format "yyyy-MM-dd HH:mm:ss"
+* endDateTime
+  * Type: Text with the format "yyyy-MM-dd HH:mm:ss"
+* duration
+  * Type: Number (in minutes)
+* selectedTimeZone
+  * Type: Text
+* notes
+  * Type: Text
+* repeatMode
+  * Type: Text, possible values: None, Daily, Weekly, Monthly, Annually, Weekday
+* repeatdetails
+  * Type: Text
+* isFullDay
+  * Type: Boolean
+* isGroup
+  * Type: Boolean
+* groupId
+  * Type: Text
+* location
+  * Type: Text
+* inLibrary
+  * Type: Boolean
+* participants
+  * Type: List of Participants
+    * Participant Details
+      * Id
+        * Type: Text
+      * Email
+        * Type: Text
+      * Organizer
+        * Type: Boolean
+      * CanModify
+        * Type: Boolean
+      * canInviteOthers
+        * Type: Boolean
+      * canSeeGuestList
+        * Type: Boolean
+* notifications
+  * Type: List of Notifications
+    * Notification Details
+      * Id
+        * Type: Text
+      * NotificationType
+        * Type: Text
+          * Values: Notification, Email
+      * LengthType
+        * Type: Text
+          * Values: Minutes, Hours, Days, Weeks
+      * LengthCount
+        * Type: Number
 
 ### CreateCalendarEventBlock
 
