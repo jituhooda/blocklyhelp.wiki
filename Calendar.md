@@ -245,8 +245,14 @@ Returns the selected property or sub-property, if applicable of the selected cal
 
 * Properties
   * CurrentEvent
+    * [See event properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/Calendar#event-properties)
   * Event
+    * [See event properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/Calendar#event-properties)
   * Location
+    * The location of the event
+    * Subproperties
+      * OptionList
+      * LinkedLists
   * Participants
   * Attributes
     * [See common UI element properties for more information.](https://github.com/jituhooda/blocklyhelp/wiki/UI#common-properties)
