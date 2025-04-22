@@ -406,8 +406,16 @@ Returns the event of the calendar which is clicked (Will only work with Calendar
 ### CalendarWhereAndOr
 ![Image of the CalendarWhereAndOr block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/CalendarWhereAndOr.png?raw=true)
 
+Performs a logical operation on two CalendarWhereOperator blocks or nested CalendarWhereAndOr blocks.
+
+Options
+* AND: Returns true if both left and right hand operands evaluate to true, else returns false
+* OR: Returns true if either left or right hand operands evaluate to true, else returns false
+
 ### CalendarWhereOperator
 ![Image of the CalendarWhereOperator block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/CalendarWhereOperator.png?raw=true)
+
+Compares the an event property with an input value and returns the result in the form of a boolean.
 
 ### OpenEventWithId
 
@@ -417,6 +425,8 @@ This block will open the event details page for the provided event id (if presen
 
 ### GetAvailableScheduleBlock
 ![Image of the GetAvailableScheduleBlock block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/CalendarBlocks/GetAvailableScheduleBlock.png?raw=true)
+
+Returns a list of start date times in the format "yyyy-MM-dd HH:mm:ss" where there are no events from the start date time and the end date time
 
 ### GetAvailableEventsByUserBlock
 
