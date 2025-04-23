@@ -31,6 +31,7 @@
     - [Bluetooth](https://github.com/jituhooda/blocklyhelp/wiki/Bluetooth)
     - [Camera Events](https://github.com/jituhooda/blocklyhelp/wiki/Camera-Events)
     - [Dictionary](https://github.com/jituhooda/blocklyhelp/wiki/Dictionary)
+    - [Logic](https://github.com/jituhooda/blocklyhelp/wiki/Logic-Blocks)
     - [Events](https://github.com/jituhooda/blocklyhelp/wiki/Events)
     - [Lists](https://github.com/jituhooda/blocklyhelp/wiki/Lists)
     - [Table](https://github.com/jituhooda/blocklyhelp/wiki/Table)
