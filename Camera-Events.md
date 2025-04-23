@@ -37,13 +37,23 @@ Starts scanning for QR codes in the camera view.
 
 ![HighlightOCRBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/HighlightOCRBlock.png?raw=true)
 
-Highlights a specific block of recognized text (via OCR) on the camera feed.
+Highlights all OCR text blocks with the specified input text.
 
 ## HighlightOCRGenericBlock
 
 ![HighlightOCRGenericBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/HighlightOCRGenericBlock.png?raw=true)
 
-TODO
+Highlights all OCR text blocks with the specified category.
+
+Options
+* Numbers
+  * Highlights text with only numbers in it
+* Alpha Numbers
+  * Highlights text with both numbers and letters in it
+* Phone Numbers
+  * Highlights text that is a valid phone number
+* Custom
+  * Highlights text with the same logic as [HighlightOCRBlock](https://github.com/jituhooda/blocklyhelp/wiki/Camera-Events#highlightocrblock)
 
 ## OCRGetListBlock
 
