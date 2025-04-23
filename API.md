@@ -81,6 +81,12 @@ Requests can be sent with different parameters required for certain HTTP request
 
 ![ExecuteAPI Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/ExecuteAPI.png?raw=true)
 
+Builds and executes an API request. 
+
+Create an API through the default popup. This will open the API builder menu. From this menu, you can configure parameters for the API request: body, query, headers, etc.
+
+![APIPopup Menu Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/APIPopup.png?raw=true)
+
 Requests can be sent with different parameters required for certain HTTP requests
 * Body
   * The body of the HTTP request. The value should be a dictionary.
