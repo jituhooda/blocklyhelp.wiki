@@ -121,7 +121,7 @@ Requests can be sent with different parameters required for certain HTTP request
 
 ![AIModelBlock Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/AIModelBlock.png?raw=true)
 
-**TODO**
+Makes and returns the result of an API request to the given AI model with the given system prompt and user prompt.
 
 ## AgenticAISessionBlock
 
