@@ -41,6 +41,8 @@ Similar to [JSONQuery](https://github.com/jituhooda/blocklyhelp/wiki/API#jsonque
 
 ![BuildAndExecuteQuery Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteQuery.png?raw=true)
 
+**TODO**
+
 ## BuildAndExecuteURLQuery
 
 ![BuildAndExecuteURLQuery](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteURLQuery.png?raw=true)
@@ -52,31 +54,62 @@ Build and execute URL query can be used to access other APIs. There are five HTT
 ![Parameters](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteURLQuery-Parameters-v2.png?raw=true)
 
 Requests can be sent with different parameters required for certain HTTP requests
-* Body - The body of the HTTP request. The value should be a dictionary.
-* Parameter - The parameters of the HTTP request. The value should be a dictionary.
+* Body
+  * The body of the HTTP request. The value should be a dictionary.
+* Parameter
+  * The parameters of the HTTP request. The value should be a dictionary.
 * Service Suffix
-* Headers - The headers of the HTTP request. The value should be a dictionary.
-* Filter at Node - Filters out nodes that don't match the input.
-* Time to Live - If set, how long the request should wait for a response before force continuing.
-* Returns - If set, returns the keys/values of the input node, where node is the key of the response json
-* Call Type - Determines if this API request is synchronous or asynchronous. I.e. if the execution of the blocks after this call should wait until the API gets a response.
-** NOTE: If asynchronous, note that currently GET requests won't return a value.
+* Headers
+  * The headers of the HTTP request. The value should be a dictionary.
+* Filter at Node
+  * Filters out nodes that don't match the input.
+* Time to Live
+  * If set, how long the request should wait for a response before force continuing.
+* Returns
+  * If set, returns the keys/values of the input node, where node is the key of the response json
+* Call Type
+  * Determines if this API request is synchronous or asynchronous. I.e. if the execution of the blocks after this call should wait until the API gets a response.
+  * NOTE: If asynchronous, note that currently GET requests won't return a value.
 
 ## ExecuteAPI
 
 ![ExecuteAPI Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/ExecuteAPI.png?raw=true)
 
+Requests can be sent with different parameters required for certain HTTP requests
+* Body
+  * The body of the HTTP request. The value should be a dictionary.
+* Parameter
+  * The parameters of the HTTP request. The value should be a dictionary.
+* Service Suffix
+* Headers
+  * The headers of the HTTP request. The value should be a dictionary.
+* Filter at Node
+  * Filters out nodes that don't match the input.
+* Time to Live
+  * If set, how long the request should wait for a response before force continuing.
+* Returns
+  * If set, returns the keys/values of the input node, where node is the key of the response json
+* Call Type
+  * Determines if this API request is synchronous or asynchronous. I.e. if the execution of the blocks after this call should wait until the API gets a response.
+  * NOTE: If asynchronous, note that currently GET requests won't return a value.
+
 ## DataTransformationBlock
 
 ![DataTransformationBlock Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/DataTransformationBlock.png?raw=true)
+
+**TODO**
 
 ## DataTransformBlock
 
 ![DataTransformBlock Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/DataTransformBlock.png?raw=true)
 
+**TODO**
+
 ## AIModelBlock
 
 ![AIModelBlock Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/AIModelBlock.png?raw=true)
+
+**TODO**
 
 ## AgenticAISessionBlock
 
@@ -105,9 +138,13 @@ Queries the Agentic AI model and returns the AI response.
 
 ![ScheduleTaskBlock Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/ScheduleTaskBlock.png?raw=true)
 
+Create a task that will automatically execute the blocks inside at the frequency specified by the "Reapeats Every" field until the end condition specified by the "Ends" field. This task can be stopped by calling the [StopScheduledTaskBlock](https://github.com/jituhooda/blocklyhelp/wiki/API#stopscheduledtaskblock).
+
 ## StopScheduledTaskBlock
 
 ![StopScheduledTaskBlock Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/StopScheduledTaskBlock.png?raw=true)
+
+Stops automatic execution of a task created by the [ScheduleTaskBlock](https://github.com/jituhooda/blocklyhelp/wiki/API#stopscheduledtaskblock).
 
 # Specific APIs
 
