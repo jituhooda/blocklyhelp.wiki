@@ -5,61 +5,91 @@
 
 ## ARTracking
 
+![ARTracking](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/ARTracking.png?raw=true)
+
 Executes the inner block sequence when an augmented reality (AR) markers or objects using the camera in AR mode.
 
 ## QROrBarCodeEvent
+
+![QROrBarCodeEvent](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/QROrBarCodeEvent.png?raw=true)
 
 Executes the inner block sequence when a QR or barcode is detected.
 
 ## StartARTracking
 
+![StartARTracking](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/StartARTracking.png?raw=true)
+
 Starts AR marker tracking using the camera feed.
 
 ## StopARTracking
+
+![StopARTracking](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/StopARTracking.png?raw=true)
 
 Stops ongoing AR tracking.
 
 ## StartQRTracking
 
+![StartQRTracking](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/StartQRTracking.png?raw=true)
+
 Starts scanning for QR codes in the camera view.
 
 ## HighlightOCRBlock
+
+![HighlightOCRBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/HighlightOCRBlock.png?raw=true)
 
 Highlights a specific block of recognized text (via OCR) on the camera feed.
 
 ## HighlightOCRGenericBlock
 
+![HighlightOCRGenericBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/HighlightOCRGenericBlock.png?raw=true)
+
 TODO
 
 ## OCRGetListBlock
+
+![OCRGetListBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/OCRGetListBlock.png?raw=true)
 
 TODO
 
 ## OCRGetDictionaryBlock
 
+![OCRGetDictionaryBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/OCRGetDictionaryBlock.png?raw=true)
+
 TODO
 
 ## OCRScanBlock
+
+![OCRScanBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/OCRScanBlock.png?raw=true)
 
 Executes the inner block sequence when OCR successfully scans for text.
 
 ## OCRTextClickBlock
 
+![OCRTextClickBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/OCRTextClickBlock.png?raw=true)
+
 Executes the inner block sequence when the user clicks on an OCR rectangle.
 
 ## StartOCRScanBlock
+
+![StartOCRScanBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/StartOCRScanBlock.png?raw=true)
 
 Starts OCR scanning.
 
 ## StopOCRScanBlock
 
+![StopOCRScanBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/StopOCRScanBlock.png?raw=true)
+
 Stops OCR scanning.
 
 ## qrCodeBlock
 
+![qrCodeBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/qrCodeBlock.png?raw=true)
+
 **NOT IMPLEMENTED**
 
 ## OCRTextBlock
+
+![OCRTextBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/OCRTextBlock.png?raw=true)
 
 Returns a text formed by the specified direction from the last clicked OCR word.
 
@@ -79,9 +109,13 @@ Direction options
 
 ## OCRDocumentBlock
 
+![OCRDocumentBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/OCRDocumentBlock.png?raw=true)
+
 Takes as input an image URL, downloads it, then displays the image and scans it for OCR results.
 
 ## GenerateQrBarCodeBlock
+
+![GenerateQrBarCodeBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/GenerateQrBarCodeBlock.png?raw=true)
 
 Returns a texture of a QR/Bar code generated from the input text.
 
@@ -91,6 +125,8 @@ Options
 
 ## GetScannedQrBarCodeBlock
 
+![GetScannedQrBarCodeBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/GetScannedQrBarCodeBlock.png?raw=true)
+
 Returns the text value of the last QR/Bar code scanned.
 
 Options
@@ -99,8 +135,12 @@ Options
 
 ## StartSpinnerBlock
 
+![StartSpinnerBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/StartSpinnerBlock.png?raw=true)
+
 Displays the Spinner.
 
 ## StopSpinnerBlock
+
+![StopSpinnerBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/StopSpinnerBlock.png?raw=true)
 
 Hides the Spinner.
