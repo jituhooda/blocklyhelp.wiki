@@ -5,17 +5,28 @@ API blocks interface with third party APIs.
 # Blocks
 
 ## QueryAndOr
+
+![QueryAndOr Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/QueryAndOr.png?raw=true)
+
 Returns true/false for the given conditions in two input fields, generally used in API queries.
 
 ## NodeValue
+
+![NodeValue Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/NodeValue.png?raw=true)
 
 Returns the **keys/value** of the elements based on conditions that relate to the input node (a.k.a level)
 
 ## JSONQuery
 
+![JSONQuery Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/JSONQuery.png?raw=true)
+
 ## JSONQueryWhere
 
+![JSONQueryWhere Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/JSONQueryWhere.png?raw=true)
+
 ## BuildAndExecuteQuery
+
+![BuildAndExecuteQuery Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteQuery.png?raw=true)
 
 ## BuildAndExecuteURLQuery
 
@@ -40,11 +51,19 @@ Requests can be sent with different parameters required for certain HTTP request
 
 ## ExecuteAPI
 
+![ExecuteAPI Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/ExecuteAPI.png?raw=true)
+
 ## DataTransformationBlock
+
+![DataTransformationBlock Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/DataTransformationBlock.png?raw=true)
 
 ## DataTransformBlock
 
+![DataTransformBlock Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/DataTransformBlock.png?raw=true)
+
 ## AIModelBlock
+
+![AIModelBlock Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/AIModelBlock.png?raw=true)
 
 ## AgenticAISessionBlock
 
@@ -71,7 +90,11 @@ Queries the Agentic AI model and returns the AI response.
 
 ## ScheduleTaskBlock
 
+![ScheduleTaskBlock Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/ScheduleTaskBlock.png?raw=true)
+
 ## StopScheduledTaskBlock
+
+![StopScheduledTaskBlock Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/StopScheduledTaskBlock.png?raw=true)
 
 # Specific APIs
 
