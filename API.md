@@ -20,9 +20,22 @@ Returns the **keys/value** of the elements based on conditions that relate to th
 
 ![JSONQuery Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/JSONQuery.png?raw=true)
 
+Parses through an input JSON string in the first input field and returns a value of the following type where the key matches the input name of the second input field.
+
+Types
+* table
+* one-key
+* one-value
+* all-key
+* all-value
+* all-keyvalue
+* all-childrenValue
+
 ## JSONQueryWhere
 
 ![JSONQueryWhere Screenshot](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/JSONQueryWhere.png?raw=true)
+
+Similar to [JSONQuery](https://github.com/jituhooda/blocklyhelp/wiki/API#jsonquery), but selected values also have to match the input Where condition, where its inputs should be [NodeValue](https://github.com/jituhooda/blocklyhelp/wiki/API#nodevalue) or [QueryAndOr](https://github.com/jituhooda/blocklyhelp/wiki/API#queryandor).
 
 ## BuildAndExecuteQuery
 
