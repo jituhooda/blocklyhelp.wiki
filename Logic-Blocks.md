@@ -77,7 +77,26 @@ Drag else if and else clauses under the if block, as well as reordering and remo
 Note that the shapes of the blocks allows any number of else if subblocks to be added but only up to one else block.
 
 ## logic_operation
+
+Evaluates a compound operation and returns the result as a boolean.
+
+* AND
+  * Returns true if both operands evaluate to true, else returns false
+* OR
+  * Returns true if either one of the operands evaluate to true, else returns false
+
 ## logic_negate
+
+Returns the inverse of an input boolean. Returns true if the input is false, and returns false if the input is true.
+
 ## logic_null
+
+Returns null. This value evaluates to false.
+
 ## logic_ternary
+
+Looks at the expression in the test field, if it evaluates to true, this block returns the value in the "if true" block, else it returns the value in the "if false" block.
+
 ## WaitElement
+
+Pauses execution of the following blocks for **input** seconds.
