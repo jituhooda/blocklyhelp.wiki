@@ -99,6 +99,7 @@ Evaluates a compound operation and returns the result as a boolean.
 ## logic_negate
 
 ![Logic negate block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/LogicBlocks/not.png?raw=true)
+
 Returns the inverse of an input boolean. Returns true if the input is false, and returns false if the input is true.
 
 If no input is provided, a value of true is assumed, so the following block produces the value false.
@@ -119,4 +120,5 @@ Looks at the expression in the test field, if it evaluates to true, this block r
 
 ## WaitElement
 ![Wait block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/LogicBlocks/wait.png?raw=true)
+
 Pauses execution of the following blocks for **input** seconds.
