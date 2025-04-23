@@ -6,9 +6,15 @@ The "if" block starts the conditional logic by evaluating a condition. Optional 
 
 ## logic_boolean
 
+![Boolean](https://github.com/jituhooda/blocklyhelp/blob/main/Images/LogicBlocks/boolean.png?raw=true)
+![Boolean options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/LogicBlocks/boolean%20options.png?raw=true)
+
 Returns basic Boolean values: true and false, used to represent binary logic states in conditions and expressions.
 
 ## logic_compare
+
+![Logic compare](https://github.com/jituhooda/blocklyhelp/blob/main/Images/LogicBlocks/logic_compare.png?raw=true)
+![Logic compare options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/LogicBlocks/logic_compare_options.png?raw=true)
 
 Evaluates relationships between values and returns the result as a boolean.
 
@@ -78,25 +84,39 @@ Note that the shapes of the blocks allows any number of else if subblocks to be 
 
 ## logic_operation
 
+![Logic operation base](https://github.com/jituhooda/blocklyhelp/blob/main/Images/LogicBlocks/logic_operation.png?raw=true)
+
 Evaluates a compound operation and returns the result as a boolean.
 
+![Example of an And block](https://github.com/google/blockly/wiki/logic-and.png)
 * AND
   * Returns true if both operands evaluate to true, else returns false
+
+![Example of an or block](https://github.com/google/blockly/wiki/logic-or.png)
 * OR
   * Returns true if either one of the operands evaluate to true, else returns false
 
 ## logic_negate
 
+![Logic negate block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/LogicBlocks/not.png?raw=true)
 Returns the inverse of an input boolean. Returns true if the input is false, and returns false if the input is true.
 
+If no input is provided, a value of true is assumed, so the following block produces the value false.
+
+Leaving an input empty is not recommended, however.
+
 ## logic_null
+
+![Logic null block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/LogicBlocks/null.png?raw=true)
 
 Returns null. This value evaluates to false.
 
 ## logic_ternary
 
+![Logic ternary block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/LogicBlocks/test%20if%20true%20else.png?raw=true)
+
 Looks at the expression in the test field, if it evaluates to true, this block returns the value in the "if true" block, else it returns the value in the "if false" block.
 
 ## WaitElement
-
+![Wait block](https://github.com/jituhooda/blocklyhelp/blob/main/Images/LogicBlocks/wait.png?raw=true)
 Pauses execution of the following blocks for **input** seconds.
