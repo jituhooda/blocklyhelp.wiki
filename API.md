@@ -9,13 +9,21 @@ Returns true/false for the given conditions in two input fields, generally used 
 
 ## NodeValue
 
-* Returns the **keys/value** of the elements based on conditions that relate to the input node (a.k.a level)
+Returns the **keys/value** of the elements based on conditions that relate to the input node (a.k.a level)
+
+## JSONQuery
+
+## JSONQueryWhere
+
+## BuildAndExecuteQuery
 
 ## BuildAndExecuteURLQuery
 
 ![BuildAndExecuteURLQuery](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteURLQuery.png?raw=true)
 
-Build and execute URL query is the main block to access other APIs. There are five HTTP request types: Get, Post, Put, Patch, and Delete.
+**DEPRECATED. Use ExecuteAPI instead.**
+
+Build and execute URL query can be used to access other APIs. There are five HTTP request types: Get, Post, Put, Patch, and Delete.
 
 ![Parameters](https://github.com/jituhooda/blocklyhelp/blob/main/Images/API/BuildAndExecuteURLQuery-Parameters-v2.png?raw=true)
 
@@ -29,6 +37,14 @@ Requests can be sent with different parameters required for certain HTTP request
 * Returns - If set, returns the keys/values of the input node, where node is the key of the response json
 * Call Type - Determines if this API request is synchronous or asynchronous. I.e. if the execution of the blocks after this call should wait until the API gets a response.
 ** NOTE: If asynchronous, note that currently GET requests won't return a value.
+
+## ExecuteAPI
+
+## DataTransformationBlock
+
+## DataTransformBlock
+
+## AIModelBlock
 
 ## AgenticAISessionBlock
 
@@ -52,6 +68,10 @@ Queries the Agentic AI model and returns the AI response.
 * Prompt - **Temporary.** Takes a variable as input. Additional information from the response is stored in this variable.
 * Auto Scroll - When set for streaming and given a scroll panel, this scroll panel will automatically scroll to the end as streaming results come in.
 * Stream to - When given a text element as input, the API will switch to streaming the results to the text object instead of waiting for the entire AI response to be sent over.
+
+## ScheduleTaskBlock
+
+## StopScheduledTaskBlock
 
 # Specific APIs
 
