@@ -24,11 +24,17 @@ Parses through an input JSON string in the first input field and returns a value
 
 Types
 * table
+  * Type: List of Dictionaries
 * one-key
+  * Type: Text
 * one-value
+  * Type: Object
 * all-key
+  * Type: List of Text
 * all-value
+  * Type: List of Objects
 * all-keyvalue
+  * Type: List of Dictionaries<Text, Object>
 * all-childrenValue
 
 ## JSONQueryWhere
