@@ -83,8 +83,8 @@ Direction options
 * All
 
 Occurrence options
-* #
-* # from end
+* \#
+* \# from end
 * first
 * last
 * all
