@@ -59,7 +59,35 @@ Options
 
 ![OCRGetListBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Camera/OCRGetListBlock.png?raw=true)
 
-TODO
+Returns a list of OCR text in the specified direction starting from the selected OCR text block.
+
+The selected text block matches the input text in the "OCR Text" field.
+
+There can be multiple text blocks that are found, which is what the "occurrence" field is for. The selected occurrence will be used to select just one text block to base the return list off of.
+
+Text options
+* Text
+* Numeric Numbers
+* Smart Numbers
+* Phone Numbers
+
+Direction options
+* Left
+* Right
+* Top
+* Bottom
+* TopLeft
+* TopRight
+* BottomLeft
+* BottomRight
+* All
+
+Occurrence options
+* #
+* # from end
+* first
+* last
+* all
 
 ## OCRGetDictionaryBlock
 
