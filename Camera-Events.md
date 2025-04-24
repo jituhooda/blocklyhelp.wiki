@@ -1,6 +1,3 @@
-# Camera Events
-
-
 # Blocks
 
 ## ARTracking
