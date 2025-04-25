@@ -55,6 +55,14 @@ Second
 ## OpenInBrowserBlock
 ![OpenInBrowserBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/OpenInBrowserBlock.png?raw=true)
 
+Opens the input link in the web browser in either a new or the current tab.
+
+Window Options
+* Current
+  * If in WebGL, this option will change the current webpage, meaning that the user will leave the Emachine web page.
+* New
+  * Opens a new tab.
+
 ## DateInputBlock
 ![DateInputBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DateInputBlock.png?raw=true)
 
@@ -75,11 +83,35 @@ Returns the selected date.
 ## EscapeBlock
 ![EscapeBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/EscapeBlock.png?raw=true)
 
+Returns a string after performing a Regex operation on the input text.
+
+Options
+* Escape
+  * Escapes a minimal set of characters (\, *, +, ?, |, {, [, (,), ^, $, ., #, and white space) by replacing them with their escape codes. This instructs the regular expression engine to interpret these characters literally rather than as metacharacters.
+* UnEscape
+  * Reverses the transformation performed by the [Escape](https://learn.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.regex.escape?view=net-9.0) method by removing the escape character ("\") from each character escaped by the method. These include the \, *, +, ?, |, {, [, (,), ^, $, ., #, and white space characters. In addition, the [Unescape](https://learn.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.regex.unescape?view=net-9.0) method unescapes the closing bracket (]) and closing brace (}) characters.
+
 ## BeautifyStringBlock
 ![BeautifyStringBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/BeautifyStringBlock.png?raw=true)
 
+Returns a "beautified" formatted version of the input string
+
+Options
+* JSON
+* XML
+* Java
+  * **NOT IMPLEMENTED**
+* Python
+  * **NOT IMPLEMENTED**
+
 ## ShowContentWithFileBlock
 ![ShowContentWithFileBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/ShowContentWithFileBlock.png?raw=true)
+
+Downloads a file from a URL in the content input field with the file name specified in the file name input field.
+
+If the file is an image, shows it as a popup.
+
+If the file is a video, shows it as a popup.
 
 ## MapFeatureAdditonBlock
 ![MapFeatureAdditionBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/MapFeatureAdditionBlock.png?raw=true)
@@ -149,8 +181,12 @@ Properties
 ## DownloadBlock
 ![DownloadBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DownloadBlock.png?raw=true)
 
+Downloads a file from the URL with a new filename. Returns the internal file path of the resulting file.
+
 ## DownloadableBlock
 ![DownloadableBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DownloadableBlock.png?raw=true)
+
+Downloads a file from the URL with a new filename. Returns the file data of the resulting file.
 
 # AnimationBlock
 
