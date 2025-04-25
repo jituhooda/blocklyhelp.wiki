@@ -52,6 +52,9 @@ Second
 ## GetMediaContentFromURLBlock
 ![GetMediaContentFromURLBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/GetMediaContentFromURLBlock.png?raw=true)
 
+## OpenInBrowserBlock
+![OpenInBrowserBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/OpenInBrowserBlock.png?raw=true)
+
 ## DateInputBlock
 ![DateInputBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DateInputBlock.png?raw=true)
 
