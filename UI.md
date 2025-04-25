@@ -49,8 +49,12 @@ Second
 ## GetCloudLinkBlock
 ![GetCloudLinkBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/GetCloudLinkBlock.png?raw=true)
 
+Uploads to the cloud with the contents from the content input with the specified file name, and returns the resulting URL.
+
 ## GetMediaContentFromURLBlock
 ![GetMediaContentFromURLBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/GetMediaContentFromURLBlock.png?raw=true)
+
+Downloads the content from the selected URL and returns it as a string.
 
 ## OpenInBrowserBlock
 ![OpenInBrowserBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/OpenInBrowserBlock.png?raw=true)
