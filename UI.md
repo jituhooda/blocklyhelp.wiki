@@ -11,7 +11,25 @@ Sets the selected value of the selected UI element to the given input.
 ## MovePosition
 ![MovePosition](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/MovePosition.png?raw=true)
 
-Moves the given UI element by the given vector.
+Moves the given UI element by the given vector according to the selected option.
+
+Options
+* By
+  * Moves the local position by the selected vector away from the original position.
+* To
+  * Moves the local position to the local position specified by the input in the parent container.
+
+## GlidePosition
+
+![GlidePosition](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/GlidePosition.png?raw=true)
+
+Glides the given UI element by the given vector according to the selected option over the period of time specified by the "seconds" input field.
+
+Options
+* By
+  * Moves the local position by the selected vector away from the original position.
+* To
+  * Moves the local position to the local position specified by the input in the parent container.
 
 ## newUpdateProperty
 ![newUpdateProperty](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/newUpdateProperty.png?raw=true)
