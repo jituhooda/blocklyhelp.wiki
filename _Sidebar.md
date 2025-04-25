@@ -34,6 +34,7 @@
     - [Logic](https://github.com/jituhooda/blocklyhelp/wiki/Logic-Blocks)
     - [Events](https://github.com/jituhooda/blocklyhelp/wiki/Events)
     - [Lists](https://github.com/jituhooda/blocklyhelp/wiki/Lists)
+    - [Color](https://github.com/jituhooda/blocklyhelp/wiki/Color)
     - [Table](https://github.com/jituhooda/blocklyhelp/wiki/Table)
     - [Text](https://github.com/jituhooda/blocklyhelp/wiki/Text)
     - [UIElements](https://github.com/jituhooda/blocklyhelp/wiki/UI)
