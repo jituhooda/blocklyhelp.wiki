@@ -119,6 +119,12 @@ Properties
 * Read only - If set to true, the result PDF will be read only. 
 * with values - The given keys will attempt to update input fields within the PDF with the corresponding values.
 
+## DownloadBlock
+![DownloadBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DownloadBlock.png?raw=true)
+
+## DownloadableBlock
+![DownloadableBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DownloadableBlock.png?raw=true)
+
 # AnimationBlock
 
 The AnimationBlock can be used to change the selected property to an end value over a period of time. The property will change/loop until the execution of the blocks it contains is completed, then it will reset the property to its original value.
