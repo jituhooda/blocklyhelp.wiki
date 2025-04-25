@@ -72,6 +72,12 @@ Returns the selected date.
 * Encodes the input text to an encoded UTF-8/ASCII/HEX string
 * Decodes the encoded UTF-8/ASCII/HEX/Byte string 
 
+## EscapeBlock
+![EscapeBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/EscapeBlock.png?raw=true)
+
+## BeautifyStringBlock
+![BeautifyStringBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/BeautifyStringBlock.png?raw=true)
+
 ## ShowContentWithFileBlock
 ![ShowContentWithFileBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/ShowContentWithFileBlock.png?raw=true)
 
