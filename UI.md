@@ -23,10 +23,28 @@ Returns the selected property of the UI element.
 
 Returns the selected date.
 
+This block can be clicked on to show a date picker.
+
 ## DateEvalBlock
 ![DateEvalBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DateEvalBlock.png?raw=true)
 
-Returns a modified date.
+Returns a date after performing a math operation on it.
+
+Input
+
+Left-hand side: A date or date-time block Operator: + or -.
+
++: shifts a date towards the future
+-: shifts a date towards the past Right-hand side: A number to change date by the selected time option.
+Time options
+
+Day
+Week
+Month
+Year
+Hour
+Minute
+Second
 
 ## GetCloudLinkBlock
 ![GetCloudLinkBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/GetCloudLinkBlock.png?raw=true)
