@@ -37,6 +37,7 @@
     - [Table](https://github.com/jituhooda/blocklyhelp/wiki/Table)
     - [Text](https://github.com/jituhooda/blocklyhelp/wiki/Text)
     - [UIElements](https://github.com/jituhooda/blocklyhelp/wiki/UI)
+    - [System Variables](https://github.com/jituhooda/blocklyhelp/wiki/System-Variables)
 
 - [My Assets](https://github.com/jituhooda/blocklyhelp/wiki/My-Assets)
 - [REST API](https://github.com/jituhooda/blocklyhelp/wiki/REST-API)
