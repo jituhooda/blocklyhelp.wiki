@@ -21,6 +21,10 @@ Returns the selected project ID.
 
 ![SwitchApplicationBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/SystemVarsBlocks/SwitchApplicationBlock.png?raw=true)
 
+Shows a confirmation menu with the message in the input field.
+
+If the user clicks accept, switches the current application to the selected application.
+
 ## CurrentUserOptionsBlock
 
 ![CurrentUserOptionsBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/SystemVarsBlocks/CurrentUserOptionsBlock.png?raw=true)
@@ -53,19 +57,41 @@ Options
 
 ![EnvironmentBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/SystemVarsBlocks/EnvironmentBlock.png?raw=true)
 
+Returns true if the selected environment matches the device.
+
+Environment options
+* Web
+* IOS
+* Android
+* IOS/Android
+* Developer
+  * For Emachine developers
+* Portrait
+  * Returns true if the screen height is greater than the width (portrait mode)
+* Landscape
+  * Returns true if the screen width is greater than the height (landscape mode)
+
 ## CurrentUserMemberOfBlock
 
 ![CurrentUserMemberOfBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/SystemVarsBlocks/CurrentUserMemberOfBlock.png?raw=true)
+
+Returns true if the user is a member of the input group
 
 ## RedirectURLParamBlock
 
 ![RedirectURLParamBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/SystemVarsBlocks/RedirectURLParamBlock.png?raw=true)
 
+If the Emachine app was opened through a redirect URL, get the value of the selected parameter if it is present in the URL, otherwise returns an empty string.
+
 ## ApplicationStateSetBlock
 
 ![ApplicationStateSetBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/SystemVarsBlocks/ApplicationStateSetBlock.png?raw=true)
 
+Sets the value of a variable that persists on the device, even after the application is closed.
+
 ## ApplicationStateGetBlock
+
+Gets the value of a variable that was set through the [ApplicationStateGetBlock](https://github.com/jituhooda/blocklyhelp/wiki/System-Variables#applicationstategetblock).
 
 ![ApplicationStateGetBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/SystemVarsBlocks/ApplicationStateGetBlock.png?raw=true)
 
@@ -73,17 +99,25 @@ Options
 
 ![AppVariableGetBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/SystemVarsBlocks/AppVariableGetBlock.png?raw=true)
 
+Returns the value of an AppVariable.
+
 ## AppVariableSetBlock
 
 ![AppVariableSetBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/SystemVarsBlocks/AppVariableSetBlock.png?raw=true)
+
+Sets the value of an AppVariable. AppVariable properties will update all visual UI elements that are set to use that AppVariable.
 
 ## GetGroupNameBlock
 
 ![GetGroupNameBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/SystemVarsBlocks/GetGroupNameBlock.png?raw=true)
 
+Returns the name of the selected group.
+
 ## GetGroupUsersBlock
 
 ![GetGroupUsersBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/SystemVarsBlocks/GetGroupUsersBlock.png?raw=true)
+
+Returns a list of strings. Each string is the name of a user in the selected group.
 
 ## qrCodeBlock
 
