@@ -8,7 +8,7 @@ Returns the selected color.
 
 ![selectColorInput2](https://github.com/jituhooda/blocklyhelp/blob/main/Images/Colors/selectColorInput2.png?raw=true)
 
-Returns the color in the app variable.
+Returns the color in the selected color variable
 
 ## colour_rgb
 
