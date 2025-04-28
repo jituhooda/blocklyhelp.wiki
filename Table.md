@@ -2,18 +2,29 @@ InstantAR provides features that allow users to edit and display data in differe
 
 # Properties
 * TitleBackgroundColor
+  * The background color of the table banner that contains the title.
 * TitleFont
+  * The title's font.
 * TitleFontStyle
+  * The title's font style.
 * TitleFontSize
+  * The title's font size.
 * TitleTextColor
+  * The title's text color.
 * TitleTextAlignment
+  * The title text alignment
 * TitleTextHorizontalOverflow
   * Wrap - Text that goes out of bounds will be go on the next line
   * Overflow - Text that goes out of bounds will continue going out of bounds until a newline on the text
 * TitleTextVerticalOverflow
-** Truncate - Extra lines will be cut off
-** Overflow - Extra lines will continue going out of bounds
-* TitleTextBestFit - If the text is too big to fit inside the bounds, shrink the font size until the entire text can fit
+  * Affects how title text is displayed when the text grows bigger than the container.
+  * Options
+    * Truncate
+      * Extra text will be cut off.
+    * Overflow
+      * Extra text will continue going out of bounds.
+* TitleTextBestFit
+  * If the title text is too big to fit inside the container, shrink the font size until the entire text can fit.
 * TitleHeight
 * TitleName
 * HeaderBackgroundColor
