@@ -2,7 +2,7 @@
 
 InstantAR provides features that allow users to edit and display data in different ways using tables. Most table blocks require users to create tables under the "My Assets" menu on the side of the development website. Table assets can then be accessed through blockly.
 
-# Properties
+## Properties
 * TitleBackgroundColor
 * TitleFont
 * TitleFontStyle
@@ -10,8 +10,8 @@ InstantAR provides features that allow users to edit and display data in differe
 * TitleTextColor
 * TitleTextAlignment
 * TitleTextHorizontalOverflow
-** Wrap - Text that goes out of bounds will be go on the next line
-** Overflow - Text that goes out of bounds will continue going out of bounds until a newline on the text
+  ** Wrap - Text that goes out of bounds will be go on the next line
+  ** Overflow - Text that goes out of bounds will continue going out of bounds until a newline on the text
 * TitleTextVerticalOverflow
 ** Truncate - Extra lines will be cut off
 ** Overflow - Extra lines will continue going out of bounds
