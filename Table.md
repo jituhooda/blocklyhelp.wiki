@@ -109,7 +109,7 @@ InstantAR provides features that allow users to edit and display data in differe
 
 ![UpdateTablePropertyBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/UpdateTablePropertyBlock.png?raw=true)
 
-Update the target table's selected property to the input value.
+Update the target table's selected property to the input value. For more information, look at the section on [table properties](https://github.com/jituhooda/blocklyhelp/wiki/Table#properties).
 
 ## GetTableBlock
 
@@ -143,9 +143,10 @@ Returns a Dictionary where every column name in the table is a key, and each val
 
 ## GetRefreshTableBlock
 
-![GetRefreshTableBlock Get Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-Get.png?raw=true)
-
-The **Get** variation returns a list of of dictionaries, where each each element is a row, and each dictionary is that row's columns and values, where each key is a column name. This list can be assigned to a table using the **JSON** variation of **TableBlock**.
+Options
+  * Get
+    * ![GetRefreshTableBlock Get Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-Get.png?raw=true)
+    * Returns a list of of dictionaries, where each each element is a row, and each dictionary is that row's columns and values, where each key is a column name. This list can be assigned to a table using the **JSON** variation of **TableBlock**.
 
 ![GetRefreshTableBlock Refresh Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-Refresh.png?raw=true)
 
