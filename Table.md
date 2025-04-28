@@ -165,11 +165,13 @@ _TODO_
 
 ![UpdateTableContentBlock Replace Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/UpdateTableContentBlock-Replace.png?raw=true)
 
-The **Replace** variation replaces the contents of the selected table with the provided value. The value should be another table that matches the columns in the form of a dictionary of lists, where each key is a column name or a list of dictionaries, where each dictionary contains the values of each row for each column key.
+* Replace
+  * Replaces the contents of the selected table with the provided value. The value should be another table that matches the columns in the form of a dictionary of lists, where each key is a column name or a list of dictionaries, where each dictionary contains the values of each row for each column key.
 
 ![UpdateTableContentBlock Append Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/UpdateTableContentBlock-Append.png?raw=true)
 
-The **Append** variation appends the provided value to the selected table. The value should be another table that matches the columns in the form of a dictionary of lists, where each key is a column name or a list of dictionaries, where each dictionary contains the values of each row for each column key.
+* Append
+  * Appends the provided value to the selected table. The value should be another table that matches the columns in the form of a dictionary of lists, where each key is a column name or a list of dictionaries, where each dictionary contains the values of each row for each column key.
 
 ## FilterTableBlock
 
@@ -181,15 +183,23 @@ Searches through the table to find any cell that contains the given input and re
 
 ![TableBlock CSV Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableBlock-CSV.png?raw=true)
 
-Creates and returns a new table from the given CSV text.
+* From CSV
+  * Creates and returns a new table from the given CSV text.
+  * The first row of the CSV will be converted into columns, and each following row will serve as the content.
 
 ![TableBlock Columns Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableBlock-Columns.png?raw=true)
 
-Creates and returns a new empty table with the given columns as input. _TODO: What form should it be?_
+* With Columns
+  * Creates and returns a new empty table with the given columns as input.
+  * You can add additional columns through the block parameters.
+  * Each column takes a Text as input, and each column should be unique.
 
 ![TableBlock JSON Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableBlock-JSON.png?raw=true)
 
-Creates and returns a new table from the given JSON text.
+* With JSON
+  * Creates and returns a new table from the given JSON text.
+  * You can add additional columns through the block parameters.
+  * Each column takes a Text as input, and each column should be unique.
 
 ## GetClickedRowBlock
 
@@ -201,31 +211,26 @@ Returns the last clicked row in the form of a dictionary, where each key is a co
 
 ![TableGetDeleteBlock Get Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-Get.png?raw=true)
 
-Returns the last clicked row in the form of a dictionary, where each key is a column name and each value is the cell of that row's column.
+Returns the selected row in the form of a dictionary, where each key is a column name and each value is the cell of that row's column.
 
-![TableGetDeleteBlock Get and Delete Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-GetAndDelete.png?raw=true)
+* Operation options
+  * Get
+    * Returns the selected row in the form of a dictionary, where each key is the column name and each value is the corresponding cell.
+  * Get and Delete
+    * Returns the selected row in the form of a dictionary, where each key is the column name and each value is the corresponding cell.
+    * Additionally, remove the row from the table.
+  * Delete
+    * Deletes the row from the table.
 
-Returns the last clicked row in the form of a dictionary, where each key is a column name and each value is the cell of that row's column. Additionally, delete the row from the table itself.
-
-![TableGetDeleteBlock Delete Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-Delete.png?raw=true)
-
-Deletes the selected row from the table.
-
-![TableGetDeleteBlock Row # Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-Num.png?raw=true)
-
-Selects the row by its index from the start, where the start is index (1) and the last row is (number of rows).
-
-![TableGetDeleteBlock Row # From End Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-FromEnd.png?raw=true)
-
-Selects the row by its index from the end, where the end is (number of rows) and the start is (1).
-
-![TableGetDeleteBlock First Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-First.png?raw=true)
-
-Selects the first row. Equivalent to row #1 from the start.
-
-![TableGetDeleteBlock Last Row Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteBlock-Last.png?raw=true)
-
-Selects the last row. Equivalent to row #1 from the end.
+* Selection options
+  * Row #
+    * Selects the row by its index, where the first row is index '1' and the last row is (number of rows).
+  * Row # from end
+    * Selects the row by its index from the end, where the end is (number of rows) and the start is (1).
+  * First Row
+    * Selects the first row. Equivalent to row #1 from the start.
+  * Last Row
+    * Selects the last row. Equivalent to row #1 from the end.
 
 ## TableGetRowWhereBlock
 
