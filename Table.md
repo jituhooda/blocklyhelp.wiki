@@ -14,8 +14,12 @@ InstantAR provides features that allow users to edit and display data in differe
 * TitleTextAlignment
   * The title text alignment
 * TitleTextHorizontalOverflow
-  * Wrap - Text that goes out of bounds will be go on the next line
-  * Overflow - Text that goes out of bounds will continue going out of bounds until a newline on the text
+  * Affects how title text is displayed when the text grows bigger horizontally than its container.
+  * Options
+    * Wrap
+      * Extra text will go to the next line.
+    * Overflow
+      * Extra text will continue growing out of bounds until newlines.
 * TitleTextVerticalOverflow
   * Affects how title text is displayed when the text grows bigger than the container.
   * Options
@@ -24,40 +28,79 @@ InstantAR provides features that allow users to edit and display data in differe
     * Overflow
       * Extra text will continue going out of bounds.
 * TitleTextBestFit
-  * If the title text is too big to fit inside the container, shrink the font size until the entire text can fit.
+  * If true, if the title text is too big to fit inside the container, shrink the font size until the entire text can fit.
 * TitleHeight
+  * The title banner's height.
 * TitleName
+  * The table name and the text that is displayed for the title.
 * HeaderBackgroundColor
+  * The header row's background color.
 * HeaderMinHeight
+  * The header row's minimum height.
 * HeaderFont
+  * The font for the header row text.
 * HeaderFontStyle
+  * The header row's font style.
 * HeaderFontSize
+  * The header row's font size.
 * HeaderTextColor
+  * The header row's text color.
 * HeaderTextAlignment
+  * The header row's text alignment.
 * HeaderTextHorizontalOverflow
-** Wrap - Text that goes out of bounds will be go on the next line
-** Overflow - Text that goes out of bounds will continue going out of bounds until a newline on the text
+  * Affects how header text is displayed when the text grows bigger horizontally than its container.
+  * Options
+    * Wrap
+      * Extra text will go to the next line.
+    * Overflow
+      * Extra text will continue growing out of bounds until newlines.
 * HeaderTextVerticalOverflow
-** Truncate - Extra lines will be cut off
-** Overflow - Extra lines will continue going out of bounds
-* RowEvenColor - Note: The first row has an index of 0, so the first row is an even row
-* RowOddColor - Note: The first row has an index of 0, so the first row is an even row
+  * Affects how header text is displayed when the text grows bigger than the container.
+  * Options
+    * Truncate
+      * Extra text will be cut off.
+    * Overflow
+      * Extra text will continue going out of bounds.
+* RowEvenColor
+  * The background color of even rows.
+  * The first row's index is 0, so it's even.
+* RowOddColor
+  * The background color of odd rows.
+  * The first row's index is 0, so it's odd.
 * RowMinHeight
+  * The minimum height of rows.
 * RowFont
+  * Row text's font.
 * RowFontStyle
+  * Row text's font style.
 * RowFontSize
+  * Row text's font size.
 * RowTextColor
+  * Row text's color.
 * RowTextAlignment
+  * Row text's alignment.
 * RowTextHorizontalOverflow
-** Wrap - Text that goes out of bounds will be go on the next line
-** Overflow - Text that goes out of bounds will continue going out of bounds until a newline on the text
+  * Affects how row text is displayed when the text grows bigger horizontally than its container.
+  * Options
+    * Wrap
+      * Extra text will go to the next line.
+    * Overflow
+      * Extra text will continue growing out of bounds until newlines.
 * RowTextVerticalOverflow
-** Truncate - Extra lines will be cut off
-** Overflow - Extra lines will continue going out of bounds
+  * Affects how row text is displayed when the text grows bigger than the container.
+  * Options
+    * Truncate
+      * Extra text will be cut off.
+    * Overflow
+      * Extra text will continue going out of bounds.
 * BorderColor
+  * The color of the lines that separate cells.
 * ColumnLineWidth
+  * The width of the lines that separate columns.
 * RowLineWidth
-* UseLocalContent - If set to true, use the data directly set in the table from 'My Assets'
+  * The width of the lines that separate rows.
+* UseLocalContent
+  * If set to true, use the data directly set in the table from 'My Assets'
 
 # Blocks
 
