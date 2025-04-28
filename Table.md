@@ -442,15 +442,49 @@ Returns how many rows are in the table.
 
 ![SearchBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SearchBlock.png?raw=true)
 
-# TODO
-
 ## GenericWhereOperator
 
-A utility block that selects rows where the value at the column specified by the left input matches the input on the right.
+A utility block that selects rows where this operation evaluates to true.
+
+This block takes the column name from the left-hand side and compares the value of the row's cell to the value at the right-hand side (RHS).
+
+Operations
+* =
+  * Evaluates to true if the cell and RHS are the same.
+* !=
+  * Evaluates to true if the cell and RHS are not the same.
+* <
+  * Evaluates to true if the cell is less than the RHS.
+* <=
+  * Evaluates to true if the cell is less than or equal to the RHS.
+* >
+  * Evaluates to true if the cell is greater than the RHS.
+* >=
+  * Evaluates to true if the cell is greater than or equal to the RHS.
+* IN
+  * First, splits the RHS into a list of strings, splitting by comma ','.
+  * Evaluates to true if the cell is one of the split values.
+* NOT IN
+  * First, splits the RHS into a list of strings, splitting by comma ','.
+  * Evaluates to true if the cell is not one of the split values.
+* Null
+  * Evaluates to true if the cell is empty.
+* Not Null
+  * Evaluates to true if the cell is not empty.
+* Contains
+  * Evaluates to true if the cell is contained within the RHS.
+* Starts With
+  * Evaluates to true if the cell starts with the RHS.
+* Ends With
+  * Evaluates to true if the cell ends with the RHS.
 
 ## GenericWhereAndOr
 
-A utility block that selects rows from the results given by GenericWhereOperator blocks.
+Performs a logical operation on two GenericWhereOperator blocks or nested GenericWhereAndOr blocks.
+
+Options
+* AND: Returns true if both left and right hand operands evaluate to true, else returns false.
+* OR: Returns true if either left or right hand operands evaluate to true, else returns false.
 
 ## TableSetDeleteConditionalBlock
 
