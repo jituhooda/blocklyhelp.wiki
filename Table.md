@@ -457,7 +457,7 @@ Operations
   * Evaluates to true if the cell is less than the RHS.
 * <=
   * Evaluates to true if the cell is less than or equal to the RHS.
-* >
+* \>
   * Evaluates to true if the cell is greater than the RHS.
 * \>=
   * Evaluates to true if the cell is greater than or equal to the RHS.
