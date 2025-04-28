@@ -142,15 +142,18 @@ Show the selected table as a child that takes up the entire width and height of 
 Returns a Dictionary where every column name in the table is a key, and each value is a list of strings of each value of each row of that column.
 
 ## GetRefreshTableBlock
-Get ![GetRefreshTableBlock Get Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-Get.png?raw=true)
-* Returns a list of of dictionaries, where each each element is a row, and each dictionary is that row's columns and values, where each key is a column name. This list can be assigned to a table using the **JSON** variation of **TableBlock**.
+![GetRefreshTableBlock Get Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-Get.png?raw=true)
+* Get
+  * Returns a list of of dictionaries, where each each element is a row, and each dictionary is that row's columns and values, where each key is a column name. This list can be assigned to a table using the **JSON** variation of **TableBlock**.
 
-Refresh ![GetRefreshTableBlock Refresh Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-Refresh.png?raw=true)
-* Returns a list of of dictionaries, where each each element is a row, and each dictionary is that row's columns and values, where each key is a column name. This list can be assigned to a table using the **JSON** variation of **TableBlock**.
-* This block will force a refresh of the table to ensure that the latest values are pulled for the table.
-  
-Delete All ![GetRefreshTableBlock Delete All Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-DeleteAll.png?raw=true)
-* Sets the contents of the selected table to empty.
+![GetRefreshTableBlock Refresh Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-Refresh.png?raw=true)
+* Refresh
+  * Returns a list of of dictionaries, where each each element is a row, and each dictionary is that row's columns and values, where each key is a column name. This list can be assigned to a table using the **JSON** variation of **TableBlock**.
+  * This block will force a refresh of the table to ensure that the latest values are pulled for the table.
+
+![GetRefreshTableBlock Delete All Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetRefreshTableBlock-DeleteAll.png?raw=true)
+* Delete All
+  * Sets the contents of the selected table to empty.
 
 ## UpdateTableFromSearchBlock
 
