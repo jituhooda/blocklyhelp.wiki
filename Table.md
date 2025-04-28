@@ -491,3 +491,11 @@ Options
 A block that uses GenericWhereOperator and GenericWhereAndOr blocks to perform operations on multiple rows at the same time.
 
 ## GetAssetTablesBlock
+## TableCreateRowBlock
+## TableAddRowBlock
+## TableAddRowsBlock
+## TableDeleteRowBlock
+## TableClearBlock
+## TableSortBlock
+## TableMergeBlock
+## TableCloneBlock
