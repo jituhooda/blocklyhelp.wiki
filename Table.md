@@ -109,7 +109,7 @@ InstantAR provides features that allow users to edit and display data in differe
 
 ![UpdateTablePropertyBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/UpdateTablePropertyBlock.png?raw=true)
 
-Update the target table's selected property to the value given.
+Update the target table's selected property to the input value.
 
 ## GetTableBlock
 
