@@ -575,6 +575,6 @@ TODO
 
 ![SetCellPropertyBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SetCellPropertyBlock.png?raw=true)
 
-![SetCellPropertyBlock Options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SetCellPropertyBlock-Options.png?raw=true)
+![SetCellPropertyBlock Options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SetCellPropertyBlock%20Options.png?raw=true)
 
 TODO
