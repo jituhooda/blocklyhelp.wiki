@@ -302,6 +302,8 @@ Returns a list of of dictionaries, where each each element is a row, and each di
 
 ## TableGetRowsWithSearchTextBlock
 
+![TableGetRowsWithSearchTextBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetRowsWithSearchTextBlock.png?raw=true)
+
 Returns a new table with the rows and values set by searching the input table for rows with the given keywords.
 
 ## TableGetColumnFromRowBlock
