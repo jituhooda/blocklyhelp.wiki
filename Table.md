@@ -465,40 +465,6 @@ Options
 * Delete
   * Deletes rows that satisfy the condition.
 
-## TableSetInsertCellBlock
-
-![TableSetInsertBlock Column Name Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetInsertCellBlock-Column-Name.png?raw=true)
-
-Takes an input row and sets/inserts it into the table at the specified position.
-
-Operation options
-* Set
-  * Replaces the selected row with the input row.
-* Insert
-  * Inserts the input row at the selected index, increasing the index of every row after it by 1.
-
-Row number options
-* \#
-  * Selects the row by its index from the start, where the start is (1) and the end is (number of rows).
-* \# from end
-  * Selects the row by its index from the end, where the end is (number of rows) and the start is (1).
-* first
-  * Selects the first row. Equivalent to row #1 from the start.
-* last
-  * Selects the last row. Equivalent to row #1 from the end.
-
-Column options
-* name
-  * Selects the column by the given name.
-* first
-  * Selects the leftmost column.
-* \#
-  * Selects the column by its index from the left, where the leftmost column is (1) and the end is (number of columns).
-* \# from end
-  * Selects the column by its index from the right, where the rightmost column is (1) and the end is (number of columns).
-* last
-  * Selects the column by rightmost column.
-
 ## TableGetDeleteCellBlock
 
 ![TableGetDeleteCellBlock Get Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableGetDeleteCellBlock-Get.png?raw=true)
