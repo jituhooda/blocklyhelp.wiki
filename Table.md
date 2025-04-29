@@ -596,6 +596,8 @@ Returns how many rows are in the table.
 
 TODO
 
+**NOT IMPLEMENTED AS OF April 29, 2025.**
+
 ## SetCellPropertyBlock
 
 ![SetCellPropertyBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SetCellPropertyBlock.png?raw=true)
