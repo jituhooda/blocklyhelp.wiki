@@ -213,6 +213,8 @@ Returns a Dictionary where every column name in the table is a key, and each val
 
 TODO
 
+**NOT IMPLEMENTED AS OF April 29, 2025.**
+
 ## UpdateTableContentBlock
 
 ![UpdateTableContentBlock Replace Variation](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/UpdateTableContentBlock-Replace.png?raw=true)
@@ -241,13 +243,15 @@ Returns the last clicked row in the form of a dictionary, where each key is a co
 
 ![GetClickedRowNumberBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetClickedRowNumberBlock.png?raw=true)
 
-TODO
+If the user clicked on a row, returns the row's index.
+
+If the user hasn't clicked on a row, returns -1.
 
 ## DeleteClickedRowBlock
 
 ![DeleteClickedRowBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/DeleteClickedRowBlock.png?raw=true)
 
-TODO
+If the user clicked on a row, delete that row from the table.
 
 ## TableGetDeleteBlock
 
@@ -278,13 +282,15 @@ Responsible for selecting a row and performing an operation on it. If getting a 
 
 ![GetTablePageBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetTablePageBlock.png?raw=true)
 
-TODO
+Returns a list of rows in the form of a list of dictionaries.
+
+These rows are selected by the selected page they would appear on according to the table's page settings.
 
 ## ShortTableByColumnBlock
 
 ![ShortTableByColumnBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/ShortTableByColumnBlock.png?raw=true)
 
-TODO
+Sorts a table by the values in the selected column.
 
 ## TableGetRowWhereBlock
 
@@ -329,6 +335,8 @@ Returns a list of strings that contains all values of the selected column from t
 ![GenericTableColumnNamesDropdownBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GenericTableColumnNamesDropdownBlock.png?raw=true)
 
 TODO
+
+**NOT IMPLEMENTED AS OF APRIL 29, 2025**
 
 ## TableGetColumnValuesWhereBlock
 
@@ -442,7 +450,18 @@ Operations
 ![TableSetDeleteConditionalBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetDeleteConditionalBlock.png?raw=true)
 
 A block that uses GenericWhereOperator and GenericWhereAndOr blocks to perform operations on multiple rows at the same time.
-TODO
+
+Options
+* Get
+  * Gets rows that satisfy the condition.
+* Select
+  * Selects rows that satisfy the condition, and then returns only the selected columns of those rows.
+  * Columns can be selected through CSVs (comma separated values.)
+* Set
+  * Updates the rows that satisfy the condition to the input row.
+  * The input row is the form of a JSON.
+* Delete
+  * Deletes rows that satisfy the condition.
 
 ## TableSetInsertCellBlock
 
@@ -561,7 +580,7 @@ Loops through each row in the table, setting the given variable to the current r
 
 ![BreakoutBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/BreakoutBlock.png?raw=true)
 
-TODO
+Breaks out of a [TableForEachIteratorBlock](https://github.com/jituhooda/blocklyhelp/wiki/Table#tableforeachiteratorblock)
 
 ## TableRowCount
 
@@ -579,6 +598,8 @@ TODO
 
 ![SetCellPropertyBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SetCellPropertyBlock.png?raw=true)
 
-![SetCellPropertyBlock Options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SetCellPropertyBlock%20Options.png?raw=true)
+Goes through each row and checks each cell. If the cell's value evaluates to true with the given input condition, changes the cell's visual properties to match the properties in the input property options.
 
-TODO
+When you click on the properties block, it brings up the following popup menu where you can change the cell's properties.
+
+![SetCellPropertyBlock Options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SetCellPropertyBlock%20Options.png?raw=true)
