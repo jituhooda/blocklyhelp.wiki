@@ -372,8 +372,73 @@ Row number options
 * last
   * Selects the last row. Equivalent to row #1 from the end.
 
+
 Column options
 * name
+  * Selects the column by the given name.
+* first
+  * Selects the leftmost column.
+* \#
+  * Selects the column by its index from the left, where the leftmost column is (1) and the end is (number of columns).
+* \# from end
+  * Selects the column by its index from the right, where the rightmost column is (1) and the end is (number of columns).
+* last
+  * Selects the column by rightmost column.
+
+## GenericWhereAndOr
+
+![GenericWhereAndOr](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GenericWhereAndOr.png?raw=true)
+
+Performs a logical operation on two GenericWhereOperator blocks or nested GenericWhereAndOr blocks.
+
+Options
+* AND: Returns true if both left and right hand operands evaluate to true, else returns false.
+* OR: Returns true if either left or right hand operands evaluate to true, else returns false.
+
+## GenericWhereOperator
+
+![GenericWhereOperator](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GenericWhereOperator.png?raw=true)
+
+A utility block that selects rows where this operation evaluates to true.
+
+This block takes the column name from the left-hand side and compares the value of the row's cell to the value at the right-hand side (RHS).
+
+Operations
+* =
+  * Evaluates to true if the cell and RHS are the same.
+* !=
+  * Evaluates to true if the cell and RHS are not the same.
+* <
+  * Evaluates to true if the cell is less than the RHS.
+* <=
+  * Evaluates to true if the cell is less than or equal to the RHS.
+* \>
+  * Evaluates to true if the cell is greater than the RHS.
+* \>=
+  * Evaluates to true if the cell is greater than or equal to the RHS.
+* IN
+  * First, splits the RHS into a list of strings, splitting by comma ','.
+  * Evaluates to true if the cell is one of the split values.
+* NOT IN
+  * First, splits the RHS into a list of strings, splitting by comma ','.
+  * Evaluates to true if the cell is not one of the split values.
+* Null
+  * Evaluates to true if the cell is empty.
+* Not Null
+  * Evaluates to true if the cell is not empty.
+* Contains
+  * Evaluates to true if the cell is contained within the RHS.
+* Starts With
+  * Evaluates to true if the cell starts with the RHS.
+* Ends With
+  * Evaluates to true if the cell ends with the RHS.
+
+## TableSetDeleteConditionalBlock
+
+![TableSetDeleteConditionalBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableSetDeleteConditionalBlock.png?raw=true)
+
+A block that uses GenericWhereOperator and GenericWhereAndOr blocks to perform operations on multiple rows at the same time.
+TODO
 
 ## TableSetInsertCellBlock
 
@@ -488,6 +553,12 @@ Column options
 
 Loops through each row in the table, setting the given variable to the current row being iterated.
 
+## BreakoutBlock
+
+![BreakoutBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/BreakoutBlock.png?raw=true)
+
+TODO
+
 ## TableRowCount
 
 ![TableRowCount](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/TableRowCount.png?raw=true)
@@ -498,60 +569,12 @@ Returns how many rows are in the table.
 
 ![SearchBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SearchBlock.png?raw=true)
 
-## GenericWhereOperator
+TODO
 
-A utility block that selects rows where this operation evaluates to true.
+## SetCellPropertyBlock
 
-This block takes the column name from the left-hand side and compares the value of the row's cell to the value at the right-hand side (RHS).
+![SetCellPropertyBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SetCellPropertyBlock.png?raw=true)
 
-Operations
-* =
-  * Evaluates to true if the cell and RHS are the same.
-* !=
-  * Evaluates to true if the cell and RHS are not the same.
-* <
-  * Evaluates to true if the cell is less than the RHS.
-* <=
-  * Evaluates to true if the cell is less than or equal to the RHS.
-* \>
-  * Evaluates to true if the cell is greater than the RHS.
-* \>=
-  * Evaluates to true if the cell is greater than or equal to the RHS.
-* IN
-  * First, splits the RHS into a list of strings, splitting by comma ','.
-  * Evaluates to true if the cell is one of the split values.
-* NOT IN
-  * First, splits the RHS into a list of strings, splitting by comma ','.
-  * Evaluates to true if the cell is not one of the split values.
-* Null
-  * Evaluates to true if the cell is empty.
-* Not Null
-  * Evaluates to true if the cell is not empty.
-* Contains
-  * Evaluates to true if the cell is contained within the RHS.
-* Starts With
-  * Evaluates to true if the cell starts with the RHS.
-* Ends With
-  * Evaluates to true if the cell ends with the RHS.
+![SetCellPropertyBlock Options](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/SetCellPropertyBlock-Options.png?raw=true)
 
-## GenericWhereAndOr
-
-Performs a logical operation on two GenericWhereOperator blocks or nested GenericWhereAndOr blocks.
-
-Options
-* AND: Returns true if both left and right hand operands evaluate to true, else returns false.
-* OR: Returns true if either left or right hand operands evaluate to true, else returns false.
-
-## TableSetDeleteConditionalBlock
-
-A block that uses GenericWhereOperator and GenericWhereAndOr blocks to perform operations on multiple rows at the same time.
-
-## GetAssetTablesBlock
-## TableCreateRowBlock
-## TableAddRowBlock
-## TableAddRowsBlock
-## TableDeleteRowBlock
-## TableClearBlock
-## TableSortBlock
-## TableMergeBlock
-## TableCloneBlock
+TODO
