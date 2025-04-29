@@ -163,25 +163,29 @@ Table variables can be used in place of tables from My Assets.
 
 ![GetInnerTableBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetInnerTableBlock.png?raw=true)
 
-TODO
+If the table has an inner table in one of its cells, and the user clicked on it, returns the clicked inner table. This table can be assigned to a variable and used like a normal table.
+
+If an inner table was not clicked, returns null.
 
 ## GetInnerTablePerColumnBlock
 
 ![GetInnerTablePerColumnBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetInnerTablePerColumnBlock.png?raw=true)
 
-TODO
+If the user clicked on a table row, look at that row's column, specified by the input column name. Return that cell's inner table if it contains one in the form of a list of dictionaries, else return null.
 
 ## GetInnerJoinTableBlock
 
 ![GetInnerJoinTableBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetInnerJoinTableBlock.png?raw=true)
 
-TODO
+Returns a new table in the form of a list of dictionaries, made by inner joining the columns of the left and right tables.
+
+[Click here for more information on inner joins.](https://www.w3schools.com/sql/sql_join_inner.asp)
 
 ## GetOuterJoinTableBlock
 
 ![GetOuterJoinTableBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetOuterJoinTableBlock.png?raw=true)
 
-TODO
+[Click here for more information on outer joins.](https://www.w3schools.com/sql/sql_join_full.asp)
 
 ## GetTableColumnsBlock
 
