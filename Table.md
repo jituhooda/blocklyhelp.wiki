@@ -185,6 +185,8 @@ Returns a new table in the form of a list of dictionaries, made by inner joining
 
 ![GetOuterJoinTableBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GetOuterJoinTableBlock.png?raw=true)
 
+Returns a new table in the form of a list of dictionaries, made by outer joining the columns of the left and right tables.
+
 [Click here for more information on outer joins.](https://www.w3schools.com/sql/sql_join_full.asp)
 
 ## GetTableColumnsBlock
@@ -334,9 +336,9 @@ Returns a list of strings that contains all values of the selected column from t
 
 ![GenericTableColumnNamesDropdownBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/GenericTableColumnNamesDropdownBlock.png?raw=true)
 
-TODO
-
 **NOT IMPLEMENTED AS OF APRIL 29, 2025**
+
+Use [GetTableColumnsBlock](https://github.com/jituhooda/blocklyhelp/wiki/Table#gettablecolumnsblock) instead.
 
 ## TableGetColumnValuesWhereBlock
 
