@@ -288,6 +288,8 @@ Returns a list of rows in the form of a list of dictionaries.
 
 These rows are selected by the selected page they would appear on according to the table's page settings.
 
+This block is **1-indexed**, meaning that the first page is page 1 instead of page 0.
+
 ## ShortTableByColumnBlock
 
 ![ShortTableByColumnBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/TableBlocks/ShortTableByColumnBlock.png?raw=true)
