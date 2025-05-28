@@ -203,12 +203,70 @@ Properties
 ## DownloadBlock
 ![DownloadBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DownloadBlock.png?raw=true)
 
-Downloads a file from the URL with a new filename. Returns the internal file path of the resulting file.
+Takes the input data and downloads it with the input file name.
+
+Valid input types
+* URL
+  * Downloads the data from this URL and uses that as the file content
+* AssetTable
+  * Converts the table contents into a CSV format
+* Plain text
+* Excel files (.xls, .xlsx)
+
+Returns the internal file path of the resulting file.
+
+## DownloadWithoutHeadersBlock
+![DownloadWithoutHeadersBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DownloadWithoutHeadersBlock.png?raw=true)
+
+Takes the input data and downloads it with the input file name.
+
+Valid input types
+* URL
+  * Downloads the data from this URL and uses that as the file content
+* AssetTable
+  * Converts the table contents into a CSV format
+* Plain text
+* Excel files (.xls, .xlsx)
+
+If the file content was originally a table, this block will remove the headers from the result CSV.
+
+If the file content was originally a CSV, this block will remove the first line (the headers).
+
+Returns the internal file path of the resulting file.
 
 ## DownloadableBlock
 ![DownloadableBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DownloadableBlock.png?raw=true)
 
-Downloads a file from the URL with a new filename. Returns the file data of the resulting file.
+Takes the input data and downloads it with the input file name.
+
+Valid input types
+* URL
+  * Downloads the data from this URL and uses that as the file content
+* AssetTable
+  * Converts the table contents into a CSV format
+* Plain text
+* Excel files (.xls, .xlsx)
+
+Returns the file data of the resulting file.
+
+## DownloadableWithoutHeadersBlock
+![DownloadableWithoutHeadersBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/DownloadableWithoutHeadersBlock.png?raw=true)
+
+Takes the input data and downloads it with the input file name.
+
+Valid input types
+* URL
+  * Downloads the data from this URL and uses that as the file content
+* AssetTable
+  * Converts the table contents into a CSV format
+* Plain text
+* Excel files (.xls, .xlsx)
+
+If the file content was originally a table, this block will remove the headers from the result CSV.
+
+If the file content was originally a CSV, this block will remove the first line (the headers).
+
+Returns the file data of the resulting file.
 
 # AnimationBlock
 
