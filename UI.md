@@ -175,15 +175,20 @@ Returns a Vector with x and y coordinates.
 
 Returns a vector with x, y, and z coordinates.
 
-## ReplicationBlock
-![ReplicationBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/ReplicationBlock.png?raw=true)
-
-Replicates the given game object.
-
 ## updateReplicateProperty
 ![updateReplicateProperty](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/SetAllReplicatedBlock.png?raw=true)
 
 Updates the selected property (in the example, the property is Attributes), for all replicated objects that were made from the original selected object.
+
+## ReplicationBlock
+![ReplicationBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/ReplicationBlock.png?raw=true)
+
+Replicates the given game object. The replication will automatically be a sibling of the original game object until its parent is changed.
+
+## ReplicationContainerBlock
+![ReplicationContainerBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/ReplicationContainerBlock.png?raw=true)
+
+Replicates the given game object inside of the given container.
 
 ## IterateReplicationBlock
 ![IterateReplicationBlock](https://github.com/jituhooda/blocklyhelp/blob/main/Images/UI/ForEachReplicated.png?raw=true)
