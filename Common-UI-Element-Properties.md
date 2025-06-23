@@ -11,6 +11,7 @@ Most UI elements in eMachine Labs share a set of common properties that control 
   - **Pixel** mode uses exact coordinates (e.g., X=100px, Y=50px).
   - **Percent** mode calculates the position as a percentage of the canvas size (e.g., X=25% from the left).
 - **Usage**: Helps you precisely align elements or make them responsive to screen resizing (using percentages).
+- **Note**: Setting X and Y are only applicable if element has Ignore Layout checked in Properties section (right below Transform)
 
 ### Sizing (W, H)
 - **Description**: Sets the width (**W**) and height (**H**) of the element, again in **Pixel** or **Percent** units.
@@ -54,7 +55,8 @@ Certain elements, such as **Buttons**, **Text**, or **Labels**, include text-spe
 
 2. **Text Variable**  
    - **Description**: Binds the element’s displayed text to application defined attributes instead of a static label.  
-   - **Usage**: Dynamically update text based on user input or data from APIs.
+   - **Usage**: Dynamically update text based on user defined application variables.
+   - **Note**: Selecting a text variable removes all other options to configure as they are represented from text variable.
 
 3. **Family & Style**  
    - **Description**: Font family (e.g., Arial), plus styling options such as **B** (bold), **I** (italic), **U** (underline), **S** (strikethrough), or **ab/AB** (subscript/superscript).  
