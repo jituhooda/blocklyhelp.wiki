@@ -23,6 +23,7 @@ A **Panel** is one of the most versatile containers in eMachine Labs. Similar to
 ## Additional Panel Properties
 
 In addition to the **common properties**, Panels have a set of specialized options, typically displayed under or near the **Children Layout** or **Style** sections.
+<img width="303" alt="image" src="https://github.com/user-attachments/assets/afa5d3bb-a70c-496e-8056-3084a003d2bb" />
 
 ### 1. Scrollable
 - **Description**: Allows the Panel’s content to scroll if it exceeds the visible area.  
@@ -37,8 +38,9 @@ In addition to the **common properties**, Panels have a set of specialized optio
 - **Usage**: Ideal for chat-like interfaces or dynamic lists where newly added items should appear at the top.
 
 ### 4. Tab System
-- **Description**: Configures the Panel to function like a tab container, allowing users to switch between multiple Panels.  
-- **Usage**: When **Tab System** is enabled, other Panels at the same hierarchy can be assigned as “tabs,” inheriting the container’s style and navigation logic.
+- **Description**: Configures the Panel to function like a tab container, allowing users to switch between multiple Panels which carry same style and actions.  
+- **Usage**: When **Tab System** is enabled, other Panels at the same hierarchy as that of "Master Tab" can be assigned as “tabs,” inheriting the Master Tab's style and navigation logic.
+- **Note**: Its generally a good practice to have same element hierarchy across tabs which are part of Tab System. For example, if Master tab has a button, an image and a text, other tabs should also have similar structure.
 
 ### 5. Ignore Layout
 - **Description**: Disables the Panel’s default layout rules, typically allowing absolute positioning or free-form designs.  
