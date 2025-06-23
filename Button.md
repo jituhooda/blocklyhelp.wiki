@@ -21,6 +21,13 @@ A **Button** is a fundamental interactive element in eMachine Labs. While it sha
 ---
 
 ## Additional Button Properties
+In addition to the above, Button also has following properties:
+<img width="303" alt="image" src="https://github.com/user-attachments/assets/ff33e4cd-397e-4bc4-9c13-dea7c31a277e" />
+
+
+---
+
+## Style Selection
 
 In addition to the above, Buttons feature specialized style controls (shown in the “Style Selection” panel) that affect how text and colors transition between interaction states.
 
