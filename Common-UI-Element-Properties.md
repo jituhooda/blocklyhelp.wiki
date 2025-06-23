@@ -45,6 +45,41 @@ Most UI elements in eMachine Labs share a set of common properties that control 
 
 ---
 
+## 2. Additional Common Properties
+Some properties are common between different elements. Panel and Button represent most common properties:
+<img width="669" alt="image" src="https://github.com/user-attachments/assets/c759b078-a7de-403c-8f16-27711ca79777" />
+
+### 1. Scrollable
+- **Description**: Allows the Panel’s content to scroll if it exceeds the visible area.  
+- **Usage**: Enable this to handle lengthy lists, large images, or forms without overwhelming the screen space.
+
+### 2. Draggable
+- **Description**: Makes the Panel movable by click-and-drag interactions at runtime.  
+- **Usage**: Useful in scenarios where users need to rearrange or reposition containers (e.g., in a drag-and-drop dashboard).
+
+### 3. Ignore Layout
+- **Description**: Disables the Panel’s default layout rules, typically allowing absolute positioning or free-form designs.  
+- **Usage**: Check this if you need precise control over child element positions, regardless of the normal layout flow.
+
+### 4. Collidable
+- **Description**: Enables an element to be able to "Collide" with another element and be able to follow instructions if they are provided in Event Block.  
+- **Usage**: If an element is required to interact with another element with collision, this property enables to describe behavior post collision (typically with Blockly event).
+
+### 5. Draggable
+- **Description**: Makes the Panel movable by click-and-drag interactions at runtime.  
+- **Usage**: Useful in scenarios where users need to rearrange or reposition containers (e.g., in a drag-and-drop dashboard).
+
+### 6. Expand width/height
+  - If expand width is set to true, this object will expand horizontally to fit its children and shrink if it gets smaller.
+    - Minimum width is the original size of the panel if expand width is set to false.
+  - If expand height is set to true, this object will expand vertically to fit its children and shrink if it gets smaller.
+    - Minimum height is the original size of the panel if expand height is set to false.
+  - All of its parents that are also set to expand width/height will expand until it hits the edges of a parent that is not set to expand horizontally/vertically.
+    - If expand width is set to true and one of the parents is a horizontal scroll panel, the text will expand horizontally infinitely.
+    - If expand height is set to true and one of the parents is a vertical scroll panel, the text will expand vertically infinitely.
+
+---
+
 ## 3. Text (For Text-Based Elements)
 
 Certain elements, such as **Buttons**, **Text**, or **Labels**, include text-specific properties:
