@@ -25,39 +25,20 @@ A **Panel** is one of the most versatile containers in eMachine Labs. Similar to
 In addition to the **common properties**, Panels have a set of specialized options, typically displayed under or near the **Children Layout** or **Style** sections.
 <img width="303" alt="image" src="https://github.com/user-attachments/assets/afa5d3bb-a70c-496e-8056-3084a003d2bb" />
 
-### 1. Scrollable
-- **Description**: Allows the Panel’s content to scroll if it exceeds the visible area.  
-- **Usage**: Enable this to handle lengthy lists, large images, or forms without overwhelming the screen space.
+For **Scrollable**, **Draggable**, **Collidable**, **Ignore Layout**, and **Expand Width/Height** properties, please review documentation [Additional Element Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#2-additional-common-properties)
 
-### 2. Draggable
-- **Description**: Makes the Panel movable by click-and-drag interactions at runtime.  
-- **Usage**: Useful in scenarios where users need to rearrange or reposition containers (e.g., in a drag-and-drop dashboard).
-
-### 3. Reverse Order
+### 1. Reverse Order
 - **Description**: Displays child elements in the opposite order of how they were added.  
 - **Usage**: Ideal for chat-like interfaces or dynamic lists where newly added items should appear at the top.
 
-### 4. Tab System
+### 2. Tab System
 - **Description**: Configures the Panel to function like a tab container, allowing users to switch between multiple Panels which carry same style and actions.  
 - **Usage**: When **Tab System** is enabled, other Panels at the same hierarchy as that of "Master Tab" can be assigned as “tabs,” inheriting the Master Tab's style and navigation logic.
 - **Note**: Its generally a good practice to have same element hierarchy across tabs which are part of Tab System. For example, if Master tab has a button, an image and a text, other tabs should also have similar structure.
 
-### 5. Ignore Layout
-- **Description**: Disables the Panel’s default layout rules, typically allowing absolute positioning or free-form designs.  
-- **Usage**: Check this if you need precise control over child element positions, regardless of the normal layout flow.
-
-### 6. Template
+### 3. Template
 - **Description**: Marks the Panel as a reusable template. Any new Panel created from this template inherits the same properties and children elements.  
 - **Usage**: Perfect for repeating UI patterns (e.g., a card layout) or ensuring consistent design across multiple Panels.
-
-### 7. Expand width/height
-  - If expand width is set to true, this object will expand horizontally to fit its children and shrink if it gets smaller.
-    - Minimum width is the original size of the panel if expand width is set to false.
-  - If expand height is set to true, this object will expand vertically to fit its children and shrink if it gets smaller.
-    - Minimum height is the original size of the panel if expand height is set to false.
-  - All of its parents that are also set to expand width/height will expand until it hits the edges of a parent that is not set to expand horizontally/vertically.
-    - If expand width is set to true and one of the parents is a horizontal scroll panel, the text will expand horizontally infinitely.
-    - If expand height is set to true and one of the parents is a vertical scroll panel, the text will expand vertically infinitely.
 
 ---
 
