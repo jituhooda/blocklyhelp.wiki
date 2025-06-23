@@ -22,7 +22,9 @@ A **Button** is a fundamental interactive element in eMachine Labs. While it sha
 
 ## Additional Button Properties
 In addition to the above, Button also has following properties:
+
 <img width="327" alt="image" src="https://github.com/user-attachments/assets/455dd6a3-b34a-4a55-9bdb-3ea46c1ac183" />
+
 
 For **Draggable**, **Collidable**, **Ignore Layout**, and **Expand Width/Height** properties, please review documentation [Additional Element Properties](https://github.com/jituhooda/blocklyhelp/wiki/Common-UI-Element-Properties#2-additional-common-properties)
 
