@@ -35,7 +35,7 @@ For **Scrollable**, **Draggable**, **Collidable**, **Ignore Layout**, and **Expa
 - **Description**: Configures the Panel to function like a tab container, allowing users to switch between multiple Panels which carry same style and actions.  
 - **Usage**: When **Tab System** is enabled, other Panels at the same hierarchy as that of "Master Tab" can be assigned as “tabs,” inheriting the Master Tab's style and navigation logic.
 - **Note**: Its generally a good practice to have same element hierarchy across tabs which are part of Tab System. For example, if Master tab has a button, an image and a text, other tabs should also have similar structure.
-- **Example** 
+- **Example**: Consider the below use case where we have left navigation menu and we want to make all menu items follow first menu (panel-7):
 
 
 <img width="988" alt="image" src="https://github.com/user-attachments/assets/9435d998-1468-487a-a289-e84a7467eaea" />
