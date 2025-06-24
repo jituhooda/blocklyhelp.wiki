@@ -37,9 +37,16 @@ For **Scrollable**, **Draggable**, **Collidable**, **Ignore Layout**, and **Expa
 - **Note**: Its generally a good practice to have same element hierarchy across tabs which are part of Tab System. For example, if Master tab has a button, an image and a text, other tabs should also have similar structure.
 - **Example** 
 
+
 <img width="988" alt="image" src="https://github.com/user-attachments/assets/9435d998-1468-487a-a289-e84a7467eaea" />
 
-In above image, in Element Hierarchy, Panel-6 is the container for all Menu items. Every menu item consists of a partial transparent button, an image with Ignore Layout selected and a Text with Ignore Layout selected and Click Through also selected. Panel-7 is the first menu item. We want all other menu options to take style from Panel-7. Hence Panel-7 is Master Tab (defined in properties), Button, Image and Text in all other panels (Panel-8, Panel9 etc) follow style from Panel-7. Making Button acquire most height and width and make it partial transparent create Click event on entire menu (including Image and Text). Making Image and Text as Ignore Layout helps put them at right positions. Click Through option on Text allows Text to also inherit Button click action. 
+
+* In above image, in Element Hierarchy, Panel-6 is the container for all Menu items. 
+* Every menu item consists of a partial transparent button, an image with Ignore Layout selected and a Text with Ignore Layout selected and Click Through also selected. Panel-7 is the first menu item. 
+* We want all other menu options to take style from Panel-7. Hence Panel-7 is Master Tab (defined in properties), Button, Image and Text in all other panels (Panel-8, Panel9 etc) follow style from Panel-7. 
+* Making Button acquire most height and width and make it partial transparent create Click event on entire menu (including Image and Text). 
+* Making Image and Text as Ignore Layout helps put them at right positions. 
+* Click Through option on Text allows Text to also inherit Button click action. 
 
 ### 3. Template
 - **Description**: Marks the Panel as a reusable template. Any new Panel created from this template inherits the same properties and children elements.  
